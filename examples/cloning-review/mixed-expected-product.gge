@@ -1,0 +1,313 @@
+{
+  "format": "govinde-gene-editor",
+  "version": 1,
+  "construct_history": {
+    "nodes": [
+      {
+        "id": "b0d27396a04a4afabc9dad88560c006f",
+        "parents": [],
+        "label": "Input source: Generated Golden Gate vector",
+        "kind": "source",
+        "timestamp": 1796277242.276035,
+        "name": "Generated Golden Gate vector",
+        "length": 322,
+        "snapshot": {
+          "sha256": "4426f7fc8dcdec797c30041c475d26f5ab4a6fcfcbc6945115f04d16da65ba1f",
+          "data": "eJzNVMGO0zAQ/RXLXMuqVEiLyikyyDcO4BtCletMGmsdO+s4XUrVf+dN0u7Sqh9AKkWemec3b56dHqVrqfNDyQe5PkrX7+RaxiQXsrYdlgcaeO26SzpQUzZpT7m1kbGXVN+moW9tIeTG+BTTS7yUyqG/zma/a29J5tx9lrl2Q3NaSJe6jmIZkNUUKWNfLbKNderEl2+VaFIWQ2rKi80kMu09vYgUw+GzsDGmYotPUQS7pTAIhhQaiuhsfqKMRKxFnQRwAmm7DX5oxQ5tRDNGN20FvY2CfveUPQuxQbgU4eXoygPbRoPLvmfsfysx2o1LIWWY+PPXQjZky5iJI9wGLkD5u6+fHh9XK8Ap1nL9uFzIaDs+jO9UrI8YaZYEBMTQ9YH8MwhP61LKtY8ovS8wYmgonwdnPb3N5SzlebTBN55Y2hGnjQlzkesPS16yhVgv5PlW4Aq7zVk8aPZ+8NuAAgalE8/lA206qK1tsTNfi1uf8uFq/Pawzb72f+x8Zkfwxk1ni2vRbLWYwoJvYfmwPL2a8DaqTqGmKDQCsScHeh6Jnc9XjsYxhNvrcXH345u7P+wepDORSMHv+AMc6Hmk6LiuKqUqo7VReHSltKq0fDVqdWPULPuON2DkKSpjQAKWylRVxZz6XgP8+NEakTIKVUTKGFNpfgGOJHMxpOKlquYQCMYxA+/kjZp3creJEg2AAE5pA3K0BhqLSQWIGcwVRrEcUGo971L80nNvNUnRnEKomJ57MoDfzMAphFN2mpkpzHmqabNRcycz4afB4MKkDY1BwLyTRVMGRcPWpzFPR4N1ST1Oe4f/Vel8dmOwWZ7+ApYXyjM="
+        }
+      },
+      {
+        "id": "cea3c2217faa4bea9416869928ed051a",
+        "parents": [
+          "b0d27396a04a4afabc9dad88560c006f"
+        ],
+        "label": "Digest with BsaI: Generated Golden Gate vector",
+        "kind": "preparation",
+        "timestamp": 1796277242.276035,
+        "name": "Generated Golden Gate vector digested",
+        "length": 208,
+        "snapshot": {
+          "sha256": "5802c55f3ac5116c6865860ae6eb2394d114f98efccae07174f943c9f3767b10",
+          "data": "eJxtVMFu2zAM/RVBu7rFGhTo0JsnDMKum27DYKg2Ywu1JVeSE7hB/n2PttNuXazAEamnR/KRyUnWHQ0u5TjLx5Osx1Y+Sh9kIRs7YDtT4n09XNw97XMVDhQ76xl7cY1dSGNnM71dWtx5Htkz+Wcfjh7e6NruI8Hq+59h9X+gOBeyDsNAPqf1dkOpjm7MLvjN4W1Vhz5EAH79LuSebJ4isYUK+QC4T9++PDzsdoCTb+Tj3cN9Ib0dONIPytZ5asRg4zNFQHzIfF1q8hSRYSOsh89yTLEPUdQhxMZ5HN3kaH3aUxSRDo6Ot7g+2pi3XF4m27u9I87thFJSxhnC393zHlc5l0JuNaMxdbWlD56DS+6px0GOE525MtdTNSDdxmbL/WtD35CvWiRSNa6llNlL/nVeKvua7PcrPSxLo6+1Ritj4E/0MpGvCaL6A3RfhVbBJ/JpSigU5TJAOF/3E/ohnkLuxH5KrM+FUBydb8IxFQLSCSsSQRck2s8iR4eONqIJE+q7WYWAXYdIt/IMnTqMaIjzP33t5qfoGvdq14xOkMtXg811Bw13xWJmDO7n28/nt+a+t1AvWgkNQxyoBr1YJaOGe4aUli69z4yf+v7KuK3zc/8+Pz/tAfQbZehdG/4SkZUrlYLi2ig8ulRalSz/ZRR2H0ZhreBK90G5Na/E0krzWxvQMbtavbpEAFjKlAtGaQOEUYxjMH8bnBlko03J+WDxB1kyFXtwiCB4L2wl4CUnr69VgsXPEkvxPbbBYEptlkBAG+ZiSMlbVa4mENvAhSkuSmGfwwj1W/w7yR4/Shvl+Q8UlYtB"
+        }
+      },
+      {
+        "id": "b5d5fc71ee4940229ef4ca3fc395019d",
+        "parents": [],
+        "label": "Input source: Direct donor",
+        "kind": "source",
+        "timestamp": 1796277242.276035,
+        "name": "Direct donor",
+        "length": 130,
+        "snapshot": {
+          "sha256": "16afa7137f4bc8698afd6bdd6e41d95cf261b14e0a4114e5decb43a1664714ed",
+          "data": "eJzNU8tu2zAQ/BWCvapBEsQF6p4IBdCth0C3ojBocmURpUhnRSVVDf97Z2X34cAfEEEClrvD2dkhddCupyGMhWe9Phwr7fIwUCqjXuuGErEt5BXb5POgHr8a1WVWY+7Kq2VSTC+BXlVOcf6ibEq52BJyUtFuKY5KIIXGogbLP4iRSF75rIBTSNttDGOvdmijuim5ZSvobVL0c08cRIiNyuUEfZMrN7rSnkbHYS/Ydysx2Y3LMTNM/Pa90h3ZMjHJ6qCXApR/+LwyK/MJcEper+/uVpVOdiCUHgOTK1CR0Gmb/QwQ9NDlmfw3iwzscmYfEkofC7wYO+Lz7CJpb7mc1TxPNoYukKiTA8eQXCBgJaG4iLjSZd6LFNwMtznrB81LGMM2ooBZ6SijhUibgYr1ttgTX4/LlHm+cKCftxx8+GVPx3YAb9oMtrgeze6rZVkGvb69uT1etUFGELP5wsQ0xfj2Rvwx9OGfn0/QFxL5s6M5hl0GbKTniZIThGlb0zQ13rpp27bGZ/Rfa+7fWHMSesUNMMoR1cIEkto09cJmQIvvWpfaAFcbc44F2TRm2dwuG1qDInLAmMacnrpFVJ+giEHVmAY5aSLdRXqeeBkNccl7+LXDD64jfLCsj78BmnRVsg=="
+        }
+      },
+      {
+        "id": "cc904133821b49c8812faec374d26dcb",
+        "parents": [
+          "b5d5fc71ee4940229ef4ca3fc395019d"
+        ],
+        "label": "Digest with BsaI: Direct donor",
+        "kind": "preparation",
+        "timestamp": 1796277242.276035,
+        "name": "Direct donor digested",
+        "length": 108,
+        "snapshot": {
+          "sha256": "aafddf231fe60c7c35f401009c2e55c0925e24af886174d519b650cdc820648d",
+          "data": "eJxtVF2PmzAQ/CvIfeWiu/auUvPmUgn1teKtqpBjb8AqrDnbJOKi/PeOgfSaNChI9n4MszOrnIRuqbch+klsT0IPjdiKkX+zO7LIhVH99V1f3zvax9odyLeKU+clNLQuDK2KhNhE4RKO00BX/d427S3AEvsfYYnfQJxzoV3fE8ewdBsK2tshWsdrgFWtXec8Cn7+ysWeVBw9pRvmTQnUffjyIl/kZ5QTG7F9enzOBas+femb9aRjZhw7n+2cmVDELiYAURKTB0eTKUZMpa9me9Rp57yxjNRD9IrDnnzm6WDpuEH7oHxc2byOqrN7S4ndCcOEiJzYPqcTGhOXXKwzwyZdr/SBcrDB7jokoh/pnCazHdU9RWVUVMnNxnWGuG5Aoza2oRBTlPhtmif7GtT3Ox6WRVXds6YoZYl4oNeRWBNE5QN0X4QuHAfiMAaMiWFTQWZZdyP8gGqxzfZjSOpcALOjZeOOIc8gXKayQFAFRLspi97CUQPJR8z3sAiBu3aeNuIMlVosrPPTla/ttPPW2De1MDpBLq57FXULDT/m8zViex83j+f75i4SkUkOgcLsyfuO8Nh1d9Zr3pdP7+vyA/pbntknTNfZxv2jGipkVcmyLPAryqqqoHYlxV/nn26sXxjfcRuIq1mAkMDCew+6kEWFjFzPqbIsJXKonhsqiSRiqJGlXJ6iwqlYSnEG1Gq+G/08BM7RDVCmwf+G6DCx8uL8B04scP0="
+        }
+      },
+      {
+        "id": "e759ba46b9544e7db5006166bb8b3061",
+        "parents": [],
+        "label": "Input source: PCR donor",
+        "kind": "source",
+        "timestamp": 1796277242.276035,
+        "name": "PCR donor",
+        "length": 90,
+        "snapshot": {
+          "sha256": "6136b904b3140c913eddd5dd8248bd40ebe073efd93e4276ee808984bc5f491e",
+          "data": "eJzNU8GK3DAM/RXjXtNlujCFpifjgm9lKbmVMmhsZWLq2FnZ2W06zL9Xmp1C5w96MMh6L9J7knPWfsI51kab7s+XTvsyz5hb1b12mJGgYVAEOZRZfflq1FhI1TK2VyBUhC8RX1XJafusIOfSoMWSVYIjpqqE0rA2NQP9ROJEDioUxTzFaTimWCd14jZqXLO/fsrlISv8tSBFEQJJ+ZJZ3+rbg+50wOopLsL9byVmOPiSCvEQv//o9IjQVkK5nfUVYOXvPu3N3nxkOuag+/2u0xlmZOTJfmPVJzHIudLwfhf/eBCjvhQKMTP0vvEM6oh08yxSFqB2U/G8QopjRFEli2Zz1HT/YSehTI/jTrdtEQ38IvzhppvLvMQaj4kB9ogXsRQTHmZsEKDBW72JH1Gh7c75tB0phvgb3tZ15rr5MEPzEzd77K7XNut+97C73PkPJfOUWL9M+G+1is8MW2cMHzvYwQ3WDI5jM1hrOeXcYAbjBj7GcNI4Z62T2A7CMUbInGQeA0bozgqVUcf9alnJiwiOW1nYyon/C51iRiB9+QPI7RY4"
+        }
+      },
+      {
+        "id": "23dba044ceb94501a474d8c77a25fd82",
+        "parents": [
+          "e759ba46b9544e7db5006166bb8b3061"
+        ],
+        "label": "PCR: PCR donor",
+        "kind": "pcr",
+        "timestamp": 1796277242.276035,
+        "name": "PCR donor PCR",
+        "length": 120,
+        "snapshot": {
+          "sha256": "a861dc57fbee3f165204c5b10da7863a08d97a00902fcf7b28f8962017b426aa",
+          "data": "eJyNk11r2zAUhv9K0G7dkqZL2XInDNPtKLobxSjycSywJVeWM7KQ/7732JmDuxaKiX30nq/nHJGzsDW1rk/xJHZnYbuD2AkfRCZK086mnc2GqlSEI8XaeA79J3V16LvaJFoEplPHwr4ZfIIW3aF+mz1p/6VP8iL/kgkb2pZ86qfUknobXZdc8FfBm8KGJkQE/HrJREUmDZH4hNHYgbgv37dyK58QTr4Uu6dtJrxpuc3P/HkV6cDloIXEiUKRpwiwcmU8NMPdVlWIKxtCLJ2H6y5F4/uKIrKPjn7fI70zMV0pXgfTuMoRU50xRJ/gE7vNlk1kAuIhE9dRcRW2uHKjzNH1bt/AkeJAFx7JNVS0lExpkpnq1bi9EE+LyevTPrrS/THTcs6o64vWJFuj2SYbjwmXur5fXxbzl8FjNlg8Q3TtSH3bnh+a5p3Fj5t8/DpXeizmWsUP+Ht6Hchbdqkcj9K5zmWuJGzJXxw1RKmVkmJe0Xq5oYn37VKyT8E9bNbv0j1/TCe1BpnGRyscmBEu0OY3wm+bG+Ldx4wvY5NPTY93nsOruZeWSuMnJUSpVI5c2LnmGCk5GCIzcTGo4JRMzHVRUXEIdxyJwxDHGWGn0GFlB/zlReM8mSgufwGcUkg3"
+        }
+      },
+      {
+        "id": "51f9fe567d654d0798637a2fd592a1f7",
+        "parents": [
+          "23dba044ceb94501a474d8c77a25fd82"
+        ],
+        "label": "Digest with BsaI: PCR donor",
+        "kind": "preparation",
+        "timestamp": 1796277242.276035,
+        "name": "PCR donor digested",
+        "length": 98,
+        "snapshot": {
+          "sha256": "7b79703908055a2afbf509b3c9bf40f71d374b0756b473713a51a8832eba0e0c",
+          "data": "eJxtU8tu2zAQ/BWCvSpGUsQF6hvDg9BbUehWFAJNriWi0lIhKRuK4X/vMLIDJM1BwHL2wZ0Z6ixtT6NPOS5yd5Z26uROcpCVdGZ8C+1bONAht+FIsTdcSm/Q1Ic09SYTsIXSDc7LVJCZ/3I4MdDou/7jgBX7f8KKfxhxqaQN40ic09rtKNnop+wDXwE2rQ1DiCj4/aeSBzJ5jlROIFgSqPvyfau26hvKiZ3cbR8ryWYsF/3Uv0SkrowDFnJplDUxRezmhGFgptwmDiEKG0J0npG6y9FwOlBE99HTaYP2ycR83eJ5NoM/eCpbnUEiZeTk7uGxhOjEEg+VvJKFIba97o0xR5/8fkAix5kuhZIfqB0pG2eyKb51YXDEbYc9Wuc7SrmgxC/LK6enZH58Yp6uVf2ZJ0o1BU/0PBNbgpp8hOCrwjpwIk5zAk+wLQXCsx1mGCH2IffiMKciz22gOHl24ZQqAeWEEYkgCxYdFpGjh5VOuDCD390qBM42RNrIC2Tq8TRDXN4Z2i/76J1/MetGZ8jF7Wiy7aHh1+r1mPFi7zf3l3e2usCwbNWHXPEH99NtLOheNcGn8OlGN3WjIQZi1WitAdV1oxpVN/gUdNKqrrWuS6ybUqNUKQaIOl2GAa11KUW2vikb5mhpfa45TODW4feTg2cyUV7+AfHmM1M="
+        }
+      },
+      {
+        "id": "0ae173dc30834fc985e08ced3247979d",
+        "parents": [
+          "cea3c2217faa4bea9416869928ed051a",
+          "cc904133821b49c8812faec374d26dcb",
+          "51f9fe567d654d0798637a2fd592a1f7"
+        ],
+        "label": "Golden Gate Assembly",
+        "kind": "cloning",
+        "timestamp": 1796277242.2780416,
+        "name": "Golden_Gate_mixed_product",
+        "length": 402,
+        "snapshot": {
+          "sha256": "50ad5a6d50827bf261dd3bbc44697659731aa0aaffc71c0ffec6721cc0915df4",
+          "data": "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"
+        }
+      }
+    ],
+    "active": "0ae173dc30834fc985e08ced3247979d"
+  },
+  "sequence": {
+    "name": "Golden_Gate_mixed_product",
+    "seq": "GATTCGAACGATAAATCCCGCACCATGGTCCCCGACGCAGAGAAAAAGGCGCCTCTGGAAACTTTAGTTTAATGTCTATTCAGGCACTATCAATTCAGTAGCTTTCTACCGACCATTAGGCGGCCGTTTCTTTACACTCCAATTTACACACCGGGATCTCATCATTATAAATGGGCAAAGAAAAAAACTGAACCCGGGACTGTTCGAGCGAACGACTCTGTCATGGACATCCCACTGGTATAGTTAGAAATCAGGCCGGAAACTATCCAAGACAGGCGTACCGAGTATGCAAATATCGAATGAGAGGCGGAGGGTGCAATGGCGAGAGGGAACGGGCCTAAGGCGCGTTGCTCGTGCGGTGGTGCTTAATTCCGTACGACACAACAAACCGCAACGACTTCT",
+    "topology": "circular",
+    "description": "Generated random DNA for software review only; annotation labels are test markers and do not establish gene function or an experimental construct.",
+    "comments": "Golden Gate mixed PCR/direct assembly — 402 bp circular\nEnzyme: BsaI\n1. Generated Golden Gate vector: Direct digest; no PCR primers\n2. Direct donor: Direct digest; no PCR primers\n3. PCR donor: PCR and digest\nPCR template bases are retained. Fusion overhangs added in PCR tails remain once at each junction; this mode does not promise scarless concatenation.\nRetained annotations: 3 features, 2 source primers; 2 designed primers.\nMethylation response not modeled for this enzyme; consult supplier data\nMethylation response not modeled for this enzyme; consult supplier data\nFusion overhang bases are added to the templates; each assembled junction retains one copy. This changes the intended construct sequence.\nMeasured ligation fidelity: unavailable — load a measured-count dataset with source and conditions.\nExact prepared-sequence/end model. No empirical optimization, full reaction chemistry, buffer compatibility, digestion efficiency or experimental-success prediction.",
+    "source": "",
+    "features": [
+      {
+        "name": "Retained marker",
+        "type": "misc_feature",
+        "start": 10,
+        "end": 70,
+        "strand": 1,
+        "qualifiers": {},
+        "color": "#E87722",
+        "visible": true,
+        "notes": "Generated annotation for coordinate-transfer review.",
+        "parts": []
+      },
+      {
+        "name": "Direct donor body",
+        "type": "misc_feature",
+        "start": 104,
+        "end": 204,
+        "strand": 1,
+        "qualifiers": {},
+        "color": "#95A5A6",
+        "visible": true,
+        "notes": "Generated annotation for coordinate-transfer review.",
+        "parts": []
+      },
+      {
+        "name": "PCR region",
+        "type": "misc_feature",
+        "start": 218,
+        "end": 258,
+        "strand": 1,
+        "qualifiers": {},
+        "color": "#95A5A6",
+        "visible": true,
+        "notes": "Generated annotation for coordinate-transfer review.",
+        "parts": []
+      }
+    ],
+    "primers": [
+      {
+        "name": "Saved vector oligo",
+        "sequence": "CACCATGGTCCCCGACGCAG",
+        "start": 20,
+        "end": 40,
+        "strand": 1,
+        "description": "",
+        "tm": 0.0,
+        "visible": true,
+        "color": null
+      },
+      {
+        "name": "Retained donor oligo",
+        "sequence": "ATTAGGCGGCCGTTTCTTTA",
+        "start": 114,
+        "end": 134,
+        "strand": 1,
+        "description": "",
+        "tm": 0.0,
+        "visible": true,
+        "color": null
+      },
+      {
+        "name": "3_PCR donor_F",
+        "sequence": "GCGCGGTCTCACGAGCGAACGACTCTGTCATGGA",
+        "start": 204,
+        "end": 227,
+        "strand": 1,
+        "description": "BsaI mixed-preparation PCR primer",
+        "tm": 0.0,
+        "visible": true,
+        "color": null
+      },
+      {
+        "name": "3_PCR donor_R",
+        "sequence": "GCGCGGTCTCACATTCGATATTTGCATACTCGGTACGC",
+        "start": 275,
+        "end": 302,
+        "strand": -1,
+        "description": "BsaI mixed-preparation PCR primer",
+        "tm": 0.0,
+        "visible": true,
+        "color": null
+      }
+    ],
+    "dna_colors": [],
+    "history_colors": [
+      {
+        "start": 104,
+        "end": 208,
+        "strand": 0,
+        "color": "#df4b4b"
+      },
+      {
+        "start": 208,
+        "end": 298,
+        "strand": 0,
+        "color": "#3686d9"
+      }
+    ],
+    "hybridization": {
+      "min_match": 12,
+      "min_tm": 0.0
+    },
+    "chemistry": {
+      "dam": "unknown",
+      "dcm": "unknown",
+      "cpg": "unknown",
+      "left_phosphate": "unknown",
+      "right_phosphate": "unknown",
+      "left_type": "unknown",
+      "right_type": "unknown",
+      "left_overhang": "",
+      "right_overhang": ""
+    },
+    "file_metadata": {
+      "assembly_junctions": {
+        "version": 1,
+        "length": 402,
+        "circular": true,
+        "product_sha256": "ef601f14a625fbca17f4d2926396862963ee5f1fc7aad9b377387516425e49e1",
+        "junctions": [
+          {
+            "left": "Generated Golden Gate vector",
+            "right": "Direct donor",
+            "boundary": 100,
+            "detail": "BsaI fusion GCTT; fixed by direct digestion"
+          },
+          {
+            "left": "Direct donor",
+            "right": "PCR donor",
+            "boundary": 204,
+            "detail": "BsaI fusion CGAG; fixed by direct digestion"
+          },
+          {
+            "left": "PCR donor",
+            "right": "Generated Golden Gate vector",
+            "boundary": 298,
+            "detail": "BsaI fusion AATG; fixed by direct digestion"
+          }
+        ]
+      },
+      "golden_gate_mixed": {
+        "version": 1,
+        "enzyme": "BsaI",
+        "origin": 104,
+        "overhangs": [
+          "GCTT",
+          "CGAG",
+          "AATG"
+        ],
+        "fixed": [
+          true,
+          true,
+          true
+        ],
+        "components": [
+          {
+            "name": "Generated Golden Gate vector",
+            "preparation": "digest",
+            "vector": true,
+            "selection": ""
+          },
+          {
+            "name": "Direct donor",
+            "preparation": "digest",
+            "vector": false,
+            "selection": ""
+          },
+          {
+            "name": "PCR donor",
+            "preparation": "pcr",
+            "vector": false,
+            "selection": ""
+          }
+        ],
+        "verified_product": true
+      }
+    },
+    "workspace": {}
+  },
+  "history": []
+}

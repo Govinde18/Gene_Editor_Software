@@ -1,0 +1,2071 @@
+{
+  "format": "govinde-feature-library",
+  "version": 1,
+  "templates": [
+    {
+      "name": "tet",
+      "type": "CDS",
+      "sequence": "ATGAAATCTAACAATGCGCTCATCGTCATCCTCGGCACCGTCACCCTGGATGCTGTAGGCATAGGCTTGGTTATGCCGGTACTGCCGGGCCTCTTGCGGGATATCGTCCATTCCGACAGCATCGCCAGTCACTATGGCGTGCTGCTAGCGCTATATGCGTTGATGCAATTTCTATGCGCACCCGTTCTCGGAGCACTGTCCGACCGCTTTGGCCGCCGCCCAGTCCTGCTCGCTTCGCTACTTGGAGCCACTATCGACTACGCGATCATGGCGACCACACCCGTCCTGTGGATCCTCTACGCCGGACGCATCGTGGCCGGCATCACCGGCGCCACAGGTGCGGTTGCTGGCGCCTATATCGCCGACATCACCGATGGGGAAGATCGGGCTCGCCACTTCGGGCTCATGAGCGCTTGTTTCGGCGTGGGTATGGTGGCAGGCCCCGTGGCCGGGGGACTGTTGGGCGCCATCTCCTTGCATGCACCATTCCTTGCGGCGGCGGTGCTCAACGGCCTCAACCTACTACTGGGCTGCTTCCTAATGCAGGAGTCGCATAAGGGAGAGCGTCGACCGATGCCCTTGAGAGCCTTCAACCCAGTCAGCTCCTTCCGGTGGGCGCGGGGCATGACTATCGTCGCCGCACTTATGACTGTCTTCTTTATCATGCAACTCGTAGGACAGGTGCCGGCAGCGCTCTGGGTCATTTTCGGCGAGGACCGCTTTCGCTGGAGCGCGACGATGATCGGCCTGTCGCTTGCGGTATTCGGAATCTTGCACGCCCTCGCTCAAGCCTTCGTCACTGGTCCCGCCACCAAACGTTTCGGCGAGAAGCAGGCCATTATCGCCGGCATGGCGGCCGACGCGCTGGGCTACGTCTTGCTGGCGTTCGCGACGCGAGGCTGGATGGCCTTCCCCATTATGATTCTTCTCGCTTCCGGCGGCATCGGGATGCCCGCGTTGCAGGCCATGCTGTCCAGGCAGGTAGATGACGACCATCAGGGACAGCTTCAAGGATCGCTCGCGGCTCTTACCAGCCTAACTTCGATCACTGGACCGCTGATCGTCACGGCGATTTATGCCGCCTCGGCGAGCACATGGAACGGGTTGGCATGGATTGTAGGCGCCGCCCTATACCTTGTCTGCCTCCCCGCGTTGCGTCGCGGTGCATGGAGCCGGGCCACCTCGACCTGA",
+      "color": null,
+      "qualifiers": {
+        "gene": [
+          "tet"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ],
+        "product": [
+          "tetracycline resistance protein"
+        ],
+        "protein_id": [
+          "AAB59735.1"
+        ],
+        "translation": [
+          "MKSNNALIVILGTVTLDAVGIGLVMPVLPGLLRDIVHSDSIASHYGVLLALYALMQFLCAPVLGALSDRFGRRPVLLASLLGATIDYAIMATTPVLWILYAGRIVAGITGATGAVAGAYIADITDGEDRARHFGLMSACFGVGMVAGPVAGGLLGAISLHAPFLAAAVLNGLNLLLGCFLMQESHKGERRPMPLRAFNPVSSFRWARGMTIVAALMTVFFIMQLVGQVPAALWVIFGEDRFRWSATMIGLSLAVFGILHALAQAFVTGPATKRFGEKQAIIAGMAADALGYVLLAFATRGWMAFPIMILLASGGIGMPALQAMLSRQVDDDHQGQLQGSLAALTSLTSITGPLIVTAIYAASASTWNGLAWIVGAALYLVCLPALRRGAWSRATST"
+        ],
+        "inference": "similar to DNA sequence:INSDC:J01749.1",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/J01749.1"
+      },
+      "notes": "Public INSDC template from J01749.1; source region [85:1276](+). Sequence similarity does not establish function. Review identity, feature boundaries and context."
+    },
+    {
+      "name": "ROP protein",
+      "type": "CDS",
+      "sequence": "GTGACCAAACAGGAAAAAACCGCCCTTAACATGGCCCGCTTTATCAGAAGCCAGACATTAACGCTTCTGGAGAAACTCAACGAGCTGGACGCGGATGAACAGGCAGACATCTGTGAATCGCTTCACGACCACGCTGATGAGCTTTACCGCAGCTGCCTCGCGCGTTTCGGTGATGACGGTGAAAACCTCTGA",
+      "color": null,
+      "qualifiers": {
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ],
+        "product": [
+          "ROP protein"
+        ],
+        "protein_id": [
+          "AAB59736.1"
+        ],
+        "translation": [
+          "MTKQEKTALNMARFIRSQTLTLLEKLNELDADEQADICESLHDHADELYRSCLARFGDDGENL"
+        ],
+        "inference": "similar to DNA sequence:INSDC:J01749.1",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/J01749.1"
+      },
+      "notes": "Public INSDC template from J01749.1; source region [1914:2106](+). Sequence similarity does not establish function. Review identity, feature boundaries and context."
+    },
+    {
+      "name": "bla",
+      "type": "CDS",
+      "sequence": "ATGAGTATTCAACATTTCCGTGTCGCCCTTATTCCCTTTTTTGCGGCATTTTGCCTTCCTGTTTTTGCTCACCCAGAAACGCTGGTGAAAGTAAAAGATGCTGAAGATCAGTTGGGTGCACGAGTGGGTTACATCGAACTGGATCTCAACAGCGGTAAGATCCTTGAGAGTTTTCGCCCCGAAGAACGTTTTCCAATGATGAGCACTTTTAAAGTTCTGCTATGTGGCGCGGTATTATCCCGTGTTGACGCCGGGCAAGAGCAACTCGGTCGCCGCATACACTATTCTCAGAATGACTTGGTTGAGTACTCACCAGTCACAGAAAAGCATCTTACGGATGGCATGACAGTAAGAGAATTATGCAGTGCTGCCATAACCATGAGTGATAACACTGCGGCCAACTTACTTCTGACAACGATCGGAGGACCGAAGGAGCTAACCGCTTTTTTGCACAACATGGGGGATCATGTAACTCGCCTTGATCGTTGGGAACCGGAGCTGAATGAAGCCATACCAAACGACGAGCGTGACACCACGATGCCTGCAGCAATGGCAACAACGTTGCGCAAACTATTAACTGGCGAACTACTTACTCTAGCTTCCCGGCAACAATTAATAGACTGGATGGAGGCGGATAAAGTTGCAGGACCACTTCTGCGCTCGGCCCTTCCGGCTGGCTGGTTTATTGCTGATAAATCTGGAGCCGGTGAGCGTGGGTCTCGCGGTATCATTGCAGCACTGGGGCCAGATGGTAAGCCCTCCCGTATCGTAGTTATCTACACGACGGGGAGTCAGGCAACTATGGATGAACGAAATAGACAGATCGCTGAGATAGGTGCCTCACTGATTAAGCATTGGTAA",
+      "color": null,
+      "qualifiers": {
+        "gene": [
+          "bla"
+        ],
+        "note": [
+          "E-286"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ],
+        "product": [
+          "beta-lactamase"
+        ],
+        "protein_id": [
+          "AAB59737.1"
+        ],
+        "translation": [
+          "MSIQHFRVALIPFFAAFCLPVFAHPETLVKVKDAEDQLGARVGYIELDLNSGKILESFRPEERFPMMSTFKVLLCGAVLSRVDAGQEQLGRRIHYSQNDLVEYSPVTEKHLTDGMTVRELCSAAITMSDNTAANLLLTTIGGPKELTAFLHNMGDHVTRLDRWEPELNEAIPNDERDTTMPAAMATTLRKLLTGELLTLASRQQLIDWMEADKVAGPLLRSALPAGWFIADKSGAGERGSRGIIAALGPDGKPSRIVVIYTTGSQATMDERNRQIAEIGASLIKHW"
+        ],
+        "inference": "similar to DNA sequence:INSDC:J01749.1",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/J01749.1"
+      },
+      "notes": "Public INSDC template from J01749.1; source region [3292:4153](-). Sequence similarity does not establish function. Review identity, feature boundaries and context."
+    },
+    {
+      "name": "p15A origin of replication",
+      "type": "rep_origin",
+      "sequence": "GCGCTAGCGGAGTGTATACTGGCTTACTATGTTGGCACTGATGAGGGTGTCAGTGAAGTGCTTCATGTGGCAGGAGAAAAAAGGCTGCACCGGTGCGTCAGCAGAATATGTGATACAGGATATATTCCGCTTCCTCGCTCACTGACTCGCTACGCTCGGTCGTTCGACTGCGGCGAGCGGAAATGGCTTACGAACGGGGCGGAGATTTCCTGGAAGATGCCAGGAAGATACTTAACAGGGAAGTGAGAGGGCCGCGGCAAAGCCGTTTTTCCATAGGCTCCGCCCCCCTGACAAGCATCACGAAATCTGACGCTCAAATCAGTGGTGGCGAAACCCGACAGGACTATAAAGATACCAGGCGTTTCCCCCTGGCGGCTCCCTCGTGCGCTCTCCTGTTCCTGCCTTTCGGTTTACCGGTGTCATTCCGCTGTTATGGCCGCGTTTGTCTCATTCCACGCCTGACACTCAGTTCCGGGTAGGCAGTTCGCTCCAAGCTGGACTGTATGCACGAACCCCCCGTTCAGTCCGACCGCTGCGCCTTATCCGGTAACTATCGTCTTGAGTCCAACCCGGAAAGACATGCAAAAGCACCACTGGCAGCAGCCACTGGTAATTGATTTAGAGGAGTTAGTCTTGAAGTCATGCGCCGGTTAAGGCTAAACTGAAAGGACAAGTTTTGGTGACTGCGCTCCTCCAAGCCAGTTACCTCGGTTCAAAGAGTTGGTAGCTCAGAGAACCTTCGAAAAACCGCCCTGCAAGGCGGTTTTTTCGTTTTCAGAGCAAGAGATTACGCGCAGACCAAAACGATCTCAAGAAGATCATCTTATTAATCAGATAAAATATTTCTAGATTTCAGTGCAATTTATCTCTTCAAATGTAGCACCTGAAGTCAGCCCCATACGATATAAGTTGT",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "p15A origin of replication"
+        ],
+        "inference": "similar to DNA sequence:INSDC:X06403.1",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/X06403.1"
+      },
+      "notes": "Public INSDC template from X06403.1; source region [580:1493](+). Sequence similarity does not establish function. Review identity, feature boundaries and context."
+    },
+    {
+      "name": "egfp",
+      "type": "CDS",
+      "sequence": "ATGGTGAGCAAGGGCGAGGAGCTGTTCACCGGGGTGGTGCCCATCCTGGTCGAGCTGGACGGCGACGTAAACGGCCACAAGTTCAGCGTGTCCGGCGAGGGCGAGGGCGATGCCACCTACGGCAAGCTGACCCTGAAGTTCATCTGCACCACCGGCAAGCTGCCCGTGCCCTGGCCCACCCTCGTGACCACCCTGACCTACGGCGTGCAGTGCTTCAGCCGCTACCCCGACCACATGAAGCAGCACGACTTCTTCAAGTCCGCCATGCCCGAAGGCTACGTCCAGGAGCGCACCATCTTCTTCAAGGACGACGGCAACTACAAGACCCGCGCCGAGGTGAAGTTCGAGGGCGACACCCTGGTGAACCGCATCGAGCTGAAGGGCATCGACTTCAAGGAGGACGGCAACATCCTGGGGCACAAGCTGGAGTACAACTACAACAGCCACAACGTCTATATCATGGCCGACAAGCAGAAGAACGGCATCAAGGTGAACTTCAAGATCCGCCACAACATCGAGGACGGCAGCGTGCAGCTCGCCGACCACTACCAGCAGAACACCCCCATCGGCGACGGCCCCGTGCTGCTGCCCGACAACCACTACCTGAGCACCCAGTCCGCCCTGAGCAAAGACCCCAACGAGAAGCGCGATCACATGGTCCTGCTGGAGTTCGTGACCGCCGCCGGGATCACTCTCGGCATGGACGAGCTGTACAAGTAA",
+      "color": null,
+      "qualifiers": {
+        "gene": [
+          "egfp"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ],
+        "product": [
+          "enhanced green fluorescent protein"
+        ],
+        "protein_id": [
+          "AAB02574.1"
+        ],
+        "translation": [
+          "MVSKGEELFTGVVPILVELDGDVNGHKFSVSGEGEGDATYGKLTLKFICTTGKLPVPWPTLVTTLTYGVQCFSRYPDHMKQHDFFKSAMPEGYVQERTIFFKDDGNYKTRAEVKFEGDTLVNRIELKGIDFKEDGNILGHKLEYNYNSHNVYIMADKQKNGIKVNFKIRHNIEDGSVQLADHYQQNTPIGDGPVLLPDNHYLSTQSALSKDPNEKRDHMVLLEFVTAAGITLGMDELYK"
+        ],
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U55762.1",
+        "inference": "similar to DNA sequence:INSDC:U55762.1"
+      },
+      "notes": "Public INSDC U55762.1 feature [678:1398](+); reviewed 2026-11-18. Review identity and context before annotation."
+    },
+    {
+      "name": "neomycin phosphotransferase",
+      "type": "CDS",
+      "sequence": "ATGATTGAACAAGATGGATTGCACGCAGGTTCTCCGGCCGCTTGGGTGGAGAGGCTATTCGGCTATGACTGGGCACAACAGACAATCGGCTGCTCTGATGCCGCCGTGTTCCGGCTGTCAGCGCAGGGGCGCCCGGTTCTTTTTGTCAAGACCGACCTGTCCGGTGCCCTGAATGAACTGCAAGACGAGGCAGCGCGGCTATCGTGGCTGGCCACGACGGGCGTTCCTTGCGCAGCTGTGCTCGACGTTGTCACTGAAGCGGGAAGGGACTGGCTGCTATTGGGCGAAGTGCCGGGGCAGGATCTCCTGTCATCTCACCTTGCTCCTGCCGAGAAAGTATCCATCATGGCTGATGCAATGCGGCGGCTGCATACGCTTGATCCGGCTACCTGCCCATTCGACCACCAAGCGAAACATCGCATCGAGCGAGCACGTACTCGGATGGAAGCCGGTCTTGTCGATCAGGATGATCTGGACGAAGAGCATCAGGGGCTCGCGCCAGCCGAACTGTTCGCCAGGCTCAAGGCGAGCATGCCCGACGGCGAGGATCTCGTCGTGACCCATGGCGATGCCTGCTTGCCGAATATCATGGTGGAAAATGGCCGCTTTTCTGGATTCATCGACTGTGGCCGGCTGGGTGTGGCGGACCGCTATCAGGACATAGCGTTGGCTACCCGTGATATTGCTGAAGAGCTTGGCGGCGAATGGGCTGACCGCTTCCTCGTGCTTTACGGTATCGCCGCTCCCGATTCGCAGCGCATCGCCTTCTATCGCCTTCTTGACGAGTTCTTCTGA",
+      "color": null,
+      "qualifiers": {
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ],
+        "product": [
+          "neomycin phosphotransferase"
+        ],
+        "protein_id": [
+          "AAB02575.1"
+        ],
+        "translation": [
+          "MIEQDGLHAGSPAAWVERLFGYDWAQQTIGCSDAAVFRLSAQGRPVLFVKTDLSGALNELQDEAARLSWLATTGVPCAAVLDVVTEAGRDWLLLGEVPGQDLLSSHLAPAEKVSIMADAMRRLHTLDPATCPFDHQAKHRIERARTRMEAGLVDQDDLDEEHQGLAPAELFARLKASMPDGEDLVVTHGDACLPNIMVENGRFSGFIDCGRLGVADRYQDIALATRDIAEELGGEWADRFLVLYGIAAPDSQRIAFYRLLDEFF"
+        ],
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U55762.1",
+        "inference": "similar to DNA sequence:INSDC:U55762.1"
+      },
+      "notes": "Public INSDC U55762.1 feature [2628:3423](+); reviewed 2026-11-18. Review identity and context before annotation."
+    },
+    {
+      "name": "lacZ-alpha",
+      "type": "CDS",
+      "sequence": "ATGACCATGATTACGCCAAGCTTGCATGCCTGCAGGTCGACTCTAGAGGATCCCCGGGTACCGAGCTCGAATTCACTGGCCGTCGTTTTACAACGTCGTGACTGGGAAAACCCTGGCGTTACCCAACTTAATCGCCTTGCAGCACATCCCCCTTTCGCCAGCTGGCGTAATAGCGAAGAGGCCCGCACCGATCGCCCTTCCCAACAGTTGCGCAGCCTGAATGGCGAATGGCGCCTGATGCGGTATTTTCTCCTTACGCATCTGTGCGGTATTTCACACCGCATATGGTGCACTCTCAGTACAATCTGCTCTGATGCCGCATAG",
+      "color": null,
+      "qualifiers": {
+        "citation": "https://www.neb.com/-/media/nebus/page-images/tools-and-resources/interactive-tools/dna-sequences-and-maps/puc19_map.pdf",
+        "source_accession": "L09137.2",
+        "source_region_1based": "469..146",
+        "inference": "similar to DNA sequence:INSDC:L09137.2; coordinates:NEB pUC19 map",
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ]
+      },
+      "notes": "pUC19 template from public record L09137.2, reverse-strand bases 146–469; coordinates reviewed against the NEB pUC19 map on 2026-11-18. Exact identity is a sequence match, not functional validation."
+    },
+    {
+      "name": "pMB1 origin (pUC variant)",
+      "type": "rep_origin",
+      "sequence": "TTGAGATCCTTTTTTTCTGCGCGTAATCTGCTGCTTGCAAACAAAAAAACCACCGCTACCAGCGGTGGTTTGTTTGCCGGATCAAGAGCTACCAACTCTTTTTCCGAAGGTAACTGGCTTCAGCAGAGCGCAGATACCAAATACTGTTCTTCTAGTGTAGCCGTAGTTAGGCCACCACTTCAAGAACTCTGTAGCACCGCCTACATACCTCGCTCTGCTAATCCTGTTACCAGTGGCTGCTGCCAGTGGCGATAAGTCGTGTCTTACCGGGTTGGACTCAAGACGATAGTTACCGGATAAGGCGCAGCGGTCGGGCTGAACGGGGGGTTCGTGCACACAGCCCAGCTTGGAGCGAACGACCTACACCGAACTGAGATACCTACAGCGTGAGCTATGAGAAAGCGCCACGCTTCCCGAAGGGAGAAAGGCGGACAGGTATCCGGTAAGCGGCAGGGTCGGAACAGGAGAGCGCACGAGGGAGCTTCCAGGGGGAAACGCCTGGTATCTTTATAGTCCTGTCGGGTTTCGCCACCTCTGACTTGAGCGTCGATTTTTGTGATGCTCGTCAGGGGGGCGGAGCCTATGGAAA",
+      "color": null,
+      "qualifiers": {
+        "citation": "https://www.neb.com/-/media/nebus/page-images/tools-and-resources/interactive-tools/dna-sequences-and-maps/puc19_map.pdf",
+        "source_accession": "L09137.2",
+        "source_region_1based": "1455..867",
+        "inference": "similar to DNA sequence:INSDC:L09137.2; coordinates:NEB pUC19 map"
+      },
+      "notes": "pUC19 template from public record L09137.2, reverse-strand bases 867–1455; coordinates reviewed against the NEB pUC19 map on 2026-11-18. Exact identity is a sequence match, not functional validation."
+    },
+    {
+      "name": "bla",
+      "type": "CDS",
+      "sequence": "ATGAGTATTCAACATTTCCGTGTCGCCCTTATTCCCTTTTTTGCGGCATTTTGCCTTCCTGTTTTTGCTCACCCAGAAACGCTGGTGAAAGTAAAAGATGCTGAAGATCAGTTGGGTGCACGAGTGGGTTACATCGAACTGGATCTCAACAGCGGTAAGATCCTTGAGAGTTTTCGCCCCGAAGAACGTTTTCCAATGATGAGCACTTTTAAAGTTCTGCTATGTGGCGCGGTATTATCCCGTATTGACGCCGGGCAAGAGCAACTCGGTCGCCGCATACACTATTCTCAGAATGACTTGGTTGAGTACTCACCAGTCACAGAAAAGCATCTTACGGATGGCATGACAGTAAGAGAATTATGCAGTGCTGCCATAACCATGAGTGATAACACTGCGGCCAACTTACTTCTGACAACGATCGGAGGACCGAAGGAGCTAACCGCTTTTTTGCACAACATGGGGGATCATGTAACTCGCCTTGATCGTTGGGAACCGGAGCTGAATGAAGCCATACCAAACGACGAGCGTGACACCACGATGCCTGTAGCAATGGCAACAACGTTGCGCAAACTATTAACTGGCGAACTACTTACTCTAGCTTCCCGGCAACAATTAATAGACTGGATGGAGGCGGATAAAGTTGCAGGACCACTTCTGCGCTCGGCCCTTCCGGCTGGCTGGTTTATTGCTGATAAATCTGGAGCCGGTGAGCGTGGGTCTCGCGGTATCATTGCAGCACTGGGGCCAGATGGTAAGCCCTCCCGTATCGTAGTTATCTACACGACGGGGAGTCAGGCAACTATGGATGAACGAAATAGACAGATCGCTGAGATAGGTGCCTCACTGATTAAGCATTGGTAA",
+      "color": null,
+      "qualifiers": {
+        "citation": "https://www.neb.com/-/media/nebus/page-images/tools-and-resources/interactive-tools/dna-sequences-and-maps/puc19_map.pdf",
+        "source_accession": "L09137.2",
+        "source_region_1based": "2486..1626",
+        "inference": "similar to DNA sequence:INSDC:L09137.2; coordinates:NEB pUC19 map",
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ]
+      },
+      "notes": "pUC19 template from public record L09137.2, reverse-strand bases 1626–2486; coordinates reviewed against the NEB pUC19 map on 2026-11-18. Exact identity is a sequence match, not functional validation."
+    },
+    {
+      "name": "phage f1 replication origin",
+      "type": "rep_origin",
+      "sequence": "ACGCGCCCTGTAGCGGCGCATTAAGCGCGGCGGGTGTGGTGGTTACGCGCAGCGTGACCGCTACACTTGCCAGCGCCCTAGCGCCCGCTCCTTTCGCTTTCTTCCCTTCCTTTCTCGCCACGTTCGCCGGCTTTCCCCGTCAAGCTCTAAATCGGGGGCTCCCTTTAGGGTTCCGATTTAGTGCTTTACGGCACCTCGACCCCAAAAAACTTGATTAGGGTGATGGTTCACGTAGTGGGCCATCGCCCTGATAGACGGTTTTTCGCCCTTTGACGTTGGAGTCCACGTTCTTTAATAGTGGACTCTTGTTCCAAACTGGAACAACACTCAACCCTATCTCGGTCTATTCTTTTGATTTATAAGGGATTTTGCCGATTTCGGCCTATTGGTTAAAAAATGAGCTGATTTAACAAAAATTTAACGCGAATTTTAACAAAATATTAACGTTTACAATTT",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "phage f1 replication origin"
+        ],
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/EF442785.1",
+        "inference": "similar to DNA sequence:INSDC:EF442785.1"
+      },
+      "notes": "Public INSDC EF442785.1 region [11:467](+); reviewed 2026-11-18. Exact sequence matches require contextual review."
+    },
+    {
+      "name": "aph",
+      "type": "CDS",
+      "sequence": "ATGAGCCATATTCAACGGGAAACGTCTTGCTCTAGGCCGCGATTAAATTCCAACATGGATGCTGATTTATATGGGTATAAATGGGCTCGCGATAATGTCGGGCAATCAGGTGCGACAATCTATCGATTGTATGGGAAGCCCGATGCGCCAGAGTTGTTTCTGAAACATGGCAAAGGTAGCGTTGCCAATGATGTTACAGATGAGATGGTCAGACTAAACTGGCTGACGGAATTTATGCCTCTTCCGACCATCAAGCATTTTATCCGTACTCCTGATGATGCATGGTTACTCACCACTGCGATCCCCGGGAAAACAGCATTCCAGGTATTAGAAGAATATCCTGATTCAGGTGAAAATATTGTTGATGCGCTGGCAGTGTTCCTGCGCCGGTTGCATTCGATTCCTGTTTGTAATTGTCCTTTTAACAGCGATCGCGTATTTCGTCTCGCTCAGGCGCAATCACGAATGAATAACGGTTTGGTTGATGCGAGTGATTTTGATGACGAGCGTAATGGCTGGCCTGTTGAACAAGTCTGGAAAGAAATGCATAAACTTTTGCCATTCTCACCGGATTCAGTCGTCACTCATGGTGATTTCTCACTTGATAACCTTATTTTTGACGAGGGGAAATTAATAGGTTGTATTGATGTTGGACGAGTCGGAATCGCAGACCGATACCAGGATCTTGCCATCCTATGGAACTGCCTCGGTGAGTTTTCTCCTTCATTACAGAAACGGCTTTTTCAAAAATATGGTATTGATAATCCTGATATGAATAAATTGCAGTTTCATTTGATGCTCGATGAGTTTTTCTAA",
+      "color": null,
+      "qualifiers": {
+        "gene": [
+          "aph"
+        ],
+        "note": [
+          "kanamycin resistance protein"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ],
+        "product": [
+          "aminoglycoside 3'-phosphotransferase"
+        ],
+        "protein_id": [
+          "ABP57185.1"
+        ],
+        "translation": [
+          "MSHIQRETSCSRPRLNSNMDADLYGYKWARDNVGQSGATIYRLYGKPDAPELFLKHGKGSVANDVTDEMVRLNWLTEFMPLPTIKHFIRTPDDAWLLTTAIPGKTAFQVLEEYPDSGENIVDALAVFLRRLHSIPVCNCPFNSDRVFRLAQAQSRMNNGLVDASDFDDERNGWPVEQVWKEMHKLLPFSPDSVVTHGDFSLDNLIFDEGKLIGCIDVGRVGIADRYQDLAILWNCLGEFSPSLQKRLFQKYGIDNPDMNKLQFHLMLDEFF"
+        ],
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/EF442785.1",
+        "inference": "similar to DNA sequence:INSDC:EF442785.1"
+      },
+      "notes": "Public INSDC EF442785.1 region [559:1375](-); reviewed 2026-11-18. Exact sequence matches require contextual review."
+    },
+    {
+      "name": "lacI",
+      "type": "CDS",
+      "sequence": "GTGAAACCAGTAACGTTATACGATGTCGCAGAGTATGCCGGTGTCTCTTATCAGACCGTTTCCCGCGTGGTGAACCAGGCCAGCCACGTTTCTGCGAAAACGCGGGAAAAAGTGGAAGCGGCGATGGCGGAGCTGAATTACATTCCCAACCGCGTGGCACAACAACTGGCGGGCAAACAGTCGTTGCTGATTGGCGTTGCCACCTCCAGTCTGGCCCTGCACGCGCCGTCGCAAATTGTCGCGGCGATTAAATCTCGCGCCGATCAACTGGGTGCCAGCGTGGTGGTGTCGATGGTAGAACGAAGCGGCGTCGAAGCCTGTAAAGCGGCGGTGCACAATCTTCTCGCGCAACGCGTCAGTGGGCTGATCATTAACTATCCGCTGGATGACCAGGATGCCATTGCTGTGGAAGCTGCCTGCACTAATGTTCCGGCGTTATTTCTTGATGTCTCTGACCAGACACCCATCAACAGTATTATTTTCTCCCATGAAGACGGTACGCGACTGGGCGTGGAGCATCTGGTCGCATTGGGTCACCAGCAAATCGCGCTGTTAGCGGGCCCATTAAGTTCTGTCTCGGCGCGTCTGCGTCTGGCTGGCTGGCATAAATATCTCACTCGCAATCAAATTCAGCCGATAGCGGAACGGGAAGGCGACTGGAGTGCCATGTCCGGTTTTCAACAAACCATGCAAATGCTGAATGAGGGCATCGTTCCCACTGCGATGCTGGTTGCCAACGATCAGATGGCGCTGGGCGCAATGCGCGCCATTACCGAGTCCGGGCTGCGCGTTGGTGCGGATATCTCGGTAGTGGGATACGACGATACCGAAGACAGCTCATGTTATATCCCGCCGTTAACCACCATCAAACAGGATTTTCGCCTGCTGGGGCAAACCAGCGTGGACCGCTTGCTGCAACTCTCTCAGGGCCAGGCGGTGAAGGGCAATCAGCTGTTGCCCGTCTCACTGGTGAAAAGAAAAACCACCCTGGCGCCCAATACGCAAACCGCCTCTCCCCGCGCGTTGGCCGATTCATTAATGCAGCTGGCACGACAGGTTTCCCGACTGGAAAGCGGGCAGTGA",
+      "color": null,
+      "qualifiers": {
+        "gene": [
+          "lacI"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ],
+        "product": [
+          "lac repressor"
+        ],
+        "protein_id": [
+          "ABP57186.1"
+        ],
+        "translation": [
+          "MKPVTLYDVAEYAGVSYQTVSRVVNQASHVSAKTREKVEAAMAELNYIPNRVAQQLAGKQSLLIGVATSSLALHAPSQIVAAIKSRADQLGASVVVSMVERSGVEACKAAVHNLLAQRVSGLIINYPLDDQDAIAVEAACTNVPALFLDVSDQTPINSIIFSHEDGTRLGVEHLVALGHQQIALLAGPLSSVSARLRLAGWHKYLTRNQIQPIAEREGDWSAMSGFQQTMQMLNEGIVPTAMLVANDQMALGAMRAITESGLRVGADISVVGYDDTEDSSCYIPPLTTIKQDFRLLGQTSVDRLLQLSQGQAVKGNQLLPVSLVKRKTTLAPNTQTASPRALADSLMQLARQVSRLESGQ"
+        ],
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/EF442785.1",
+        "inference": "similar to DNA sequence:INSDC:EF442785.1"
+      },
+      "notes": "Public INSDC EF442785.1 region [3514:4597](-); reviewed 2026-11-18. Exact sequence matches require contextual review."
+    },
+    {
+      "name": "T7 promoter",
+      "type": "promoter",
+      "sequence": "TAATACGACTCACTATA",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "promoter"
+        ],
+        "note": [
+          "T7"
+        ],
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/EF442785.1",
+        "inference": "similar to DNA sequence:INSDC:EF442785.1"
+      },
+      "notes": "Public INSDC EF442785.1 region [4983:5000](+); reviewed 2026-11-18. Exact sequence matches require contextual review."
+    },
+    {
+      "name": "T7 terminator",
+      "type": "terminator",
+      "sequence": "TAGCATAACCCCTTGGGGCCTCTAAACGGGTCTTGAGGGGTTTTTTG",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "terminator"
+        ],
+        "note": [
+          "T7"
+        ],
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/EF442785.1",
+        "inference": "similar to DNA sequence:INSDC:EF442785.1"
+      },
+      "notes": "Public INSDC EF442785.1 region [7256:7303](+); reviewed 2026-11-18. Exact sequence matches require contextual review."
+    },
+    {
+      "name": "tac promoter",
+      "type": "promoter",
+      "sequence": "TTGACAATTAATCATCGGCTCGTATAATG",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "promoter"
+        ],
+        "standard_name": [
+          "tac"
+        ],
+        "note": [
+          "tac promoter for inducible expression of glutathione S-transferase"
+        ],
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U13853.1",
+        "inference": "similar to DNA sequence:INSDC:U13853.1"
+      },
+      "notes": "Public INSDC U13853.1 region [182:211](+); reviewed 2026-11-18. Exact sequence matches require contextual review."
+    },
+    {
+      "name": "lac operator (repressor binding)",
+      "type": "protein_bind",
+      "sequence": "AATTGTGAGCGGATAACAATT",
+      "color": null,
+      "qualifiers": {
+        "bound_moiety": [
+          "lac repressor protein"
+        ],
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U13853.1",
+        "inference": "similar to DNA sequence:INSDC:U13853.1"
+      },
+      "notes": "Public INSDC U13853.1 region [216:237](+); reviewed 2026-11-18. Exact sequence matches require contextual review."
+    },
+    {
+      "name": "glutathione S-transferase",
+      "type": "CDS",
+      "sequence": "ATGTCCCCTATACTAGGTTATTGGAAAATTAAGGGCCTTGTGCAACCCACTCGACTTCTTTTGGAATATCTTGAAGAAAAATATGAAGAGCATTTGTATGAGCGCGATGAAGGTGATAAATGGCGAAACAAAAAGTTTGAATTGGGTTTGGAGTTTCCCAATCTTCCTTATTATATTGATGGTGATGTTAAATTAACACAGTCTATGGCCATCATACGTTATATAGCTGACAAGCACAACATGTTGGGTGGTTGTCCAAAAGAGCGTGCAGAGATTTCAATGCTTGAAGGAGCGGTTTTGGATATTAGATACGGTGTTTCGAGAATTGCATATAGTAAAGACTTTGAAACTCTCAAAGTTGATTTTCTTAGCAAGCTACCTGAAATGCTGAAAATGTTCGAAGATCGTTTATGTCATAAAACATATTTAAATGGTGATCATGTAACCCATCCTGACTTCATGTTGTATGACGCTCTTGATGTTGTTTTATACATGGACCCAATGTGCCTGGATGCGTTCCCAAAATTAGTTTGTTTTAAAAAACGTATTGAAGCTATCCCACAAATTGATAAGTACTTGAAATCCAGCAAGTATATAGCATGGCCTTTGCAGGGCTGGCAAGCCACGTTTGGTGGTGGCGACCATCCTCCAAAATCGGATCTGGTTCCGCGTGGATCCCCGGAATTCCCGGGTCGACTCGAGCGGCCGCATCGTGACTGA",
+      "color": null,
+      "qualifiers": {
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U13853.1",
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ],
+        "organism": [
+          "Schistosoma japonicum"
+        ],
+        "product": [
+          "glutathione S-transferase"
+        ],
+        "protein_id": [
+          "AAA57098.1"
+        ],
+        "translation": [
+          "MSPILGYWKIKGLVQPTRLLLEYLEEKYEEHLYERDEGDKWRNKKFELGLEFPNLPYYIDGDVKLTQSMAIIRYIADKHNMLGGCPKERAEISMLEGAVLDIRYGVSRIAYSKDFETLKVDFLSKLPEMLKMFEDRLCHKTYLNGDHVTHPDFMLYDALDVVLYMDPMCLDAFPKLVCFKKRIEAIPQIDKYLKSSKYIAWPLQGWQATFGGGDHPPKSDLVPRGSPEFPGRLERPHRD"
+        ],
+        "inference": "similar to DNA sequence:INSDC:U13853.1"
+      },
+      "notes": "Public INSDC U13853.1 region [257:977](+); reviewed 2026-11-18. Exact sequence matches require contextual review."
+    },
+    {
+      "name": "bla promoter",
+      "type": "promoter",
+      "sequence": "TTCAAATATGTATCCGCTCATGAGACAAT",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "promoter"
+        ],
+        "gene": [
+          "bla"
+        ],
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U13853.1",
+        "inference": "similar to DNA sequence:INSDC:U13853.1"
+      },
+      "notes": "Public INSDC U13853.1 region [1306:1335](+); reviewed 2026-11-18. Exact sequence matches require contextual review."
+    },
+    {
+      "name": "lacIq",
+      "type": "CDS",
+      "sequence": "GTGAAACCAGTAACGTTATACGATGTCGCAGAGTATGCCGGTGTCTCTTATCAGACCGTTTCCCGCGTGGTGAACCAGGCCAGCCACGTTTCTGCGAAAACGCGGGAAAAAGTGGAAGCGGCGATGGCGGAGCTGAATTACATTCCCAACCGCGTGGCACAACAACTGGCGGGCAAACAGTCGTTGCTGATTGGCGTTGCCACCTCCAGTCTGGCCCTGCACGCGCCGTCGCAAATTGTCGCGGCGATTAAATCTCGCGCCGATCAACTGGGTGCCAGCGTGGTGGTGTCGATGGTAGAACGAAGCGGCGTCGAAGCCTGTAAAGCGGCGGTGCACAATCTTCTCGCGCAACGCGTCAGTGGGCTGATCATTAACTATCCGCTGGATGACCAGGATGCCATTGCTGTGGAAGCTGCCTGCACTAATGTTCCGGCGTTATTTCTTGATGTCTCTGACCAGACACCCATCAACAGTATTATTTTCTCCCATGAAGACGGTACGCGACTGGGCGTGGAGCATCTGGTCGCATTGGGTCACCAGCAAATCGCGCTGTTAGCGGGCCCATTAAGTTCTGTCTCGGCGCGTCTGCGTCTGGCTGGCTGGCATAAATATCTCACTCGCAATCAAATTCAGCCGATAGCGGAACGGGAAGGCGACTGGAGTGCCATGTCCGGTTTTCAACAAACCATGCAAATGCTGAATGAGGGCATCGTTCCCACTGCGATGCTGGTTGCCAACGATCAGATGGCGCTGGGCGCAATGCGCGCCATTACCGAGTCCGGGCTGCGCGTTGGTGCGGATATCTCGGTAGTGGGATACGACGATACCGAAGACAGCTCATGTTATATCCCGCCGTTAACCACCATCAAACAGGATTTTCGCCTGCTGGGGCAAACCAGCGTGGACCGCTTGCTGCAACTCTCTCAGGGCCAGGCGGTGAAGGGCAATCAGCTGTTGCCCGTCTCACTGGTGAAAAGAAAAACCACCCTGGCGCCCAATACGCAAACCGCCTCTCCCCGCGCGTTGGCCGATTCATTAATGCAGCTGGCACGACAGGTTTCCCGACTGGAAAGCGGGCAGTGA",
+      "color": null,
+      "qualifiers": {
+        "gene": [
+          "lacIq"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ],
+        "product": [
+          "lac repressor"
+        ],
+        "protein_id": [
+          "AAA57100.1"
+        ],
+        "translation": [
+          "MKPVTLYDVAEYAGVSYQTVSRVVNQASHVSAKTREKVEAAMAELNYIPNRVAQQLAGKQSLLIGVATSSLALHAPSQIVAAIKSRADQLGASVVVSMVERSGVEACKAAVHNLLAQRVSGLIINYPLDDQDAIAVEAACTNVPALFLDVSDQTPINSIIFSHEDGTRLGVEHLVALGHQQIALLAGPLSSVSARLRLAGWHKYLTRNQIQPIAEREGDWSAMSGFQQTMQMLNEGIVPTAMLVANDQMALGAMRAITESGLRVGADISVVGYDDTEDSSCYIPPLTTIKQDFRLLGQTSVDRLLQLSQGQAVKGNQLLPVSLVKRKTTLAPNTQTASPRALADSLMQLARQVSRLESGQ"
+        ],
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U13853.1",
+        "inference": "similar to DNA sequence:INSDC:U13853.1"
+      },
+      "notes": "Public INSDC U13853.1 region [3317:4400](+); reviewed 2026-11-18. Exact sequence matches require contextual review."
+    },
+    {
+      "name": "6xHis affinity tag",
+      "type": "misc_feature",
+      "sequence": "CATCATCATCATCATCAC",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "hexahistidine tag"
+        ],
+        "translation": [
+          "HHHHHH"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "1"
+        ],
+        "gge_peptide_evidence": "Computed in the explicitly annotated public tag frame; sequence identity does not establish activity.",
+        "inference": "similar to DNA sequence:INSDC:EF442785.1",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/EF442785.1",
+        "source_accession": "EF442785.1",
+        "source_region_1based": "5083..5100",
+        "source_sha256": "20510d0e6536e18781a2b41e211e30ef1fee6411304af7a7363cecd0657617f5"
+      },
+      "notes": "Public INSDC template from EF442785.1; exact annotated source region 5083..5100 (+). Tag translation was computed from these annotated boundaries. Exact sequence identity does not establish function, cleavage efficiency, expression or selection performance. Review context."
+    },
+    {
+      "name": "Thrombin cleavage site (pET)",
+      "type": "misc_feature",
+      "sequence": "CTGGTTCCGCGTGGTAGT",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "thrombin cleavage site"
+        ],
+        "translation": [
+          "LVPRGS"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "1"
+        ],
+        "gge_peptide_evidence": "Computed in the explicitly annotated public tag frame; sequence identity does not establish activity.",
+        "inference": "similar to DNA sequence:INSDC:EF442785.1",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/EF442785.1",
+        "source_accession": "EF442785.1",
+        "source_region_1based": "5110..5127",
+        "source_sha256": "20510d0e6536e18781a2b41e211e30ef1fee6411304af7a7363cecd0657617f5"
+      },
+      "notes": "Public INSDC template from EF442785.1; exact annotated source region 5110..5127 (+). Tag translation was computed from these annotated boundaries. Exact sequence identity does not establish function, cleavage efficiency, expression or selection performance. Review context."
+    },
+    {
+      "name": "sacB",
+      "type": "CDS",
+      "sequence": "ATGAACATCAAAAAGTTTGCAAAACAAGCAACAGTATTAACCTTTACTACCGCACTGCTGGCAGGAGGCGCAACTCAAGCGTTTGCGAAAGAAACGAACCAAAAGCCATATAAGGAAACATACGGCATTTCCCATATTACACGCCATGATATGCTGCAAATCCCTGAACAGCAAAAAAATGAAAAATATCAAGTTCCTGAGTTCGATTCGTCCACAATTAAAAATATCTCTTCTGCAAAAGGCCTGGACGTTTGGGACAGCTGGCCATTACAAAACGCTGACGGCACTGTCGCAAACTATCACGGCTACCACATCGTCTTTGCATTAGCCGGAGATCCTAAAAATGCGGATGACACATCGATTTACATGTTCTATCAAAAAGTCGGCGAAACTTCTATTGACAGCTGGAAAAACGCTGGCCGCGTCTTTAAAGACAGCGACAAATTCGATGCAAATGATTCTATCCTAAAAGACCAAACACAAGAATGGTCAGGTTCAGCCACATTTACATCTGACGGAAAAATCCGTTTATTCTACACTGATTTCTCCGGTAAACATTACGGCAAACAAACACTGACAACTGCACAAGTTAACGTATCAGCATCAGACAGCTCTTTGAACATCAACGGTGTAGAGGATTATAAATCAATCTTTGACGGTGACGGAAAAACGTATCAAAATGTACAGCAGTTCATCGATGAAGGCAACTACAGCTCAGGCGACAACCATACGCTGAGAGATCCTCACTACGTAGAAGATAAAGGCCACAAATACTTAGTATTTGAAGCAAACACTGGAACTGAAGATGGCTACCAAGGCGAAGAATCTTTATTTAACAAAGCATACTATGGCAAAAGCACATCATTCTTCCGTCAAGAAAGTCAAAAACTTCTGCAAAGCGATAAAAAACGCACGGCTGAGTTAGCAAACGGCGCTCTCGGTATGATTGAGCTAAACGATGATTACACACTGAAAAAAGTGATGAAACCGCTGATTGCATCTAACACAGTAACAGATGAAATTGAACGCGCGAACGTCTTTAAAATGAACGGCAAATGGTACCTGTTCACTGACTCCCGCGGATCAAAAATGACGATTGACGGCATTACGTCTAACGATATTTACATGCTTGGTTATGTTTCTAATTCTTTAACTGGCCCATACAAGCCGCTGAACAAAACTGGCCTTGTGTTAAAAATGGATCTTGATCCTAACGATGTAACCTTTACTTACTCACACTTCGCTGTACCTCAAGCGAAAGGAAACAATGTCGTGATTACAAGCTATATGACAAACAGAGGATTCTACGCAGACAAACAATCAACGTTTGCGCCTAGCTTCCTGCTGAACATCAAAGGCAAGAAAACATCTGTTGTCAAAGACAGCATCCTTGAACAAGGACAATTAACAGTTAACAAATAA",
+      "color": null,
+      "qualifiers": {
+        "gene": [
+          "sacB"
+        ],
+        "note": [
+          "negative selection gene from Bacillus subtilis; converts sucrose to a toxic product; allows selection of recombinant plasmids on plates containing 5% sucrose"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ],
+        "product": [
+          "levansucrase"
+        ],
+        "protein_id": [
+          "ABP57187.1"
+        ],
+        "translation": [
+          "MNIKKFAKQATVLTFTTALLAGGATQAFAKETNQKPYKETYGISHITRHDMLQIPEQQKNEKYQVPEFDSSTIKNISSAKGLDVWDSWPLQNADGTVANYHGYHIVFALAGDPKNADDTSIYMFYQKVGETSIDSWKNAGRVFKDSDKFDANDSILKDQTQEWSGSATFTSDGKIRLFYTDFSGKHYGKQTLTTAQVNVSASDSSLNINGVEDYKSIFDGDGKTYQNVQQFIDEGNYSSGDNHTLRDPHYVEDKGHKYLVFEANTGTEDGYQGEESLFNKAYYGKSTSFFRQESQKLLQSDKKRTAELANGALGMIELNDDYTLKKVMKPLIASNTVTDEIERANVFKMNGKWYLFTDSRGSKMTIDGITSNDIYMLGYVSNSLTGPYKPLNKTGLVLKMDLDPNDVTFTYSHFAVPQAKGNNVVITSYMTNRGFYADKQSTFAPSFLLNIKGKKTSVVKDSILEQGQLTVNK"
+        ],
+        "inference": "similar to DNA sequence:INSDC:EF442785.1",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/EF442785.1",
+        "source_accession": "EF442785.1",
+        "source_region_1based": "5649..7070",
+        "source_sha256": "20510d0e6536e18781a2b41e211e30ef1fee6411304af7a7363cecd0657617f5"
+      },
+      "notes": "Public INSDC template from EF442785.1; exact annotated source region 5649..7070 (+). Coding translation checked against the public qualifier. Exact sequence identity does not establish function, cleavage efficiency, expression or selection performance. Review context."
+    },
+    {
+      "name": "Thrombin cleavage site (GST)",
+      "type": "misc_feature",
+      "sequence": "CTGGTTCCGCGTGGATCC",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "encodes thrombin recognition site"
+        ],
+        "translation": [
+          "LVPRGS"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "1"
+        ],
+        "gge_peptide_evidence": "Computed in the explicitly annotated public tag frame; sequence identity does not establish activity.",
+        "inference": "similar to DNA sequence:INSDC:U13853.1",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U13853.1",
+        "source_accession": "U13853.1",
+        "source_region_1based": "918..935",
+        "source_sha256": "b6ccebec3672a192f2b9bef9de8f3d6f68df23ea20daf396193ba9e0c198022b"
+      },
+      "notes": "Public INSDC template from U13853.1; exact annotated source region 918..935 (+). Tag translation was computed from these annotated boundaries. Exact sequence identity does not establish function, cleavage efficiency, expression or selection performance. Review context."
+    },
+    {
+      "name": "f1 origin",
+      "type": "rep_origin",
+      "sequence": "ACGCGCCCTGTAGCGGCGCATTAAGCGCGGCGGGTGTGGTGGTTACGCGCAGCGTGACCGCTACACTTGCCAGCGCCCTAGCGCCCGCTCCTTTCGCTTTCTTCCCTTCCTTTCTCGCCACGTTCGCCGGCTTTCCCCGTCAAGCTCTAAATCGGGGGCTCCCTTTAGGGTTCCGATTTAGTGCTTTACGGCACCTCGACCCCAAAAAACTTGATTAGGGTGATGGTTCACGTAGTGGGCCATCGCCCTGATAGACGGTTTTTCGCCCTTTGACGTTGGAGTCCACGTTCTTTAATAGTGGACTCTTGTTCCAAACTGGAACAACACTCAACCCTATCTCGGTCTATTCTTTTGATTTATAAGGGATTTTGCCGATTTCGGCCTATTGGTTAAAAAATGAGCTGATTTAACAAAAATTTAACGCGAATTTTAACAAAATATTAACGCTTACAATTT",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "f1 ori"
+        ],
+        "source_accession": "OQ630424.1",
+        "source_region_1based": "7..462 (+)",
+        "source_sha256": "644626c865b094dc15b071c64ff835020325c6d0590b8afb8d9eaad70c678b68",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/OQ630424.1",
+        "inference": "similar to DNA sequence:INSDC:OQ630424.1"
+      },
+      "notes": "Public INSDC OQ630424.1, exact annotated region 7..462, strand +1. Reviewed 2026-12-05. Source label: f1 ori. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "M13 forward primer site",
+      "type": "primer_bind",
+      "sequence": "GTAAAACGACGGCCAGT",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "M13 fwd"
+        ],
+        "source_accession": "OQ630424.1",
+        "source_region_1based": "603..619 (+)",
+        "source_sha256": "644626c865b094dc15b071c64ff835020325c6d0590b8afb8d9eaad70c678b68",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/OQ630424.1",
+        "inference": "similar to DNA sequence:INSDC:OQ630424.1"
+      },
+      "notes": "Public INSDC OQ630424.1, exact annotated region 603..619, strand +1. Reviewed 2026-12-05. Source label: M13 fwd. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "KS sequencing primer site",
+      "type": "primer_bind",
+      "sequence": "CGAGGTCGACGGTATCG",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "KS primer"
+        ],
+        "source_accession": "OQ630424.1",
+        "source_region_1based": "670..686 (+)",
+        "source_sha256": "644626c865b094dc15b071c64ff835020325c6d0590b8afb8d9eaad70c678b68",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/OQ630424.1",
+        "inference": "similar to DNA sequence:INSDC:OQ630424.1"
+      },
+      "notes": "Public INSDC OQ630424.1, exact annotated region 670..686, strand +1. Reviewed 2026-12-05. Source label: KS primer. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "SK sequencing primer site",
+      "type": "primer_bind",
+      "sequence": "GATCCACTAGTTCTAGA",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "SK primer"
+        ],
+        "source_accession": "OQ630424.1",
+        "source_region_1based": "3539..3555 (+)",
+        "source_sha256": "644626c865b094dc15b071c64ff835020325c6d0590b8afb8d9eaad70c678b68",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/OQ630424.1",
+        "inference": "similar to DNA sequence:INSDC:OQ630424.1"
+      },
+      "notes": "Public INSDC OQ630424.1, exact annotated region 3539..3555, strand +1. Reviewed 2026-12-05. Source label: SK primer. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "M13 reverse primer site",
+      "type": "primer_bind",
+      "sequence": "GTCATAGCTGTTTCCTG",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "M13 rev"
+        ],
+        "source_accession": "OQ630424.1",
+        "source_region_1based": "3631..3647 (+)",
+        "source_sha256": "644626c865b094dc15b071c64ff835020325c6d0590b8afb8d9eaad70c678b68",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/OQ630424.1",
+        "inference": "similar to DNA sequence:INSDC:OQ630424.1"
+      },
+      "notes": "Public INSDC OQ630424.1, exact annotated region 3631..3647, strand +1. Reviewed 2026-12-05. Source label: M13 rev. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "lac operator",
+      "type": "protein_bind",
+      "sequence": "TTGTTATCCGCTCACAA",
+      "color": null,
+      "qualifiers": {
+        "bound_moiety": [
+          "lac operator"
+        ],
+        "source_accession": "OQ630424.1",
+        "source_region_1based": "3655..3671 (+)",
+        "source_sha256": "644626c865b094dc15b071c64ff835020325c6d0590b8afb8d9eaad70c678b68",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/OQ630424.1",
+        "inference": "similar to DNA sequence:INSDC:OQ630424.1"
+      },
+      "notes": "Public INSDC OQ630424.1, exact annotated region 3655..3671, strand +1. Reviewed 2026-12-05. Source label: . Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "lac promoter",
+      "type": "promoter",
+      "sequence": "CAACATACGAGCCGGAAGCATAAAGTGTAAA",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "promoter"
+        ],
+        "note": [
+          "lac promoter"
+        ],
+        "source_accession": "OQ630424.1",
+        "source_region_1based": "3679..3709 (+)",
+        "source_sha256": "644626c865b094dc15b071c64ff835020325c6d0590b8afb8d9eaad70c678b68",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/OQ630424.1",
+        "inference": "similar to DNA sequence:INSDC:OQ630424.1"
+      },
+      "notes": "Public INSDC OQ630424.1, exact annotated region 3679..3709, strand +1. Reviewed 2026-12-05. Source label: lac promoter. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "CAP binding site",
+      "type": "protein_bind",
+      "sequence": "ATGAGTGAGCTAACTCACATTA",
+      "color": null,
+      "qualifiers": {
+        "bound_moiety": [
+          "CAP binding site"
+        ],
+        "source_accession": "OQ630424.1",
+        "source_region_1based": "3724..3745 (+)",
+        "source_sha256": "644626c865b094dc15b071c64ff835020325c6d0590b8afb8d9eaad70c678b68",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/OQ630424.1",
+        "inference": "similar to DNA sequence:INSDC:OQ630424.1"
+      },
+      "notes": "Public INSDC OQ630424.1, exact annotated region 3724..3745, strand +1. Reviewed 2026-12-05. Source label: . Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "pUC high-copy origin",
+      "type": "rep_origin",
+      "sequence": "TTTCCATAGGCTCCGCCCCCCTGACGAGCATCACAAAAATCGACGCTCAAGTCAGAGGTGGCGAAACCCGACAGGACTATAAAGATACCAGGCGTTTCCCCCTGGAAGCTCCCTCGTGCGCTCTCCTGTTCCGACCCTGCCGCTTACCGGATACCTGTCCGCCTTTCTCCCTTCGGGAAGCGTGGCGCTTTCTCATAGCTCACGCTGTAGGTATCTCAGTTCGGTGTAGGTCGTTCGCTCCAAGCTGGGCTGTGTGCACGAACCCCCCGTTCAGCCCGACCGCTGCGCCTTATCCGGTAACTATCGTCTTGAGTCCAACCCGGTAAGACACGACTTATCGCCACTGGCAGCAGCCACTGGTAACAGGATTAGCAGAGCGAGGTATGTAGGCGGTGCTACAGAGTTCTTGAAGTGGTGGCCTAACTACGGCTACACTAGAAGGACAGTATTTGGTATCTGCGCTCTGCTGAAGCCAGTTACCTTCGGAAAAAGAGTTGGTAGCTCTTGATCCGGCAAACAAACCACCGCTGGTAGCGGTGGTTTTTTTGTTTGCAAGCAGCAGATTACGCGCAGAAAAAAAGGATCTCAA",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "high-copy-number origin of replication"
+        ],
+        "source_accession": "OQ630424.1",
+        "source_region_1based": "4033..4621 (+)",
+        "source_sha256": "644626c865b094dc15b071c64ff835020325c6d0590b8afb8d9eaad70c678b68",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/OQ630424.1",
+        "inference": "similar to DNA sequence:INSDC:OQ630424.1"
+      },
+      "notes": "Public INSDC OQ630424.1, exact annotated region 4033..4621, strand +1. Reviewed 2026-12-05. Source label: high-copy-number origin of replication. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "AmpR promoter (extended)",
+      "type": "promoter",
+      "sequence": "ACTCTTCCTTTTTCAATATTATTGAAGCATTTATCAGGGTTATTGTCTCATGAGCGGATACATATTTGAATGTATTTAGAAAAATAAACAAATAGGGGTTCCGCG",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "promoter"
+        ],
+        "note": [
+          "AmpR promoter"
+        ],
+        "source_accession": "OQ630424.1",
+        "source_region_1based": "5653..5757 (+)",
+        "source_sha256": "644626c865b094dc15b071c64ff835020325c6d0590b8afb8d9eaad70c678b68",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/OQ630424.1",
+        "inference": "similar to DNA sequence:INSDC:OQ630424.1"
+      },
+      "notes": "Public INSDC OQ630424.1, exact annotated region 5653..5757, strand +1. Reviewed 2026-12-05. Source label: AmpR promoter. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "EF-1alpha promoter",
+      "type": "promoter",
+      "sequence": "GGCTCCGGTGCCCGTCAGTGGGCAGAGCGCACATCGCCCACAGTCCCCGAGAAGTTGGGGGGAGGGGTCGGCAATTGAACCGGTGCCTAGAGAAGGTGGCGCGGGGTAAACTGGGAAAGTGATGTCGTGTACTGGCTCCGCCTTTTTCCCGAGGGTGGGGGAGAACCGTATATAAGTGCAGTAGTCGCCGTGAACGTTCTTTTTCGCAACGGGTTTGCCGCCAGAACACAGGTAAGTGCCGTGTGTGGTTCCCGCGGGCCTGGCCTCTTTACGGGTTATGGCCCTTGCGTGCCTTGAATTACTTCCACCTGGCTGCAGTACGTGATTCTTGATCCCGAGCTTCGGGTTGGAAGTGGGTGGGAGAGTTCGAGGCCTTGCGCTTAAGGAGCCCCTTCGCCTCGTGCTTGAGTTGAGGCCTGGCCTGGGCGCTGGGGCCGCCGCGTGCGAATCTGGTGGCACCTTCGCGCCTGTCTCGCTGCTTTCGATAAGTCTCTAGCCATTTAAAATTTTTGATGACCTGCTGCGACGCTTTTTTTCTGGCAAGATAGTCTTGTAAATGCGGGCCAAGATCTGCACACTGGTATTTCGGTTTTTGGGGCCGCGGGCGGCGACGGGGCCCGTGCGTCCCAGCGCACATGTTCGGCGAGGCGGGGCCTGCGAGCGCGGCCACCGAGAATCGGACGGGGGTAGTCTCAAGCTGGCCGGCCTGCTCTGGTGCCTGGCCTCGCGCCGCCGTGTATCGCCCCGCCCTGGGCGGCAAGGCTGGCCCGGTCGGCACCAGTTGCGTGAGCGGAAAGATGGCCGCTTCCCGGCCCTGCTGCAGGGAGCTCAAAATGGAGGACGCGGCGCTCGGGAGAGCGGGCGGGTGAGTCACCCACACAAAGGAAAAGGGCCTTTCCGTCCTCAGCCGTCGCTTCATGTGACTCCACGGAGTACCGGGCGCCGTCCAGGCACCTCGATTAGTTCTCGAGCTTTTGGAGTACGTCGTCTTTAGGTTGGGGGGAGGGGTTTTATGCGATGGAGTTTCCCCACACTGAGTGGGTGGAGACTGAAGTTAGGCCAGCTTGGCACTTGATGTAATTCTCCTTGGAATTTGCCCTTTTTGAGTTTGGATCTTGGTTCATTCTCAAGCCTCAGACAGTGGTTCAAAGTTTTTTTCTTCCATTTCAGGTGTCGTGA",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "promoter"
+        ],
+        "note": [
+          "EF-1a promoter"
+        ],
+        "source_accession": "MW987534.1",
+        "source_region_1based": "1125..2303 (+)",
+        "source_sha256": "df936f29106c04b88df9ca3a0011f7f4a1f9e51592acb17345fc2f82e750b9e2",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/MW987534.1",
+        "inference": "similar to DNA sequence:INSDC:MW987534.1"
+      },
+      "notes": "Public INSDC MW987534.1, exact annotated region 1125..2303, strand +1. Reviewed 2026-12-05. Source label: EF-1a promoter. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "mCherry",
+      "type": "CDS",
+      "sequence": "ATGGTGAGCAAGGGCGAGGAGGATAACATGGCCATCATCAAGGAGTTCATGCGCTTCAAGGTGCACATGGAGGGCTCCGTGAACGGCCACGAGTTCGAGATCGAGGGCGAGGGCGAGGGCCGCCCCTACGAGGGCACCCAGACCGCCAAGCTGAAGGTGACCAAGGGTGGCCCCCTGCCCTTCGCCTGGGACATCCTGTCCCCTCAGTTCATGTACGGCTCCAAGGCCTACGTGAAGCACCCCGCCGACATCCCCGACTACTTGAAGCTGTCCTTCCCCGAGGGCTTCAAGTGGGAGCGCGTGATGAACTTCGAGGACGGCGGCGTGGTGACCGTGACCCAGGACTCCTCCCTGCAGGACGGCGAGTTCATCTACAAGGTGAAGCTGCGCGGCACCAACTTCCCCTCCGACGGCCCCGTAATGCAGAAGAAGACCATGGGCTGGGAGGCCTCCTCCGAGCGGATGTACCCCGAGGACGGCGCCCTGAAGGGCGAGATCAAGCAGAGGCTGAAGCTGAAGGACGGCGGCCACTACGACGCTGAGGTCAAGACCACCTACAAGGCCAAGAAGCCCGTGCAGCTGCCCGGCGCCTACAACGTCAACATCAAGTTGGACATCACCTCCCACAACGAGGACTACACCATCGTGGAACAGTACGAACGCGCCGAGGGCCGCCACTCCACCGGCGGCATGGACGAGCTGTACAAGTAA",
+      "color": null,
+      "qualifiers": {
+        "gene": [
+          "mCherry"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ],
+        "product": [
+          "mCherry"
+        ],
+        "protein_id": [
+          "QUW04963.1"
+        ],
+        "translation": [
+          "MVSKGEEDNMAIIKEFMRFKVHMEGSVNGHEFEIEGEGEGRPYEGTQTAKLKVTKGGPLPFAWDILSPQFMYGSKAYVKHPADIPDYLKLSFPEGFKWERVMNFEDGGVVTVTQDSSLQDGEFIYKVKLRGTNFPSDGPVMQKKTMGWEASSERMYPEDGALKGEIKQRLKLKDGGHYDAEVKTTYKAKKPVQLPGAYNVNIKLDITSHNEDYTIVEQYERAEGRHSTGGMDELYK"
+        ],
+        "source_accession": "MW987534.1",
+        "source_region_1based": "2348..3058 (+)",
+        "source_sha256": "df936f29106c04b88df9ca3a0011f7f4a1f9e51592acb17345fc2f82e750b9e2",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/MW987534.1",
+        "inference": "similar to DNA sequence:INSDC:MW987534.1"
+      },
+      "notes": "Public INSDC MW987534.1, exact annotated region 2348..3058, strand +1. Reviewed 2026-12-05. Source label: mCherry. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "PGK-tetO2 promoter",
+      "type": "promoter",
+      "sequence": "TGACGGATCGGGAGATCTGGGTAGGGGAGGCGCTTTTCCCAAGGCAGTCTGGAGCATGCGCTTTAGCAGCCCCGCTGGGCACTTGGCGCTACACAAGTGGCCTCTGGCCTCGCACACATTCCACATCCACCGGTAGGCGCCAACCGGCTCCGTTCTTTGGTGGCCCCTTCGCGCCACCTTCTACTCCTCCCCTAGTCAGGAAGTTCCCCCCCGCCCCGCAGCTCGCGTCGTGCAGGACGTGACAAATGGAAGTAGCACGTCTCACTAGTCTCGTGCAGATGGACAGCACCGCTGAGCAATGGAAGCGGGTAGGCCTTTGGGGCAGCGGCCAATAGCAGCTTTGCTCCTTCGCTTTCTGGGCTCAGAGGCTGGGAAGGGGTGGGTCCGGGGGCGGGCTCAGGGGCGGGCTCAGGGGCGGGGCGGGCGCCCGAAGGTCCTCCGGAGGCCCGGCATTCTGCACGCTTCAAAAGCGCACGTCTGCCGCGCTGTTCTCCTCTTCCTCATCTCCGGGCCTTTCGCGCGCGTCCCTATCAGTGATAGAGATCAGATCTCCCTATCAGTGATAGAGA",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "promoter"
+        ],
+        "note": [
+          "PGK-tetO2 promoter"
+        ],
+        "source_accession": "MW987534.1",
+        "source_region_1based": "5635..6203 (+)",
+        "source_sha256": "df936f29106c04b88df9ca3a0011f7f4a1f9e51592acb17345fc2f82e750b9e2",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/MW987534.1",
+        "inference": "similar to DNA sequence:INSDC:MW987534.1"
+      },
+      "notes": "Public INSDC MW987534.1, exact annotated region 5635..6203, strand +1. Reviewed 2026-12-05. Source label: PGK-tetO2 promoter. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "CMV-tetO2 promoter",
+      "type": "promoter",
+      "sequence": "ACATTGATTATTGACTAGTTATTAATAGTAATCAATTACGGGGTCATTAGTTCATAGCCCATATATGGAGTTCCGCGTTACATAACTTACGGTAAATGGCCCGCCTGGCTGACCGCCCAACGACCCCCGCCCATTGACGTCAATAATGACGTATGTTCCCATAGTAACGCCAATAGGGACTTTCCATTGACGTCAATGGGTGGAGTATTTACGGTAAACTGCCCACTTGGCAGTACATCAAGTGTATCATATGCCAAGTACGCCCCCTATTGACGTCAATGACGGTAAATGGCCCGCCTGGCATTATGCCCAGTACATGACCTTATGGGACTTTCCTACTTGGCAGTACATCTACGTATTAGTCATCGCTATTACCATGGTGATGCGGTTTTGGCAGTACATCAATGGGCGTGGATAGCGGTTTGACTCACGGGGATTTCCAAGTCTCCACCCCATTGACGTCAATGGGAGTTTGTTTTGGCACCAAAATCAACGGGACTTTCCAAAATGTCGTAACAACTCCGCCCCATTGACGCAAATGGGCGGTAGGCGTGTACGGTGGGAGGTCTATATAAGCATCCCTATCAGTGATAGAGATCAGATCTCCCTATCAGTGATAGAGA",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "promoter"
+        ],
+        "note": [
+          "CMV-tetO2 promoter"
+        ],
+        "source_accession": "MW987525.1",
+        "source_region_1based": "236..858 (+)",
+        "source_sha256": "66a0e84e2020669695a2550103ceaeb6efe28cb6eb055ddf18734206d9b9a6a5",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/MW987525.1",
+        "inference": "similar to DNA sequence:INSDC:MW987525.1"
+      },
+      "notes": "Public INSDC MW987525.1, exact annotated region 236..858, strand +1. Reviewed 2026-12-05. Source label: CMV-tetO2 promoter. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "mCherry (variant)",
+      "type": "CDS",
+      "sequence": "GTGAGCAAGGGCGAGGAGGATAACATGGCCATCATCAAGGAGTTCATGCGCTTCAAGGTGCACATGGAGGGCTCCGTGAACGGCCACGAGTTCGAGATCGAGGGCGAGGGCGAGGGCCGCCCCTACGAGGGCACCCAGACCGCCAAGCTGAAGGTGACCAAGGGTGGCCCCCTGCCCTTCGCCTGGGACATCCTGTCCCCTCAGTTCATGTACGGCTCCAAGGCCTACGTGAAGCACCCCGCCGACATCCCCGACTACTTGAAGCTGTCCTTCCCCGAGGGCTTCAAGTGGGAGCGCGTGATGAACTTCGAGGACGGCGGCGTGGTGACCGTGACCCAGGACTCCTCCCTCCAGGACGGCGAGTTCATCTACAAGGTGAAGCTGCGCGGCACCAACTTCCCCTCCGACGGCCCCGTAATGCAGAAGAAGACCATGGGCTGGGAGGCCTCCTCCGAGCGGATGTACCCCGAGGACGGCGCCCTGAAGGGCGAGATCAAGCAGAGGCTGAAGCTGAAGGACGGCGGCCACTACGACGCTGAGGTCAAGACCACCTACAAGGCCAAGAAGCCCGTGCAGCTGCCCGGCGCCTACAACGTCAACATCAAGTTGGACATCACCTCCCACAACGAGGACTACACCATCGTGGAACAGTACGAACGCGCCGAGGGCCGCCACTCCACCGGCGGCATGGACGAGCTGTACAAGTAA",
+      "color": null,
+      "qualifiers": {
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ],
+        "product": [
+          "mCherry"
+        ],
+        "protein_id": [
+          "QTW97575.1"
+        ],
+        "translation": [
+          "MSKGEEDNMAIIKEFMRFKVHMEGSVNGHEFEIEGEGEGRPYEGTQTAKLKVTKGGPLPFAWDILSPQFMYGSKAYVKHPADIPDYLKLSFPEGFKWERVMNFEDGGVVTVTQDSSLQDGEFIYKVKLRGTNFPSDGPVMQKKTMGWEASSERMYPEDGALKGEIKQRLKLKDGGHYDAEVKTTYKAKKPVQLPGAYNVNIKLDITSHNEDYTIVEQYERAEGRHSTGGMDELYK"
+        ],
+        "source_accession": "MW770352.1",
+        "source_region_1based": "1723..2430 (+)",
+        "source_sha256": "6bedf94cb0c37c858b5721157cf620395f4666b13471bed914062f972af20f0d",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/MW770352.1",
+        "inference": "similar to DNA sequence:INSDC:MW770352.1"
+      },
+      "notes": "Public INSDC MW770352.1, exact annotated region 1723..2430, strand +1. Reviewed 2026-12-05. Source label: mCherry. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "lacZ-alpha (pUC57 variant)",
+      "type": "CDS",
+      "sequence": "ATGACCATGATTACGCCAAGCTTGCATGCAGGCCTCTGCAGTCGACGGGCCCGGGATCCGATATCTAGATGCATTCGCGAGGTACCGAGCTCGAATTCACTGGCCGTCGTTTTACAACGTCGTGACTGGGAAAACCCTGGCGTTACCCAACTTAATCGCCTTGCAGCACATCCCCCTTTCGCCAGCTGGCGTAATAGCGAAGAGGCCCGCACCGATCGCCCTTCCCAACAGTTGCGCAGCCTGAATGGCGAATGGCGCCTGATGCGGTATTTTCTCCTTACGCATCTGTGCGGTATTTCACACCGCATATGGTGCACTCTCAGTACAATCTGCTCTGATGCCGCATAG",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "lacZ"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ],
+        "product": [
+          "beta-galactosidase"
+        ],
+        "protein_id": [
+          "QDQ17367.1"
+        ],
+        "translation": [
+          "MTMITPSLHAGLCSRRARDPISRCIREVPSSNSLAVVLQRRDWENPGVTQLNRLAAHPPFASWRNSEEARTDRPSQQLRSLNGEWRLMRYFLLTHLCGISHRIWCTLSTICSDAA"
+        ],
+        "source_accession": "MK495752.1",
+        "source_region_1based": "1265..1612 (-)",
+        "source_sha256": "240876611937bdd8e8d0d77f9a0a21d00b5048a369f781c0a48233397d4acf65",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/MK495752.1",
+        "inference": "similar to DNA sequence:INSDC:MK495752.1"
+      },
+      "notes": "Public INSDC MK495752.1, exact annotated region 1265..1612, strand -1. Reviewed 2026-12-05. Source label: lacZ. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "pUC origin (pUC57 L0)",
+      "type": "rep_origin",
+      "sequence": "CGCGTTGCTGGCGTTTTTCCATAGGCTCCGCCCCCCTGACGAGCATCACAAAAATCGACGCTCAAGTCAGAGGTGGCGAAACCCGACAGGACTATAAAGATACCAGGCGTTTCCCCCTGGAAGCTCCCTCGTGCGCTCTCCTGTTCCGACCCTGCCGCTTACCGGATACCTGTCCGCCTTTCTCCCTTCGGGAAGCGTGGCGCTTTCTCATAGCTCACGCTGTAGGTATCTCAGTTCGGTGTAGGTCGTTCGCTCCAAGCTGGGCTGTGTGCACGAACCCCCCGTTCAGCCCGACCGCTGCGCCTTATCCGGTAACTATCGTCTTGAGTCCAACCCGGTAAGACACGACTTATCGCCACTGGCAGCAGCCACTGGTAACAGGATTAGCAGAGCGAGGTATGTAGGCGGTGCTACAGAGTTCTTGAAGTGGTGGCCTAACTACGGCTACACTAGAAGAACAGTATTTGGTATCTGCGCTCTGCTGAAGCCAGTTACCTTCGGAAAAAGAGTTGGTAGCTCTTGATCCGGCAAACAAACCACCGCTGGTAGCGGTGGTTTTTTTGTTTGCAAGCAGCAGATTACGCGCAGAAAAAAAGGATCTCAAGAAGATCCTTT",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "pUC Ori"
+        ],
+        "source_accession": "MK495752.1",
+        "source_region_1based": "1995..2609 (+)",
+        "source_sha256": "240876611937bdd8e8d0d77f9a0a21d00b5048a369f781c0a48233397d4acf65",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/MK495752.1",
+        "inference": "similar to DNA sequence:INSDC:MK495752.1"
+      },
+      "notes": "Public INSDC MK495752.1, exact annotated region 1995..2609, strand +1. Reviewed 2026-12-05. Source label: pUC Ori. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "pUC origin (pUC57 LI)",
+      "type": "rep_origin",
+      "sequence": "CGCGTTGCTGGCGTTTTTCCATAGGCTCCGCCCCCCTGACGAGCATCACAAAAATCGACGCTCAAGTCAGAGGTGGCGAAACCCGACAGGACTATAAAGATACCAGGCGTTTCCCCCTGGAAGCTCCCTCGTGCGCTCTCCTGTTCCGACCCTGCCGCTTACCGGATACCTGTCCGCCTTTCTCCCTTCGGGAAGCGTGGCGCTTTCTCATAGCTCACGCTGTAGGTATCTCAGTTCGGTGTAGGTCGTTCGCTCCAAGCTGGGCTGTGTGCACGAACCCCCCGTTCAGCCCGACCGCTGCGCCTTATCCGGTAACTATCGTCTTGAGTCCAACCCGGTAAGACACGACTTATCGCCACTGGCAGCAGCCACTGGTAACAGGATTAGCAGAGCGAGGTATGTAGGCGGTGCTACAGAGTTCTTGAAGTGGTGGCCTAACTACGGCTACACTAGAAGAACAGTATTTGGTATCTGCGCTCTGCTGAAGCCAGTTACCTTCGGAAAAAGAGTTGGTAGCTCTTGATCCGGCAAACAAACCACCGCTGGTAGCGGTGGTTTTTTTGTTTGCAAGCAGCAGATTACGCGCAGAAAAAAAGGATCTCAAGAAGATCCTTTGATCT",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "pUC Ori"
+        ],
+        "source_accession": "MK495751.1",
+        "source_region_1based": "12..631 (+)",
+        "source_sha256": "0ee9984c02673425cb3c11ba7928707d8e78ff35d7eacc1c86f250a1e7800ab6",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/MK495751.1",
+        "inference": "similar to DNA sequence:INSDC:MK495751.1"
+      },
+      "notes": "Public INSDC MK495751.1, exact annotated region 12..631, strand +1. Reviewed 2026-12-05. Source label: pUC Ori. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "Gentamicin acetyltransferase",
+      "type": "CDS",
+      "sequence": "ATGTTACGCAGCAGCAACGATGTTACGCAGCAGGGCAGTCGCCCTAAAACAAAGTTAGGTGGCTCAAGTATGGGCATCATTCGCACATGTAGGCTCGGCCCTGACCAAGTCAAATCCATGCGGGCTGCTCTTGATCTTTTCGGTCGTGAGTTCGGCGACGTAGCCACCTACTCCCAACATCAGCCGGACTCCGATTACCTCGGGAACTTGCTCCGTAGTAAGACATTCATCGCGCTTGCTGCCTTCGACCAAGAAGCGGTTGTTGGCGCTCTCGCGGCTTACGTTCTGCCCAGGTTTGAGCAGCCGCGTAGTGAGATCTATATCTATGATCTCGCAGTCTCCGGCGAGCACCGGAGGCAGGGCATTGCCACCGCGCTCATCAATCTCCTCAAGCATGAGGCCAACGCGCTTGGTGCTTATGTGATCTACGTGCAAGCAGATTACGGTGACGATCCCGCAGTGGCTCTCTATACAAAGTTGGGCATACGGGAAGAAGTGATGCACTTTGATATCGACCCAAGTACCGCCACCTAA",
+      "color": null,
+      "qualifiers": {
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ],
+        "product": [
+          "gentamicin-3-acetyltransferase"
+        ],
+        "protein_id": [
+          "QDQ17364.1"
+        ],
+        "translation": [
+          "MLRSSNDVTQQGSRPKTKLGGSSMGIIRTCRLGPDQVKSMRAALDLFGREFGDVATYSQHQPDSDYLGNLLRSKTFIALAAFDQEAVVGALAAYVLPRFEQPRSEIYIYDLAVSGEHRRQGIATALINLLKHEANALGAYVIYVQADYGDDPAVALYTKLGIREEVMHFDIDPSTAT"
+        ],
+        "source_accession": "MK495751.1",
+        "source_region_1based": "947..1480 (+)",
+        "source_sha256": "0ee9984c02673425cb3c11ba7928707d8e78ff35d7eacc1c86f250a1e7800ab6",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/MK495751.1",
+        "inference": "similar to DNA sequence:INSDC:MK495751.1"
+      },
+      "notes": "Public INSDC MK495751.1, exact annotated region 947..1480, strand +1. Reviewed 2026-12-05. Source label: gentamicin-3-acetyltransferase. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "SITS ribosome binding region",
+      "type": "ribosome_binding_site",
+      "sequence": "TTTATTTTATTTTATTTTATTTTATTTTATTTTATTTTATTTTATTTTATTTTATTTTATTTAACCATGACAGTAATGTATAAAGTCTGTAAAGACATTAAACACGTAAGTGAA",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "ribosome_binding_site"
+        ],
+        "note": [
+          "SITS"
+        ],
+        "source_accession": "KJ541671.2",
+        "source_region_1based": "37..150 (+)",
+        "source_sha256": "0f534b3149833f7773abb5d59e5e9a7fef17c49231a117d38ba0e78ca2d951b0",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/KJ541671.2",
+        "inference": "similar to DNA sequence:INSDC:KJ541671.2"
+      },
+      "notes": "Public INSDC KJ541671.2, exact annotated region 37..150, strand +1. Reviewed 2026-12-05. Source label: SITS. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "Myc epitope tag",
+      "type": "misc_feature",
+      "sequence": "GAGCAGAAGCTGATCTCGGAGGAGGATCTG",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "myc tag"
+        ],
+        "source_accession": "KJ541671.2",
+        "source_region_1based": "160..189 (+)",
+        "source_sha256": "0f534b3149833f7773abb5d59e5e9a7fef17c49231a117d38ba0e78ca2d951b0",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/KJ541671.2",
+        "inference": "similar to DNA sequence:INSDC:KJ541671.2"
+      },
+      "notes": "Public INSDC KJ541671.2, exact annotated region 160..189, strand +1. Reviewed 2026-12-05. Source label: myc tag. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "8xHis affinity tag",
+      "type": "misc_feature",
+      "sequence": "CACCACCATCACCACCATCACCAC",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "8xHis tag"
+        ],
+        "source_accession": "KJ541671.2",
+        "source_region_1based": "199..222 (+)",
+        "source_sha256": "0f534b3149833f7773abb5d59e5e9a7fef17c49231a117d38ba0e78ca2d951b0",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/KJ541671.2",
+        "inference": "similar to DNA sequence:INSDC:KJ541671.2"
+      },
+      "notes": "Public INSDC KJ541671.2, exact annotated region 199..222, strand +1. Reviewed 2026-12-05. Source label: 8xHis tag. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "PreScission cleavage region",
+      "type": "misc_feature",
+      "sequence": "CTGGAGGTGCTCTTCCAGGGTCCG",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "prescission cleavage site"
+        ],
+        "source_accession": "KJ541671.2",
+        "source_region_1based": "931..954 (+)",
+        "source_sha256": "0f534b3149833f7773abb5d59e5e9a7fef17c49231a117d38ba0e78ca2d951b0",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/KJ541671.2",
+        "inference": "similar to DNA sequence:INSDC:KJ541671.2"
+      },
+      "notes": "Public INSDC KJ541671.2, exact annotated region 931..954, strand +1. Reviewed 2026-12-05. Source label: prescission cleavage site. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "attR1 recombination region",
+      "type": "misc_recomb",
+      "sequence": "ACAAGTTTGTACAAAAAAGCTGAACGAGAAACGTAAAATGATATAAATATCAATATATTAAATTAGATTTTGCATAAAAAACAGACTACATAATACTGTAAAACACAACATATCCAGTCACTATG",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "attR1"
+        ],
+        "source_accession": "KJ541671.2",
+        "source_region_1based": "955..1079 (+)",
+        "source_sha256": "0f534b3149833f7773abb5d59e5e9a7fef17c49231a117d38ba0e78ca2d951b0",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/KJ541671.2",
+        "inference": "similar to DNA sequence:INSDC:KJ541671.2"
+      },
+      "notes": "Public INSDC KJ541671.2, exact annotated region 955..1079, strand +1. Reviewed 2026-12-05. Source label: attR1. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "Chloramphenicol acetyltransferase",
+      "type": "CDS",
+      "sequence": "ATGGAGAAAAAAATCACTGGATATACCACCGTTGATATATCCCAATGGCATCGTAAAGAACATTTTGAGGCATTTCAGTCAGTTGCTCAATGTACCTATAACCAGACCGTTCAGCTGGATATTACGGCCTTTTTAAAGACCGTAAAGAAAAATAAGCACAAGTTTTATCCGGCCTTTATTCACATTCTTGCCCGCCTGATGAATGCTCATCCGGAATTCCGTATGGCAATGAAAGACGGTGAGCTGGTGATATGGGATAGTGTTCACCCTTGTTACACCGTTTTCCATGAGCAAACTGAAACGTTTTCATCGCTCTGGAGTGAATACCACGACGATTTCCGGCAGTTTCTACACATATATTCGCAAGATGTGGCGTGTTACGGTGAAAACCTGGCCTATTTCCCTAAAGGGTTTATTGAGAATATGTTTTTCGTCTCAGCCAATCCCTGGGTGAGTTTCACCAGTTTTGATTTAAACGTGGCCAATATGGACAACTTCTTCGCCCCCGTTTTCACCATGGGCAAATATTATACGCAAGGCGACAAGGTGCTGATGCCGCTGGCGATTCAGGTTCATCATGCCGTCTGTGATGGCTTCCATGTCGGCAGAATGCTTAATGAATTACAACAGTACTGCGATGAGTGGCAGGGCGGGGCGTAA",
+      "color": null,
+      "qualifiers": {
+        "gene": [
+          "Cat"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ],
+        "product": [
+          "chloramphenicol acetyl transferase"
+        ],
+        "protein_id": [
+          "AIC82351.1"
+        ],
+        "translation": [
+          "MEKKITGYTTVDISQWHRKEHFEAFQSVAQCTYNQTVQLDITAFLKTVKKNKHKFYPAFIHILARLMNAHPEFRMAMKDGELVIWDSVHPCYTVFHEQTETFSSLWSEYHDDFRQFLHIYSQDVACYGENLAYFPKGFIENMFFVSANPWVSFTSFDLNVANMDNFFAPVFTMGKYYTQGDKVLMPLAIQVHHAVCDGFHVGRMLNELQQYCDEWQGGA"
+        ],
+        "source_accession": "KJ541671.2",
+        "source_region_1based": "1773..2432 (-)",
+        "source_sha256": "0f534b3149833f7773abb5d59e5e9a7fef17c49231a117d38ba0e78ca2d951b0",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/KJ541671.2",
+        "inference": "similar to DNA sequence:INSDC:KJ541671.2"
+      },
+      "notes": "Public INSDC KJ541671.2, exact annotated region 1773..2432, strand -1. Reviewed 2026-12-05. Source label: chloramphenicol acetyl transferase. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "attR2 core region",
+      "type": "misc_recomb",
+      "sequence": "AGCTTTCTTGTACAAAGTGGT",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "attR2"
+        ],
+        "source_accession": "KJ541671.2",
+        "source_region_1based": "2677..2697 (+)",
+        "source_sha256": "0f534b3149833f7773abb5d59e5e9a7fef17c49231a117d38ba0e78ca2d951b0",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/KJ541671.2",
+        "inference": "similar to DNA sequence:INSDC:KJ541671.2"
+      },
+      "notes": "Public INSDC KJ541671.2, exact annotated region 2677..2697, strand +1. Reviewed 2026-12-05. Source label: attR2. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "T7 terminator (short)",
+      "type": "terminator",
+      "sequence": "ATAACCCCTTGGGGCCTCTAAACGGGTCTTGAGGGG",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "terminator"
+        ],
+        "note": [
+          "T7 terminator"
+        ],
+        "source_accession": "KJ541671.2",
+        "source_region_1based": "2926..2961 (+)",
+        "source_sha256": "0f534b3149833f7773abb5d59e5e9a7fef17c49231a117d38ba0e78ca2d951b0",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/KJ541671.2",
+        "inference": "similar to DNA sequence:INSDC:KJ541671.2"
+      },
+      "notes": "Public INSDC KJ541671.2, exact annotated region 2926..2961, strand +1. Reviewed 2026-12-05. Source label: T7 terminator. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "lac promoter (reverse variant)",
+      "type": "promoter",
+      "sequence": "TTTACACTTTATGCTTCCGGCTCGTATGTT",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "promoter"
+        ],
+        "note": [
+          "Lac promoter"
+        ],
+        "source_accession": "KJ541671.2",
+        "source_region_1based": "3094..3123 (-)",
+        "source_sha256": "0f534b3149833f7773abb5d59e5e9a7fef17c49231a117d38ba0e78ca2d951b0",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/KJ541671.2",
+        "inference": "similar to DNA sequence:INSDC:KJ541671.2"
+      },
+      "notes": "Public INSDC KJ541671.2, exact annotated region 3094..3123, strand -1. Reviewed 2026-12-05. Source label: Lac promoter. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "attR2 recombination region",
+      "type": "misc_recomb",
+      "sequence": "CATAGTGACTGGATATGTTGTGTTTTACAGTATTATGTAGTCTGTTTTTTATGCAAAATCTAATTTAATATATTGATATTTATATCATTTTACGTTTCTCG",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "attR2"
+        ],
+        "source_accession": "KJ541672.1",
+        "source_region_1based": "1887..1987 (+)",
+        "source_sha256": "2f04c09f54d77121f266976b9c7f3948f74d70eef55d563138417d1841c44583",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/KJ541672.1",
+        "inference": "similar to DNA sequence:INSDC:KJ541672.1"
+      },
+      "notes": "Public INSDC KJ541672.1, exact annotated region 1887..1987, strand +1. Reviewed 2026-12-05. Source label: attR2. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "lac promoter (extended)",
+      "type": "promoter",
+      "sequence": "TTTACACTTTATGCTTCCGGCTCGTATGTTGTGTGGA",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "promoter"
+        ],
+        "note": [
+          "Lac promoter"
+        ],
+        "source_accession": "KJ541672.1",
+        "source_region_1based": "3181..3217 (-)",
+        "source_sha256": "2f04c09f54d77121f266976b9c7f3948f74d70eef55d563138417d1841c44583",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/KJ541672.1",
+        "inference": "similar to DNA sequence:INSDC:KJ541672.1"
+      },
+      "notes": "Public INSDC KJ541672.1, exact annotated region 3181..3217, strand -1. Reviewed 2026-12-05. Source label: Lac promoter. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "f1 origin (LIC vector)",
+      "type": "rep_origin",
+      "sequence": "AAATTGTAAGCGTTAATATTTTGTTAAAATTCGCGTTAAATTTTTGTTAAATCAGCTCATTTTTTAACCAATAGGCCGAAATCGGCAAAATCCCTTATAAATCAAAAGAATAGACCGAGATAGGGTTGAGTGTTGTTCCAGTTTGGAACAAGAGTCCACTATTAAAGAACGTGGACTCCAACGTCAAAGGGCGAAAAACCGTCTATCAGGGCGATGGCCCACTACGTGAACCATCACCCTAATCAAGTTTTTTGGGGTCGAGGTGCCGTAAAGCACTAAATCGGAACCCTAAAGGGAGCCCCCGATTTAGAGCTTGACGGGGAAAGCCGGCGAACGTGGCGAGAAAGGAAGGGAAGAAAGCGAAAGGAGCGGGCGCTAGGGCGCTGGCAAGTGTAGCGGTCACGCTGCGCGTAACCACCACACCCGCCGCGCTTAATGCGCCGCTACAGGGCGCGTC",
+      "color": null,
+      "qualifiers": {
+        "standard_name": [
+          "f1 origin"
+        ],
+        "source_accession": "U25267.1",
+        "source_region_1based": "3..459 (+)",
+        "source_sha256": "b4ed17e812cb5aea525f7002921a38884cfee6e1ead0f73014a8ca371e42edb7",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U25267.1",
+        "inference": "similar to DNA sequence:INSDC:U25267.1"
+      },
+      "notes": "Public INSDC U25267.1, exact annotated region 3..459, strand +1. Reviewed 2026-12-05. Source label: . Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "LIC cloning region",
+      "type": "misc_feature",
+      "sequence": "AATTCACTCGCTCCGGCGCCGGAACCAGTAA",
+      "color": null,
+      "qualifiers": {
+        "experiment": [
+          "experimental evidence, no additional details recorded"
+        ],
+        "note": [
+          "ligation-independent cloning region"
+        ],
+        "source_accession": "U25267.1",
+        "source_region_1based": "708..738 (+)",
+        "source_sha256": "b4ed17e812cb5aea525f7002921a38884cfee6e1ead0f73014a8ca371e42edb7",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U25267.1",
+        "inference": "similar to DNA sequence:INSDC:U25267.1"
+      },
+      "notes": "Public INSDC U25267.1, exact annotated region 708..738, strand +1. Reviewed 2026-12-05. Source label: ligation-independent cloning region. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "lacZ promoter region",
+      "type": "promoter",
+      "sequence": "GCGCAACGCAATTAATGTGAGTTAGCTCACTCATTAGGCACCCCAGGCTTTACACTTTATGCTTCCGGCTCGTATGTTGTGTGGAATTGTGAGCGGATAACAATTTCACACAGGAAACAGCT",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "promoter"
+        ],
+        "gene": [
+          "lacZ"
+        ],
+        "source_accession": "U25267.1",
+        "source_region_1based": "835..956 (-)",
+        "source_sha256": "b4ed17e812cb5aea525f7002921a38884cfee6e1ead0f73014a8ca371e42edb7",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U25267.1",
+        "inference": "similar to DNA sequence:INSDC:U25267.1"
+      },
+      "notes": "Public INSDC U25267.1, exact annotated region 835..956, strand -1. Reviewed 2026-12-05. Source label: . Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "CAP binding site (pUC57)",
+      "type": "protein_bind",
+      "sequence": "GCGCAACGCAATTAATGTGAGTTAGCTCACTCATTAGG",
+      "color": null,
+      "qualifiers": {
+        "bound_moiety": [
+          "CAP"
+        ],
+        "source_accession": "Y14837.1",
+        "source_region_1based": "578..615 (-)",
+        "source_sha256": "8b5cb5f8917c0724b463ac78a2e714bde14df768aaa4781b27c25387b7b39b3f",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/Y14837.1",
+        "inference": "similar to DNA sequence:INSDC:Y14837.1"
+      },
+      "notes": "Public INSDC Y14837.1, exact annotated region 578..615, strand -1. Reviewed 2026-12-05. Source label: . Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "pMB1 replication region",
+      "type": "misc_feature",
+      "sequence": "CGCGTTGCTGGCGTTTTTCCATAGGCTCCGCCCCCCTGACGAGCATCACAAAAATCGACGCTCAAGTCAGAGGTGGCGAAACCCGACAGGACTATAAAGATACCAGGCGTTTCCCCCTGGAAGCTCCCTCGTGCGCTCTCCTGTTCCGACCCTGCCGCTTACCGGATACCTGTCCGCCTTTCTCCCTTCGGGAAGCGTGGCGCTTTCTCATAGCTCACGCTGTAGGTATCTCAGTTCGGTGTAGGTCGTTCGCTCCAAGCTGGGCTGTGTGCACGAACCCCCCGTTCAGCCCGACCGCTGCGCCTTATCCGGTAACTATCGTCTTGAGTCCAACCCGGTAAGACACGACTTATCGCCACTGGCAGCAGCCACTGGTAACAGGATTAGCAGAGCGAGGTATGTAGGCGGTGCTACAGAGTTCTTGAAGTGGTGGCCTAACTACGGCTACACTAGAAGAACAGTATTTGGTATCTGCGCTCTGCTGAAGCCAGTTACCTTCGGAAAAAGAGTTGGTAGCTCTTGATCCGGCAAACAAACCACCGCTGGTAGCGGTGGTTTTTTTGTTTGCAAGCAGCAGATTACGCGCAGAAAAAAAGGATCTCAAGAAGATCCTTT",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "replicon of pMB1"
+        ],
+        "source_accession": "Y14837.1",
+        "source_region_1based": "876..1490 (+)",
+        "source_sha256": "8b5cb5f8917c0724b463ac78a2e714bde14df768aaa4781b27c25387b7b39b3f",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/Y14837.1",
+        "inference": "similar to DNA sequence:INSDC:Y14837.1"
+      },
+      "notes": "Public INSDC Y14837.1, exact annotated region 876..1490, strand +1. Reviewed 2026-12-05. Source label: replicon of pMB1. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "pRSET5a multiple cloning site",
+      "type": "misc_feature",
+      "sequence": "GGATCCGAGCTCGAGATCTGCAGCTGGTACCATGGAATTCGAAGCTT",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "polylinker"
+        ],
+        "source_accession": "X54202.1",
+        "source_region_1based": "136..182 (+)",
+        "source_sha256": "74da33724a63a16f529f710c74e1143c95e6ca0c3ed2090654a12fb0536d38f1",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/X54202.1",
+        "inference": "similar to DNA sequence:INSDC:X54202.1"
+      },
+      "notes": "Public INSDC X54202.1, exact annotated region 136..182, strand +1. Reviewed 2026-12-05. Source label: polylinker. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "pGL3 multiple cloning site",
+      "type": "misc_feature",
+      "sequence": "GGTACCGAGCTCTTACGCGTGCTAGCCCGGGCTCGAGATCTGCGATCTAAGTAAGCTT",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "multiple cloning site"
+        ],
+        "source_accession": "U47295.2",
+        "source_region_1based": "1..58 (+)",
+        "source_sha256": "0d4db2f40a68557a00789517cefe0fec3528c9ca2b1da7fcd8eae1ffa6786bf6",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U47295.2",
+        "inference": "similar to DNA sequence:INSDC:U47295.2"
+      },
+      "notes": "Public INSDC U47295.2, exact annotated region 1..58, strand +1. Reviewed 2026-12-05. Source label: multiple cloning site. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "Firefly luciferase (luc+)",
+      "type": "CDS",
+      "sequence": "ATGGAAGACGCCAAAAACATAAAGAAAGGCCCGGCGCCATTCTATCCGCTGGAAGATGGAACCGCTGGAGAGCAACTGCATAAGGCTATGAAGAGATACGCCCTGGTTCCTGGAACAATTGCTTTTACAGATGCACATATCGAGGTGGACATCACTTACGCTGAGTACTTCGAAATGTCCGTTCGGTTGGCAGAAGCTATGAAACGATATGGGCTGAATACAAATCACAGAATCGTCGTATGCAGTGAAAACTCTCTTCAATTCTTTATGCCGGTGTTGGGCGCGTTATTTATCGGAGTTGCAGTTGCGCCCGCGAACGACATTTATAATGAACGTGAATTGCTCAACAGTATGGGCATTTCGCAGCCTACCGTGGTGTTCGTTTCCAAAAAGGGGTTGCAAAAAATTTTGAACGTGCAAAAAAAGCTCCCAATCATCCAAAAAATTATTATCATGGATTCTAAAACGGATTACCAGGGATTTCAGTCGATGTACACGTTCGTCACATCTCATCTACCTCCCGGTTTTAATGAATACGATTTTGTGCCAGAGTCCTTCGATAGGGACAAGACAATTGCACTGATCATGAACTCCTCTGGATCTACTGGTCTGCCTAAAGGTGTCGCTCTGCCTCATAGAACTGCCTGCGTGAGATTCTCGCATGCCAGAGATCCTATTTTTGGCAATCAAATCATTCCGGATACTGCGATTTTAAGTGTTGTTCCATTCCATCACGGTTTTGGAATGTTTACTACACTCGGATATTTGATATGTGGATTTCGAGTCGTCTTAATGTATAGATTTGAAGAAGAGCTGTTTCTGAGGAGCCTTCAGGATTACAAGATTCAAAGTGCGCTGCTGGTGCCAACCCTATTCTCCTTCTTCGCCAAAAGCACTCTGATTGACAAATACGATTTATCTAATTTACACGAAATTGCTTCTGGTGGCGCTCCCCTCTCTAAGGAAGTCGGGGAAGCGGTTGCCAAGAGGTTCCATCTGCCAGGTATCAGGCAAGGATATGGGCTCACTGAGACTACATCAGCTATTCTGATTACACCCGAGGGGGATGATAAACCGGGCGCGGTCGGTAAAGTTGTTCCATTTTTTGAAGCGAAGGTTGTGGATCTGGATACCGGGAAAACGCTGGGCGTTAATCAAAGAGGCGAACTGTGTGTGAGAGGTCCTATGATTATGTCCGGTTATGTAAACAATCCGGAAGCGACCAACGCCTTGATTGACAAGGATGGATGGCTACATTCTGGAGACATAGCTTACTGGGACGAAGACGAACACTTCTTCATCGTTGACCGCCTGAAGTCTCTGATTAAGTACAAAGGCTATCAGGTGGCTCCCGCTGAATTGGAATCCATCTTGCTCCAACACCCCAACATCTTCGACGCAGGTGTCGCAGGTCTTCCCGACGATGACGCCGGTGAACTTCCCGCCGCCGTTGTTGTTTTGGAGCACGGAAAGACGATGACGGAAAAAGAGATCGTGGATTACGTCGCCAGTCAAGTAACAACCGCGAAAAAGTTGCGCGGAGGAGTTGTGTTTGTGGACGAAGTACCGAAAGGTCTTACCGGAAAACTCGACGCAAGAAAAATCAGAGAGATCCTCATAAAGGCCAAGAAGGGCGGAAAGATCGCCGTGTAA",
+      "color": null,
+      "qualifiers": {
+        "gene": [
+          "luc+"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "product": [
+          "luciferase"
+        ],
+        "protein_id": [
+          "AAA89082.1"
+        ],
+        "translation": [
+          "MEDAKNIKKGPAPFYPLEDGTAGEQLHKAMKRYALVPGTIAFTDAHIEVDITYAEYFEMSVRLAEAMKRYGLNTNHRIVVCSENSLQFFMPVLGALFIGVAVAPANDIYNERELLNSMGISQPTVVFVSKKGLQKILNVQKKLPIIQKIIIMDSKTDYQGFQSMYTFVTSHLPPGFNEYDFVPESFDRDKTIALIMNSSGSTGLPKGVALPHRTACVRFSHARDPIFGNQIIPDTAILSVVPFHHGFGMFTTLGYLICGFRVVLMYRFEEELFLRSLQDYKIQSALLVPTLFSFFAKSTLIDKYDLSNLHEIASGGAPLSKEVGEAVAKRFHLPGIRQGYGLTETTSAILITPEGDDKPGAVGKVVPFFEAKVVDLDTGKTLGVNQRGELCVRGPMIMSGYVNNPEATNALIDKDGWLHSGDIAYWDEDEHFFIVDRLKSLIKYKGYQVAPAELESILLQHPNIFDAGVAGLPDDDAGELPAAVVVLEHGKTMTEKEIVDYVASQVTTAKKLRGGVVFVDEVPKGLTGKLDARKIREILIKAKKGGKIAV"
+        ],
+        "source_accession": "U47295.2",
+        "source_region_1based": "88..1740 (+)",
+        "source_sha256": "0d4db2f40a68557a00789517cefe0fec3528c9ca2b1da7fcd8eae1ffa6786bf6",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U47295.2",
+        "inference": "similar to DNA sequence:INSDC:U47295.2"
+      },
+      "notes": "Public INSDC U47295.2, exact annotated region 88..1740, strand +1. Reviewed 2026-12-05. Source label: luciferase. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "GL primer2 binding site",
+      "type": "primer_bind",
+      "sequence": "CTTTATGTTTTTGGCGTCTTCCA",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "GL primer2 sequencing primer binding site"
+        ],
+        "source_accession": "U47295.2",
+        "source_region_1based": "89..111 (-)",
+        "source_sha256": "0d4db2f40a68557a00789517cefe0fec3528c9ca2b1da7fcd8eae1ffa6786bf6",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U47295.2",
+        "inference": "similar to DNA sequence:INSDC:U47295.2"
+      },
+      "notes": "Public INSDC U47295.2, exact annotated region 89..111, strand -1. Reviewed 2026-12-05. Source label: GL primer2 sequencing primer binding site. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "SV40 late poly(A) signal",
+      "type": "polyA_signal",
+      "sequence": "CAGACATGATAAGATACATTGATGAGTTTGGACAAACCACAACTAGAATGCAGTGAAAAAAATGCTTTATTTGTGAAATTTGTGATGCTATTGCTTTATTTGTAACCATTATAAGCTGCAATAAACAAGTTAACAACAACAATTGCATTCATTTTATGTTTCAGGTTCAGGGGGAGGTGTGGGAGGTTTTTTAAAGCAAGTAAAACCTCTACAAATGTGGTA",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "polyA_signal_sequence"
+        ],
+        "note": [
+          "SV40 late poly(A) signal"
+        ],
+        "source_accession": "U47295.2",
+        "source_region_1based": "1772..1993 (+)",
+        "source_sha256": "0d4db2f40a68557a00789517cefe0fec3528c9ca2b1da7fcd8eae1ffa6786bf6",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U47295.2",
+        "inference": "similar to DNA sequence:INSDC:U47295.2"
+      },
+      "notes": "Public INSDC U47295.2, exact annotated region 1772..1993, strand +1. Reviewed 2026-12-05. Source label: SV40 late poly(A) signal. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "RV primer4 binding site",
+      "type": "primer_bind",
+      "sequence": "GACGATAGTCATGCCCCGCG",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "RV primer4 sequencing primer binding site"
+        ],
+        "source_accession": "U47295.2",
+        "source_region_1based": "2061..2080 (-)",
+        "source_sha256": "0d4db2f40a68557a00789517cefe0fec3528c9ca2b1da7fcd8eae1ffa6786bf6",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U47295.2",
+        "inference": "similar to DNA sequence:INSDC:U47295.2"
+      },
+      "notes": "Public INSDC U47295.2, exact annotated region 2061..2080, strand -1. Reviewed 2026-12-05. Source label: RV primer4 sequencing primer binding site. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "Upstream poly(A) signal (pGL3)",
+      "type": "polyA_signal",
+      "sequence": "AATAAAATATCTTTATTTTCATTACATCTGTGTGTTGGTTTTTTGTGTGAATCGATAGTACTAACATACGCTCTCCATCAAAACAAAACGAAACAAAACAAACTAGCAAAATAGGCTGTCCCCAGTGCAAGTGCAGGTGCCAGAACATTTCTCT",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "polyA_signal_sequence"
+        ],
+        "note": [
+          "upstream poly(A) signal"
+        ],
+        "source_accession": "U47295.2",
+        "source_region_1based": "4658..4811 (+)",
+        "source_sha256": "0d4db2f40a68557a00789517cefe0fec3528c9ca2b1da7fcd8eae1ffa6786bf6",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U47295.2",
+        "inference": "similar to DNA sequence:INSDC:U47295.2"
+      },
+      "notes": "Public INSDC U47295.2, exact annotated region 4658..4811, strand +1. Reviewed 2026-12-05. Source label: upstream poly(A) signal. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "RV primer3 binding site",
+      "type": "primer_bind",
+      "sequence": "CTAGCAAAATAGGCTGTCCC",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "RV primer3 sequencing primer binding site"
+        ],
+        "source_accession": "U47295.2",
+        "source_region_1based": "4760..4779 (+)",
+        "source_sha256": "0d4db2f40a68557a00789517cefe0fec3528c9ca2b1da7fcd8eae1ffa6786bf6",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U47295.2",
+        "inference": "similar to DNA sequence:INSDC:U47295.2"
+      },
+      "notes": "Public INSDC U47295.2, exact annotated region 4760..4779, strand +1. Reviewed 2026-12-05. Source label: RV primer3 sequencing primer binding site. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "EGFP-C1 fusion coding region",
+      "type": "CDS",
+      "sequence": "ATGGTGAGCAAGGGCGAGGAGCTGTTCACCGGGGTGGTGCCCATCCTGGTCGAGCTGGACGGCGACGTAAACGGCCACAAGTTCAGCGTGTCCGGCGAGGGCGAGGGCGATGCCACCTACGGCAAGCTGACCCTGAAGTTCATCTGCACCACCGGCAAGCTGCCCGTGCCCTGGCCCACCCTCGTGACCACCCTGACCTACGGCGTGCAGTGCTTCAGCCGCTACCCCGACCACATGAAGCAGCACGACTTCTTCAAGTCCGCCATGCCCGAAGGCTACGTCCAGGAGCGCACCATCTTCTTCAAGGACGACGGCAACTACAAGACCCGCGCCGAGGTGAAGTTCGAGGGCGACACCCTGGTGAACCGCATCGAGCTGAAGGGCATCGACTTCAAGGAGGACGGCAACATCCTGGGGCACAAGCTGGAGTACAACTACAACAGCCACAACGTCTATATCATGGCCGACAAGCAGAAGAACGGCATCAAGGTGAACTTCAAGATCCGCCACAACATCGAGGACGGCAGCGTGCAGCTCGCCGACCACTACCAGCAGAACACCCCCATCGGCGACGGCCCCGTGCTGCTGCCCGACAACCACTACCTGAGCACCCAGTCCGCCCTGAGCAAAGACCCCAACGAGAAGCGCGATCACATGGTCCTGCTGGAGTTCGTGACCGCCGCCGGGATCACTCTCGGCATGGACGAGCTGTACAAGTCCGGACTCAGATCTCGAGCTCAAGCTTCGAATTCTGCAGTCGACGGTACCGCGGGCCCGGGATCCACCGGATCTAGATAA",
+      "color": null,
+      "qualifiers": {
+        "gene": [
+          "egfp"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ],
+        "product": [
+          "enhanced green fluorescent protein"
+        ],
+        "protein_id": [
+          "AAB02576.1"
+        ],
+        "translation": [
+          "MVSKGEELFTGVVPILVELDGDVNGHKFSVSGEGEGDATYGKLTLKFICTTGKLPVPWPTLVTTLTYGVQCFSRYPDHMKQHDFFKSAMPEGYVQERTIFFKDDGNYKTRAEVKFEGDTLVNRIELKGIDFKEDGNILGHKLEYNYNSHNVYIMADKQKNGIKVNFKIRHNIEDGSVQLADHYQQNTPIGDGPVLLPDNHYLSTQSALSKDPNEKRDHMVLLEFVTAAGITLGMDELYKSGLRSRAQASNSAVDGTAGPGSTGSR"
+        ],
+        "source_accession": "U55763.1",
+        "source_region_1based": "613..1410 (+)",
+        "source_sha256": "41d36df80b13f2bb3f310fc427cba1522c3383bf5f66525400bd30fc01040c62",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U55763.1",
+        "inference": "similar to DNA sequence:INSDC:U55763.1"
+      },
+      "notes": "Public INSDC U55763.1, exact annotated region 613..1410, strand +1. Reviewed 2026-12-05. Source label: enhanced green fluorescent protein. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "GST fusion coding region (pGEX-6P-1)",
+      "type": "CDS",
+      "sequence": "ATGTCCCCTATACTAGGTTATTGGAAAATTAAGGGCCTTGTGCAACCCACTCGACTTCTTTTGGAATATCTTGAAGAAAAATATGAAGAGCATTTGTATGAGCGCGATGAAGGTGATAAATGGCGAAACAAAAAGTTTGAATTGGGTTTGGAGTTTCCCAATCTTCCTTATTATATTGATGGTGATGTTAAATTAACACAGTCTATGGCCATCATACGTTATATAGCTGACAAGCACAACATGTTGGGTGGTTGTCCAAAAGAGCGTGCAGAGATTTCAATGCTTGAAGGAGCGGTTTTGGATATTAGATACGGTGTTTCGAGAATTGCATATAGTAAAGACTTTGAAACTCTCAAAGTTGATTTTCTTAGCAAGCTACCTGAAATGCTGAAAATGTTCGAAGATCGTTTATGTCATAAAACATATTTAAATGGTGATCATGTAACCCATCCTGACTTCATGTTGTATGACGCTCTTGATGTTGTTTTATACATGGACCCAATGTGCCTGGATGCGTTCCCAAAATTAGTTTGTTTTAAAAAACGTATTGAAGCTATCCCACAAATTGATAAGTACTTGAAATCCAGCAAGTATATAGCATGGCCTTTGCAGGGCTGGCAAGCCACGTTTGGTGGTGGCGACCATCCTCCAAAATCGGATCTGGAAGTTCTGTTCCAGGGGCCCCTGGGATCCCCGGAATTCCCGGGTCGACTCGAGCGGCCGCATCGTGACTGA",
+      "color": null,
+      "qualifiers": {
+        "gene": [
+          "GST"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ],
+        "product": [
+          "glutathione S-transferase"
+        ],
+        "protein_id": [
+          "AAB37346.1"
+        ],
+        "translation": [
+          "MSPILGYWKIKGLVQPTRLLLEYLEEKYEEHLYERDEGDKWRNKKFELGLEFPNLPYYIDGDVKLTQSMAIIRYIADKHNMLGGCPKERAEISMLEGAVLDIRYGVSRIAYSKDFETLKVDFLSKLPEMLKMFEDRLCHKTYLNGDHVTHPDFMLYDALDVVLYMDPMCLDAFPKLVCFKKRIEAIPQIDKYLKSSKYIAWPLQGWQATFGGGDHPPKSDLEVLFQGPLGSPEFPGRLERPHRD"
+        ],
+        "source_accession": "U78872.1",
+        "source_region_1based": "258..992 (+)",
+        "source_sha256": "52c4d06dde97043121794ce852fd5e6fdb3a6bcea6e2b58436b609a4560aeaf5",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U78872.1",
+        "inference": "similar to DNA sequence:INSDC:U78872.1"
+      },
+      "notes": "Public INSDC U78872.1, exact annotated region 258..992, strand +1. Reviewed 2026-12-05. Source label: glutathione S-transferase. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "PreScission recognition region (pGEX)",
+      "type": "misc_feature",
+      "sequence": "CTGGAAGTTCTGTTCCAGGGG",
+      "color": null,
+      "qualifiers": {
+        "gene": [
+          "GST"
+        ],
+        "note": [
+          "precision protease recognition/cleavage region"
+        ],
+        "source_accession": "U78872.1",
+        "source_region_1based": "918..938 (+)",
+        "source_sha256": "52c4d06dde97043121794ce852fd5e6fdb3a6bcea6e2b58436b609a4560aeaf5",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U78872.1",
+        "inference": "similar to DNA sequence:INSDC:U78872.1"
+      },
+      "notes": "Public INSDC U78872.1, exact annotated region 918..938, strand +1. Reviewed 2026-12-05. Source label: precision protease recognition/cleavage region. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "pGEX-6P-1 multiple cloning site",
+      "type": "misc_feature",
+      "sequence": "GGATCCCCGGAATTCCCGGGTCGACTCGAGCGGCCGC",
+      "color": null,
+      "qualifiers": {
+        "gene": [
+          "GST"
+        ],
+        "note": [
+          "multiple cloning site (MCS); contains unique restriction sites for BamH I, EcoR I, Sma I, Sal I, Xho I, and Not I"
+        ],
+        "source_accession": "U78872.1",
+        "source_region_1based": "945..981 (+)",
+        "source_sha256": "52c4d06dde97043121794ce852fd5e6fdb3a6bcea6e2b58436b609a4560aeaf5",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U78872.1",
+        "inference": "similar to DNA sequence:INSDC:U78872.1"
+      },
+      "notes": "Public INSDC U78872.1, exact annotated region 945..981, strand +1. Reviewed 2026-12-05. Source label: multiple cloning site (MCS); contains unique restriction sites for BamH I, EcoR I, Sma I, Sal I, Xho I, and Not I. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "pBR322 replication region",
+      "type": "misc_feature",
+      "sequence": "GGATCTAGGTGAAGATCCTTTTTGATAATCTCATGACCAAAATCCCTTAACGTGAGTTTTCGTTCCACTGAGCGTCAGACCCCGTAGAAAAGATCAAAGGATCTTCTTGAGATCCTTTTTTTCTGCGCGTAATCTGCTGCTTGCAAACAAAAAAACCACCGCTACCAGCGGTGGTTTGTTTGCCGGATCAAGAGCTACCAACTCTTTTTCCGAAGGTAACTGGCTTCAGCAGAGCGCAGATACCAAATACTGTCCTTCTAGTGTAGCCGTAGTTAGGCCACCACTTCAAGAACTCTGTAGCACCGCCTACATACCTCGCTCTGCTAATCCTGTTACCAGTGGCTGCTGCCAGTGGCGATAAGTCGTGTCTTACCGGGTTGGACTCAAGACGATAGTTACCGGATAAGGCGCAGCGGTCGGGCTGAACGGGGGGTTCGTGCACACAGCCCAGCTTGGAGCGAACGACCTACACCGAACTGAGATACCTACAGCGTGAGCTATGAGAAAGCGCCACGCTTCCCGAAGGGAGAAAGGCGGACAGGTATCCGGTAAGCGGCAGGGTCGGAACAGGAGAGCGCACGAGGGAGCTTCCAGGGGGAAACGCCTGGTATCTTTATAGTCCTGTCGGGTTTCGCCACCTCTGACTTGAGCGTCGATTTTTGTGATGCTCGTCAGGGGGGCGGAGCCTATGGAAAAA",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "region necessary for plasmid replication"
+        ],
+        "source_accession": "U78872.1",
+        "source_region_1based": "2317..3013 (+)",
+        "source_sha256": "52c4d06dde97043121794ce852fd5e6fdb3a6bcea6e2b58436b609a4560aeaf5",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/U78872.1",
+        "inference": "similar to DNA sequence:INSDC:U78872.1"
+      },
+      "notes": "Public INSDC U78872.1, exact annotated region 2317..3013, strand +1. Reviewed 2026-12-05. Source label: region necessary for plasmid replication. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "araC regulator",
+      "type": "CDS",
+      "sequence": "ATGGCTGAAGCGCAAAATGATCCCCTGCTGCCGGGATACTCGTTTAATGCCCATCTGGTGGCGGGTTTAACGCCGATTGAGGCCAACGGTTATCTCGATTTTTTTATCGACCGACCGCTGGGAATGAAAGGTTATATTCTCAATCTCACCATTCGCGGTCAGGGGGTGGTGAAAAATCAGGGACGAGAATTTGTTTGCCGACCGGGTGATATTTTGCTGTTCCCGCCAGGAGAGATTCATCACTACGGTCGTCATCCGGAGGCTCGCGAATGGTATCACCAGTGGGTTTACTTTCGTCCGCGCGCCTACTGGCATGAATGGCTTAACTGGCCGTCAATATTTGCCAATACGGGGTTCTTTCGCCCGGATGAAGCGCACCAGCCGCATTTCAGCGACCTGTTTGGGCAAATCATTAACGCCGGGCAAGGGGAAGGGCGCTATTCGGAGCTGCTGGCGATAAATCTGCTTGAGCAATTGTTACTGCGGCGCATGGAAGCGATTAACGAGTCGCTCCATCCACCGATGGATAATCGGGTACGCGAGGCTTGTCAGTACATCAGCGATCACCTGGCAGACAGCAATTTTGATATCGCCAGCGTCGCACAGCATGTTTGCTTGTCGCCGTCGCGTCTGTCACATCTTTTCCGCCAGCAGTTAGGGATTAGCGTCTTAAGCTGGCGCGAGGACCAACGTATCAGCCAGGCGAAGCTGCTTTTGAGCACCACCCGGATGCCTATCGCCACCGTCGGTCGCAATGTTGGTTTTGACGATCAACTCTATTTCTCGCGGGTATTTAAAAAATGCACCGGGGCCAGCCCGAGCGAGTTCCGTGCCGGTTGTGAAGAAAAAGTGAATGATGTAGCCGTCAAGTTGTCATAA",
+      "color": null,
+      "qualifiers": {
+        "gene": [
+          "araC"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "transl_table": [
+          "11"
+        ],
+        "product": [
+          "L-arabinose regulatory protein"
+        ],
+        "protein_id": [
+          "BDY34604.1"
+        ],
+        "translation": [
+          "MAEAQNDPLLPGYSFNAHLVAGLTPIEANGYLDFFIDRPLGMKGYILNLTIRGQGVVKNQGREFVCRPGDILLFPPGEIHHYGRHPEAREWYHQWVYFRPRAYWHEWLNWPSIFANTGFFRPDEAHQPHFSDLFGQIINAGQGEGRYSELLAINLLEQLLLRRMEAINESLHPPMDNRVREACQYISDHLADSNFDIASVAQHVCLSPSRLSHLFRQQLGISVLSWREDQRISQAKLLLSTTRMPIATVGRNVGFDDQLYFSRVFKKCTGASPSEFRAGCEEKVNDVAVKLS"
+        ],
+        "source_accession": "LC760188.1",
+        "source_region_1based": "96..974 (-)",
+        "source_sha256": "7a25c24f7f12d54d1a37649c97782e652b069dc92ab962c1521e326defe2f0c8",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/LC760188.1",
+        "inference": "similar to DNA sequence:INSDC:LC760188.1"
+      },
+      "notes": "Public INSDC LC760188.1, exact annotated region 96..974, strand -1. Reviewed 2026-12-05. Source label: L-arabinose regulatory protein. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "p15A origin (pBAD33)",
+      "type": "rep_origin",
+      "sequence": "TTGAGATCGTTTTGGTCTGCGCGTAATCTCTTGCTCTGAAAACGAAAAAACCGCCTTGCAGGGCGGTTTTTCGAAGGTTCTCTGAGCTACCAACTCTTTGAACCGAGGTAACTGGCTTGGAGGAGCGCAGTCACCAAAACTTGTCCTTTCAGTTTAGCCTTAACCGGCGCATGACTTCAAGACTAACTCCTCTAAATCAATTACCAGTGGCTGCTGCCAGTGGTGCTTTTGCATGTCTTTCCGGGTTGGACTCAAGACGATAGTTACCGGATAAGGCGCAGCGGTCGGACTGAACGGGGGGTTCGTGCATACAGTCCAGCTTGGAGCGAACTGCCTACCCGGAACTGAGTGTCAGGCGTGGAATGAGACAAACGCGGCCATAACAGCGGAATGACACCGGTAAACCGAAAGGCAGGAACAGGAGAGCGCACGAGGGAGCCGCCAGGGGGAAACGCCTGGTATCTTTATAGTCCTGTCGGGTTTCGCCACCACTGATTTGAGCGTCAGATTTCGTGATGCTTGTCAGGGGGGCGGAGCCTATGGAAA",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "p15A_ori"
+        ],
+        "source_accession": "LC760188.1",
+        "source_region_1based": "4632..5177 (-)",
+        "source_sha256": "7a25c24f7f12d54d1a37649c97782e652b069dc92ab962c1521e326defe2f0c8",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/LC760188.1",
+        "inference": "similar to DNA sequence:INSDC:LC760188.1"
+      },
+      "notes": "Public INSDC LC760188.1, exact annotated region 4632..5177, strand -1. Reviewed 2026-12-05. Source label: p15A_ori. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "pUC18 multiple cloning site",
+      "type": "misc_feature",
+      "sequence": "CTAGAGTCGACCTGCAGGCATGCAAGCTTGGCACTGGCCGTCGTTTTACAA",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "pUC18 MCS; polylinker"
+        ],
+        "source_accession": "AF234296.1",
+        "source_region_1based": "28..78 (+)",
+        "source_sha256": "4635c4ec36e3cc18902e5121ddbae102cc0b79ba0340d0284470818022c14958",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF234296.1",
+        "inference": "similar to DNA sequence:INSDC:AF234296.1"
+      },
+      "notes": "Public INSDC AF234296.1, exact annotated region 28..78, strand +1. Reviewed 2026-12-05. Source label: pUC18 MCS; polylinker. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "T-DNA right border (pCAMBIA)",
+      "type": "misc_feature",
+      "sequence": "GTAAACCTAAGAGAAAAGAGCGTTTA",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "right border T-DNA repeat"
+        ],
+        "source_accession": "AF234296.1",
+        "source_region_1based": "298..323 (+)",
+        "source_sha256": "4635c4ec36e3cc18902e5121ddbae102cc0b79ba0340d0284470818022c14958",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF234296.1",
+        "inference": "similar to DNA sequence:INSDC:AF234296.1"
+      },
+      "notes": "Public INSDC AF234296.1, exact annotated region 298..323, strand +1. Reviewed 2026-12-05. Source label: right border T-DNA repeat. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "pVS1 stability region",
+      "type": "misc_feature",
+      "sequence": "GAAAGTTGACCCGCTTCATGGCTGGCGTGTCTGCCAGGCTGGCCAACGTTGCAGCCTTGCTGCTGCGTGCGCTCGGACGGCCGGCACTTAGCGTGTTTGTGCTTTTGCTCATTTTCTCTTTACCTCATTAACTCAAATGAGTTTTGATTTAATTTCAGCGGCCAGCGCCTGGACCTCGCGGGCAGCGTCGCCCTCGGGTTCTGATTCAAGAACGGTTGTGCCGGCGGCGGCAGTGCCTGGGTAGCTCACGCGCTGCGTGATACGGGACTCAAGAATGGGCAGCTCGTACCCGGCCAGCGCCTCGGCAACCTCACCGCCGATGCGCGTGCCTTTGATCGCCCGCGACACGACAAAGGCCGCTTGTAGCCTTCCATCCGTGACCTCAATGCGCTGCTTAACCAGCTCCACCAGGTCGGCGGTGGCCCATATGTCGTAAGGGCTTGGCTGCACCGGAATCAGCACGAAGTCGGCTGCCTTGATCGCGGACACAGCCAAGTCCGCCGCCTGGGGCGCTCCGTCGATCACTACGAAGTCGCGCCGGCCGATGGCCTTCACGTCGCGGTCAATCGTCGGGCGGTCGATGCCGACAACGGTTAGCGGTTGATCTTCCCGCACGGCCGCCCAATCGCGGGCACTGCCCTGGGGATCGGAATCGACTAACAGAACATCGGCCCCGGCGAGTTGCAGGGCGCGGGCTAGATGGGTTGCGATGGTCGTCTTGCCTGACCCGCCTTTCTGGTTAAGTACAGCGATAACCTTCATGCGTTCCCCTTGCGTATTTGTTTATTTACTCATCGCATCATATACGCAGCGACCGCATGACGCAAGCTGTTTTACTCAAATACACATCACCTTTTTAGACGGCGGCGCTCGGTTTCTTCAGCGGCCAAGCTGGCCGGCCAGGCCGCCAGCTTGGCATCAGACAAACCGGCCAGGATTTCATGCAGCCGCACGGTTGAGACGTGCGCGGGCGGCTCGAACACGTACCCGGCCGCGATCAT",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "STA region from pVS1 plasmid"
+        ],
+        "source_accession": "AF234296.1",
+        "source_region_1based": "1364..2364 (-)",
+        "source_sha256": "4635c4ec36e3cc18902e5121ddbae102cc0b79ba0340d0284470818022c14958",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF234296.1",
+        "inference": "similar to DNA sequence:INSDC:AF234296.1"
+      },
+      "notes": "Public INSDC AF234296.1, exact annotated region 1364..2364, strand -1. Reviewed 2026-12-05. Source label: STA region from pVS1 plasmid. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "pVS1 replication region",
+      "type": "rep_origin",
+      "sequence": "AGTTTTAAAGAGTTTTAGGCGGAAAAATCGCCTTTTTTCTCTTTTATATCAGTCACTTACATGTGTGACCGGTTCCCAATGTACGGCTTTGGGTTCCCAATGTACGGGTTCCGGTTCCCAATGTACGGCTTTGGGTTCCCAATGTACGTGCTATCCACAGGAAAGAGACCTTTTCGACCTTTTTCCCCTGCTAGGGCAATTTGCCCTAGCATCTGCTCCGTACATTAGGAACCGGCGGATGCTTCGCCCTCGATCAGGTTGCGGTAGCGCATGACTAGGATCGGGCCAGCCTGCCCCGCCTCCTCCTTCAAATCGTACTCCGGCAGGTCATTTGACCCGATCAGCTTGCGCACGGTGAAACAGAACTTCTTGAACTCTCCGGCGCTGCCACTGCGTTCGTAGATCGTCTTGAACAACCATCTGGCTTCTGCCTTGCCTGCGGCGCGGCGTGCCAGGCGGTAGAGAAAACGGCCGATGCCGGGATCGATCAAAAAGTAATCGGGGTGAACCGTCAGCACGTCCGGGTTCTTGCCTTCTGTGATCTCGCGGTACATCCAATCAGCTAGCTCGATCTCGATGTACTCCGGCCGCCCGGTTTCGCTCTTTACGATCTTGTAGCGGCTAATCAAGGCTTCACCCTCGGATACCGTCACCAGGCGGCCGTTCTTGGCCTTCTTCGTACGCTGCATGGCAACGTGCGTGGTGTTTAACCGAATGCAGGTTTCTACCAGGTCGTCTTTCTGCTTTCCGCCATCGGCTCGCCGGCAGAACTTGAGTACGTCCGCAACGTGTGGACGGAACACGCGGCCGGGCTTGTCTCCCTTCCCTTCCCGGTATCGGTTCATGGATTCGGTTAGATGGGAAACCGCCATCAGTACCAGGTCGTAATCCCACACACTGGCCATGCCGGCCGGCCCTGCGGAAACCTCTACGTGCCCGTCTGGAAGCTCGTAGCGGATCACCTCGCCAGCTCGTCGGTCACGCTTCGACAGACGGAAAAC",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "pVS1-REP; replication origin from pVS1"
+        ],
+        "source_accession": "AF234296.1",
+        "source_region_1based": "2957..3957 (-)",
+        "source_sha256": "4635c4ec36e3cc18902e5121ddbae102cc0b79ba0340d0284470818022c14958",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF234296.1",
+        "inference": "similar to DNA sequence:INSDC:AF234296.1"
+      },
+      "notes": "Public INSDC AF234296.1, exact annotated region 2957..3957, strand -1. Reviewed 2026-12-05. Source label: pVS1-REP; replication origin from pVS1. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "pBR322 bom region",
+      "type": "misc_feature",
+      "sequence": "CTTTTGCTGGCCTTTTGCTCACATGTTCTTTCCTGCGTTATCCCCTGATTCTGTGGATAACCGTATTACCGCCTTTGAGTGAGCTGATACCGCTCGCCGCAGCCGAACGACCGAGCGCAGCGAGTCAGTGAGCGAGGAAGCGGAAGAGCGCCTGATGCGGTATTTTCTCCTTACGCATCTGTGCGGTATTTCACACCGCATATGGTGCACTCTCAGTACAATCTGCTCTGATGCCGCATAGTTAAGCCAGTATACACTCCG",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "bom site from pBR322"
+        ],
+        "source_accession": "AF234296.1",
+        "source_region_1based": "4367..4627 (-)",
+        "source_sha256": "4635c4ec36e3cc18902e5121ddbae102cc0b79ba0340d0284470818022c14958",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF234296.1",
+        "inference": "similar to DNA sequence:INSDC:AF234296.1"
+      },
+      "notes": "Public INSDC AF234296.1, exact annotated region 4367..4627, strand -1. Reviewed 2026-12-05. Source label: bom site from pBR322. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "pBR322 origin (pCAMBIA)",
+      "type": "rep_origin",
+      "sequence": "ATACCTCGCTCTGCTAATCCTGTTACCAGTGGCTGCTGCCAGTGGCGATAAGTCGTGTCTTACCGGGTTGGACTCAAGACGATAGTTACCGGATAAGGCGCAGCGGTCGGGCTGAACGGGGGGTTCGTGCACACAGCCCAGCTTGGAGCGAACGACCTACACCGAACTGAGATACCTACAGCGTGAGCTATGAGAAAGCGCCACGCTTCCCGAAGGGAGAAAGGCGGACAGGTATCCGGTAAGCGGCAGGGTCGGAACAGGAGAGCGCACGAGGGAGCTTC",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "pBR322 origin of replication"
+        ],
+        "source_accession": "AF234296.1",
+        "source_region_1based": "4767..5047 (-)",
+        "source_sha256": "4635c4ec36e3cc18902e5121ddbae102cc0b79ba0340d0284470818022c14958",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF234296.1",
+        "inference": "similar to DNA sequence:INSDC:AF234296.1"
+      },
+      "notes": "Public INSDC AF234296.1, exact annotated region 4767..5047, strand -1. Reviewed 2026-12-05. Source label: pBR322 origin of replication. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "Kanamycin phosphotransferase (pCAMBIA)",
+      "type": "CDS",
+      "sequence": "ATGGCTAAAATGAGAATATCACCGGAATTGAAAAAACTGATCGAAAAATACCGCTGCGTAAAAGATACGGAAGGAATGTCTCCTGCTAAGGTATATAAGCTGGTGGGAGAAAATGAAAACCTATATTTAAAAATGACGGACAGCCGGTATAAAGGGACCACCTATGATGTGGAACGGGAAAAGGACATGATGCTATGGCTGGAAGGAAAGCTGCCTGTTCCAAAGGTCCTGCACTTTGAACGGCATGATGGCTGGAGCAATCTGCTCATGAGTGAGGCCGATGGCGTCCTTTGCTCGGAAGAGTATGAAGATGAACAAAGCCCTGAAAAGATTATCGAGCTGTATGCGGAGTGCATCAGGCTCTTTCACTCCATCGACATATCGGATTGTCCCTATACGAATAGCTTAGACAGCCGCTTAGCCGAATTGGATTACTTACTGAATAACGATCTGGCCGATGTGGATTGCGAAAACTGGGAAGAAGACACTCCATTTAAAGATCCGCGCGAGCTGTATGATTTTTTAAAGACGGAAAAGCCCGAAGAGGAACTTGTCTTTTCCCACGGCGACCTGGGAGACAGCAACATCTTTGTGAAAGATGGCAAAGTAAGTGGCTTTATTGATCTTGGGAGAAGCGGCAGGGCGGACAAGTGGTATGACATTGCCTTCTGCGTCCGGTCGATCAGGGAGGATATCGGGGAAGAACAGTATGTCGAGCTATTTTTTGACTTACTGGGGATCAAGCCTGATTGGGAGAAAATAAAATATTATATTTTACTGGATGAATTGTTTTAG",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "aadA (kanamycin resistance) gene amplified from pIG121Hm"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "product": [
+          "aminoglycoside phosphotransferase"
+        ],
+        "protein_id": [
+          "AAF65338.1"
+        ],
+        "translation": [
+          "MAKMRISPELKKLIEKYRCVKDTEGMSPAKVYKLVGENENLYLKMTDSRYKGTTYDVEREKDMMLWLEGKLPVPKVLHFERHDGWSNLLMSEADGVLCSEEYEDEQSPEKIIELYAECIRLFHSIDISDCPYTNSLDSRLAELDYLLNNDLADVDCENWEEDTPFKDPRELYDFLKTEKPEEELVFSHGDLGDSNIFVKDGKVSGFIDLGRSGRADKWYDIAFCVRSIREDIGEEQYVELFFDLLGIKPDWEKIKYYILLDELF"
+        ],
+        "source_accession": "AF234296.1",
+        "source_region_1based": "5338..6132 (-)",
+        "source_sha256": "4635c4ec36e3cc18902e5121ddbae102cc0b79ba0340d0284470818022c14958",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF234296.1",
+        "inference": "similar to DNA sequence:INSDC:AF234296.1"
+      },
+      "notes": "Public INSDC AF234296.1, exact annotated region 5338..6132, strand -1. Reviewed 2026-12-05. Source label: aadA (kanamycin resistance) gene amplified from pIG121Hm. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "T-DNA left border (pCAMBIA)",
+      "type": "misc_feature",
+      "sequence": "TGGCAGGATATATTGTGGTGTAAACA",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "left border repeat from C58 T-DNA"
+        ],
+        "source_accession": "AF234296.1",
+        "source_region_1based": "6557..6582 (+)",
+        "source_sha256": "4635c4ec36e3cc18902e5121ddbae102cc0b79ba0340d0284470818022c14958",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF234296.1",
+        "inference": "similar to DNA sequence:INSDC:AF234296.1"
+      },
+      "notes": "Public INSDC AF234296.1, exact annotated region 6557..6582, strand +1. Reviewed 2026-12-05. Source label: left border repeat from C58 T-DNA. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "CaMV poly(A) region",
+      "type": "misc_feature",
+      "sequence": "TAATTCGGGGGATCTGGATTTTAGTACTGGATTTTGGTTTTAGGAATTAGAAATTTTATTGATAGAAGTATTTTACAAATACAAATACATACTAAGGGTTTCTTATATGCTCAACACATGAGCGAAACCCTATAGGAACCCTAATTCCCTTATCTGGGAACTACTCACACATTATTATGGAGAAACTCGAGCTTGTCGATCGACAGATC",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "CaMV 3'UTR (polyA signal)"
+        ],
+        "source_accession": "AF234296.1",
+        "source_region_1based": "6649..6857 (+)",
+        "source_sha256": "4635c4ec36e3cc18902e5121ddbae102cc0b79ba0340d0284470818022c14958",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF234296.1",
+        "inference": "similar to DNA sequence:INSDC:AF234296.1"
+      },
+      "notes": "Public INSDC AF234296.1, exact annotated region 6649..6857, strand +1. Reviewed 2026-12-05. Source label: CaMV 3'UTR (polyA signal). Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "Hygromycin phosphotransferase",
+      "type": "CDS",
+      "sequence": "ATGAAAAAGCCTGAACTCACCGCGACGTCTGTCGAGAAGTTTCTGATCGAAAAGTTCGACAGCGTCTCCGACCTGATGCAGCTCTCGGAGGGCGAAGAATCTCGTGCTTTCAGCTTCGATGTAGGAGGGCGTGGATATGTCCTGCGGGTAAATAGCTGCGCCGATGGTTTCTACAAAGATCGTTATGTTTATCGGCACTTTGCATCGGCCGCGCTCCCGATTCCGGAAGTGCTTGACATTGGGGAGTTTAGCGAGAGCCTGACCTATTGCATCTCCCGCCGTGCACAGGGTGTCACGTTGCAAGACCTGCCTGAAACCGAACTGCCCGCTGTTCTACAACCGGTCGCGGAGGCTATGGATGCGATCGCTGCGGCCGATCTTAGCCAGACGAGCGGGTTCGGCCCATTCGGACCGCAAGGAATCGGTCAATACACTACATGGCGTGATTTCATATGCGCGATTGCTGATCCCCATGTGTATCACTGGCAAACTGTGATGGACGACACCGTCAGTGCGTCCGTCGCGCAGGCTCTCGATGAGCTGATGCTTTGGGCCGAGGACTGCCCCGAAGTCCGGCACCTCGTGCACGCGGATTTCGGCTCCAACAATGTCCTGACGGACAATGGCCGCATAACAGCGGTCATTGACTGGAGCGAGGCGATGTTCGGGGATTCCCAATACGAGGTCGCCAACATCTTCTTCTGGAGGCCGTGGTTGGCTTGTATGGAGCAGCAGACGCGCTACTTCGAGCGGAGGCATCCGGAGCTTGCAGGATCGCCACGACTCCGGGCGTATATGCTCCGCATTGGTCTTGACCAACTCTATCAGAGCTTGGTTGACGGCAATTTCGATGATGCAGCTTGGGCGCAGGGTCGATGCGACGCAATCGTCCGATCCGGAGCCGGGACTGTCGGGCGTACACAAATCGCCCGCAGAAGCGCGGCCGTCTGGACCGATGGCTGTGTAGAAGTACTCGCCGATAGTGGAAACCGACGCCCCAGCACTCGTCCGAGGGCAAAGAAATAG",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "hptII (hygromycin resistance) gene"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "product": [
+          "hygromycin phosphotransferase"
+        ],
+        "protein_id": [
+          "AAF65337.1"
+        ],
+        "translation": [
+          "MKKPELTATSVEKFLIEKFDSVSDLMQLSEGEESRAFSFDVGGRGYVLRVNSCADGFYKDRYVYRHFASAALPIPEVLDIGEFSESLTYCISRRAQGVTLQDLPETELPAVLQPVAEAMDAIAAADLSQTSGFGPFGPQGIGQYTTWRDFICAIADPHVYHWQTVMDDTVSASVAQALDELMLWAEDCPEVRHLVHADFGSNNVLTDNGRITAVIDWSEAMFGDSQYEVANIFFWRPWLACMEQQTRYFERRHPELAGSPRLRAYMLRIGLDQLYQSLVDGNFDDAAWAQGRCDAIVRSGAGTVGRTQIARRSAAVWTDGCVEVLADSGNRRPSTRPRAKK"
+        ],
+        "source_accession": "AF234296.1",
+        "source_region_1based": "6873..7898 (-)",
+        "source_sha256": "4635c4ec36e3cc18902e5121ddbae102cc0b79ba0340d0284470818022c14958",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF234296.1",
+        "inference": "similar to DNA sequence:INSDC:AF234296.1"
+      },
+      "notes": "Public INSDC AF234296.1, exact annotated region 6873..7898, strand -1. Reviewed 2026-12-05. Source label: hptII (hygromycin resistance) gene. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "CaMV 35S promoter (pCAMBIA)",
+      "type": "promoter",
+      "sequence": "ATGGTGGAGCACGACACTCTCGTCTACTCCAAGAATATCAAAGATACAGTCTCAGAAGACCAAAGGGCTATTGAGACTTTTCAACAAAGGGTAATATCGGGAAACCTCCTCGGATTCCATTGCCCAGCTATCTGTCACTTCATCAAAAGGACAGTAGAAAAGGAAGGTGGCACCTACAAATGCCATCATTGCGATAAAGGAAAGGCTATCGTTCAAGATGCCTCTGCCGACAGTGGTCCCAAAGATGGACCCCCACCCACGAGGAGCATCGTGGAAAAAGAAGACGTTCCAACCACGTCTTCAAAGCAAGTGGATTGATGTGATAACATGGTGGAGCACGACACTCTCGTCTACTCCAAGAATATCAAAGATACAGTCTCAGAAGACCAAAGGGCTATTGAGACTTTTCAACAAAGGGTAATATCGGGAAACCTCCTCGGATTCCATTGCCCAGCTATCTGTCACTTCATCAAAAGGACAGTAGAAAAGGAAGGTGGCACCTACAAATGCCATCATTGCGATAAAGGAAAGGCTATCGTTCAAGATGCCTCTGCCGACAGTGGTCCCAAAGATGGACCCCCACCCACGAGGAGCATCGTGGAAAAAGAAGACGTTCCAACCACGTCTTCAAAGCAAGTGGATTGATGTGATATCTCCACTGACGTAAGGGATGACGCACAATCCCACTATCCTTCGCAAGACCTTCCTCTATATAAGGAAGTTCATTTCATTTGGAGAGGACACGCTGAAATCACCAGTCTCTCTCTACAAATCTATCTCT",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "promoter"
+        ],
+        "note": [
+          "CaMV35S; 35S promoter from CaMV"
+        ],
+        "source_accession": "AF234296.1",
+        "source_region_1based": "7934..8714 (-)",
+        "source_sha256": "4635c4ec36e3cc18902e5121ddbae102cc0b79ba0340d0284470818022c14958",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF234296.1",
+        "inference": "similar to DNA sequence:INSDC:AF234296.1"
+      },
+      "notes": "Public INSDC AF234296.1, exact annotated region 7934..8714, strand -1. Reviewed 2026-12-05. Source label: CaMV35S; 35S promoter from CaMV. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "lacZ promoter (pCAMBIA)",
+      "type": "promoter",
+      "sequence": "CCCCAGGCTTTACACTTTATGCTTCCGGCTCGTATGTTGTGTGGAATTGTGAGCG",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "promoter"
+        ],
+        "note": [
+          "PlacZ; lacZ promoter"
+        ],
+        "source_accession": "AF234296.1",
+        "source_region_1based": "8862..8916 (+)",
+        "source_sha256": "4635c4ec36e3cc18902e5121ddbae102cc0b79ba0340d0284470818022c14958",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF234296.1",
+        "inference": "similar to DNA sequence:INSDC:AF234296.1"
+      },
+      "notes": "Public INSDC AF234296.1, exact annotated region 8862..8916, strand +1. Reviewed 2026-12-05. Source label: PlacZ; lacZ promoter. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "NOS poly(A) region",
+      "type": "misc_feature",
+      "sequence": "CGTTCAAACATTTGGCAATAAAGTTTCTTAAGATTGAATCCTGTTGCCGGTCTTGCGATGATTATCATATAATTTCTGTTGAATTACGTTAAGCATGTAATAATTAACATGTAATGCATGACGTTATTTATGAGATGGGTTTTTATGATTAGAGTCCCGCAATTATACATTTAATACGCGATAGAAAACAAAATATAGCGCGCAAACTAGGATAAATTATCGCGCGCGGTGTCATCTATGTTACTAGATCGGG",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "nos (nopaline synthase) 3'UTR (polyA signal)"
+        ],
+        "source_accession": "AF234297.1",
+        "source_region_1based": "2079..2331 (+)",
+        "source_sha256": "eb903cb49c34271d8432f165e1843767c2e1eae14009ca9080a34d7a274d6f42",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF234297.1",
+        "inference": "similar to DNA sequence:INSDC:AF234297.1"
+      },
+      "notes": "Public INSDC AF234297.1, exact annotated region 2079..2331, strand +1. Reviewed 2026-12-05. Source label: nos (nopaline synthase) 3'UTR (polyA signal). Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "lacZ-alpha (pCAMBIA1301)",
+      "type": "CDS",
+      "sequence": "ATGACCATGATTACGAATTCGAGCTCGGTACCCGGGGATCCTCTAGAGTCGACCTGCAGGCATGCAAGCTTGGCACTGGCCGTCGTTTTACAACGTCGTGACTGGGAAAACCCTGGCGTTACCCAACTTAATCGCCTTGCAGCACATCCCCCTTTCGCCAGCTGGCGTAATAGCGAAGAGGCCCGCACCGATCGCCCTTCCCAACAGTTGCGCAGCCTGAATGGCGAATGCTAG",
+      "color": null,
+      "qualifiers": {
+        "codon_start": [
+          "1"
+        ],
+        "product": [
+          "LacZ alpha fragment"
+        ],
+        "protein_id": [
+          "AAF65339.1"
+        ],
+        "translation": [
+          "MTMITNSSSVPGDPLESTCRHASLALAVVLQRRDWENPGVTQLNRLAAHPPFASWRNSEEARTDRPSQQLRSLNGEC"
+        ],
+        "source_accession": "AF234297.1",
+        "source_region_1based": "11015..11248 (+)",
+        "source_sha256": "eb903cb49c34271d8432f165e1843767c2e1eae14009ca9080a34d7a274d6f42",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF234297.1",
+        "inference": "similar to DNA sequence:INSDC:AF234297.1"
+      },
+      "notes": "Public INSDC AF234297.1, exact annotated region 11015..11248, strand +1. Reviewed 2026-12-05. Source label: LacZ alpha fragment. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "CaMV 35S promoter (short)",
+      "type": "promoter",
+      "sequence": "CATGGAGTCAAAGATTCAAATAGAGGACCTAACAGAACTCGCCGTAAAGACTGGCGAACAGTTCATACAGAGTCTCTTACGACTCAATGACAAGAAGAAAATCTTCGTCAACATGGTGGAGCACGACACACTTGTCTACTCCAAAAATATCAAAGATACAGTCTCAGAAGACCAAAGGGCAATTGAGACTTTTCAACAAAGGGTAATATCCGGAAACCTCCTCGGATTCCATTGCCCAGCTATCTGTCACTTTATTGTGAAGATAGTGGAAAAGGAAGGTGGCTCCTACAAATGCCATCATTGCGATAAAGGAAAGGCCATCGTTGAAGATGCCTCTGCCGACAGTGGTCCCAAAGATGGACCCCCACCCACGAGGAGCATCGTGGAAAAAGAAGACGTTCCAACCACGTCTTCAAAGCAAGTGGATTGATGTGATATCTCCACTGACGTAAGGGATGACGCACAATCCCACTATCCTTCGCAAGACCCTTCCTCTATATAAGGAAGTTCATTTCATTTGGAGAGAACACGGGGGACT",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "promoter"
+        ],
+        "note": [
+          "CaMV35S; 35S promoter from CaMV"
+        ],
+        "source_accession": "AF234297.1",
+        "source_region_1based": "11299..11836 (+)",
+        "source_sha256": "eb903cb49c34271d8432f165e1843767c2e1eae14009ca9080a34d7a274d6f42",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF234297.1",
+        "inference": "similar to DNA sequence:INSDC:AF234297.1"
+      },
+      "notes": "Public INSDC AF234297.1, exact annotated region 11299..11836, strand +1. Reviewed 2026-12-05. Source label: CaMV35S; 35S promoter from CaMV. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "ColE1 origin (pBI121)",
+      "type": "rep_origin",
+      "sequence": "TGGCGCTCTTCCGCTTCCTCGCTCACTGACTCGCTGCGCTCGGTCGTTCGGCTGCGGCGAGCGGTATCAGCTCACTCAAAGGCGGTAATACGGTTATCCACAGAATCAGGGGATAACGCAGGAAAGAACATGTGAGCAAAAGGCCAGCAAAAGGCCAGGAACCGTAAAAAGGCCGCGTTGCTGGCGTTTTTCCATAGGCTCCGCCCCCCTGACGAGCATCACAAAAATCGACGCTCAAGTCAGAGGTGGCGAAACCCGACAGGACTATAAAGATACCAGGCGTTTCCCCCTGGAAGCTCCCTCGTGCGCTCTCCTGTTCCGACCCTGCCGCTTACCGGATACCTGTCCGCCTTTCTCCCTTCGGGAAGCGTGGCGCTTT",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "ColE1 ori; similar to sequence in GenBank Accession Number V00268"
+        ],
+        "source_accession": "AF485783.1",
+        "source_region_1based": "790..1168 (-)",
+        "source_sha256": "ccb8242996db3191098a8211f2b6388d5aeaffd3c05ea485810584efd937ba5c",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF485783.1",
+        "inference": "similar to DNA sequence:INSDC:AF485783.1"
+      },
+      "notes": "Public INSDC AF485783.1, exact annotated region 790..1168, strand -1. Reviewed 2026-12-05. Source label: ColE1 ori; similar to sequence in GenBank Accession Number V00268. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "T-DNA right border (pBI121)",
+      "type": "misc_feature",
+      "sequence": "TGACAGGATATATTGGCGGGTAAAC",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "T-DNA right border"
+        ],
+        "source_accession": "AF485783.1",
+        "source_region_1based": "2454..2478 (-)",
+        "source_sha256": "ccb8242996db3191098a8211f2b6388d5aeaffd3c05ea485810584efd937ba5c",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF485783.1",
+        "inference": "similar to DNA sequence:INSDC:AF485783.1"
+      },
+      "notes": "Public INSDC AF485783.1, exact annotated region 2454..2478, strand -1. Reviewed 2026-12-05. Source label: T-DNA right border. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "NOS promoter",
+      "type": "promoter",
+      "sequence": "GATCATGAGCGGAGAATTAAGGGAGTCACGTTATGACCCCCGCCGATGACGCGGGACAAGCCGTTTTACGTTTGGAACTGACAGAACCGCAACGTTGAAGGAGCCACTCAGCCGCGGGTTTCTGGAGTTTAATGAGCTAAGCACATACGTCAGAAACCATTATTGCGCGTTCAAAAGTCGCCTAAGGTCACTATCAGCTAGCAAATATTTCTTGTCAAAAATGCTCCACTGACGTTCCATAAATTCCCCTCGGTATCCAATTAGAGTCTCATATTCACTCTCAATCCAAATAATCTGCACCGGATCT",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "promoter"
+        ],
+        "note": [
+          "NOS"
+        ],
+        "source_accession": "AF485783.1",
+        "source_region_1based": "2519..2825 (+)",
+        "source_sha256": "ccb8242996db3191098a8211f2b6388d5aeaffd3c05ea485810584efd937ba5c",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF485783.1",
+        "inference": "similar to DNA sequence:INSDC:AF485783.1"
+      },
+      "notes": "Public INSDC AF485783.1, exact annotated region 2519..2825, strand +1. Reviewed 2026-12-05. Source label: NOS. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "Neomycin phosphotransferase II (pBI121)",
+      "type": "CDS",
+      "sequence": "ATGATTGAACAAGATGGATTGCACGCAGGTTCTCCGGCCGCTTGGGTGGAGAGGCTATTCGGCTATGACTGGGCACAACAGACAATCGGCTGCTCTGATGCCGCCGTGTTCCGGCTGTCAGCGCAGGGGCGCCCGGTTCTTTTTGTCAAGACCGACCTGTCCGGTGCCCTGAATGAACTGCAGGACGAGGCAGCGCGGCTATCGTGGCTGGCCACGACGGGCGTTCCTTGCGCAGCTGTGCTCGACGTTGTCACTGAAGCGGGAAGGGACTGGCTGCTATTGGGCGAAGTGCCGGGGCAGGATCTCCTGTCATCTCACCTTGCTCCTGCCGAGAAAGTATCCATCATGGCTGATGCAATGCGGCGGCTGCATACGCTTGATCCGGCTACCTGCCCATTCGACCACCAAGCGAAACATCGCATCGAGCGAGCACGTACTCGGATGGAAGCCGGTCTTGTCGATCAGGATGATCTGGACGAAGAGCATCAGGGGCTCGCGCCAGCCGAACTGTTCGCCAGGCTCAAGGCGCGCATGCCCGACGGCGATGATCTCGTCGTGACCCATGGCGATGCCTGCTTGCCGAATATCATGGTGGAAAATGGCCGCTTTTCTGGATTCATCGACTGTGGCCGGCTGGGTGTGGCGGACCGCTATCAGGACATAGCGTTGGCTACCCGTGATATTGCTGAAGAGCTTGGCGGCGAATGGGCTGACCGCTTCCTCGTGCTTTACGGTATCGCCGCTCCCGATTCGCAGCGCATCGCCTTCTATCGCCTTCTTGACGAGTTCTTCTGA",
+      "color": null,
+      "qualifiers": {
+        "gene": [
+          "nptII"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "product": [
+          "neomycin phosphotransferase II"
+        ],
+        "protein_id": [
+          "AAL92039.1"
+        ],
+        "translation": [
+          "MIEQDGLHAGSPAAWVERLFGYDWAQQTIGCSDAAVFRLSAQGRPVLFVKTDLSGALNELQDEAARLSWLATTGVPCAAVLDVVTEAGRDWLLLGEVPGQDLLSSHLAPAEKVSIMADAMRRLHTLDPATCPFDHQAKHRIERARTRMEAGLVDQDDLDEEHQGLAPAELFARLKARMPDGDDLVVTHGDACLPNIMVENGRFSGFIDCGRLGVADRYQDIALATRDIAEELGGEWADRFLVLYGIAAPDSQRIAFYRLLDEFF"
+        ],
+        "source_accession": "AF485783.1",
+        "source_region_1based": "2838..3632 (+)",
+        "source_sha256": "ccb8242996db3191098a8211f2b6388d5aeaffd3c05ea485810584efd937ba5c",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF485783.1",
+        "inference": "similar to DNA sequence:INSDC:AF485783.1"
+      },
+      "notes": "Public INSDC AF485783.1, exact annotated region 2838..3632, strand +1. Reviewed 2026-12-05. Source label: neomycin phosphotransferase II. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "NOS terminator (pBI121 variant)",
+      "type": "terminator",
+      "sequence": "GATCGTTCAAACATTTGGCAATAAAGTTTCTTAAGATTGAATCCTGTTGCCGGTCTTGCGATGATTATCATATAATTTCTGTTGAATTACGTTAAGCATGTAATAATTAACATGTAATGCATGACGTTATTTATGAGATGGGTTTTTATGATTAGAGTCCCGCAATTATACATTTAATACGCGATAGAAAACAAAATATAGCGCGCAAACTAGGATAAATTATCGCGCGCGGTGTCATCTATGTTACTAGATCGGG",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "terminator"
+        ],
+        "note": [
+          "NOS"
+        ],
+        "source_accession": "AF485783.1",
+        "source_region_1based": "4022..4277 (+)",
+        "source_sha256": "ccb8242996db3191098a8211f2b6388d5aeaffd3c05ea485810584efd937ba5c",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF485783.1",
+        "inference": "similar to DNA sequence:INSDC:AF485783.1"
+      },
+      "notes": "Public INSDC AF485783.1, exact annotated region 4022..4277, strand +1. Reviewed 2026-12-05. Source label: NOS. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "CaMV 35S promoter (pBI121)",
+      "type": "promoter",
+      "sequence": "AGATTAGCCTTTTCAATTTCAGAAAGAATGCTAACCCACAGATGGTTAGAGAGGCTTACGCAGCAGGTCTCATCAAGACGATCTACCCGAGCAATAATCTCCAGGAAATCAAATACCTTCCCAAGAAGGTTAAAGATGCAGTCAAAAGATTCAGGACTAACTGCATCAAGAACACAGAGAAAGATATATTTCTCAAGATCAGAAGTACTATTCCAGTATGGACGATTCAAGGCTTGCTTCACAAACCAAGGCAAGTAATAGAGATTGGAGTCTCTAAAAAGGTAGTTCCCACTGAATCAAAGGCCATGGAGTCAAAGATTCAAATAGAGGACCTAACAGAACTCGCCGTAAAGACTGGCGAACAGTTCATACAGAGTCTCTTACGACTCAATGACAAGAAGAAAATCTTCGTCAACATGGTGGAGCACGACACACTTGTCTACTCCAAAAATATCAAAGATACAGTCTCAGAAGACCAAAGGGCAATTGAGACTTTTCAACAAAGGGTAATATCCGGAAACCTCCTCGGATTCCATTGCCCAGCTATCTGTCACTTTATTGTGAAGATAGTGGAAAAGGAAGGTGGCTCCTACAAATGCCATCATTGCGATAAAGGAAAGGCCATCGTTGAAGATGCCTCTGCCGACAGTGGTCCCAAAGATGGACCCCCACCCACGAGGAGCATCGTGGAAAAAGAAGACGTTCCAACCACGTCTTCAAAGCAAGTGGATTGATGTGATATCTCCACTGACGTAAGGGATGACGCACAATCCCACTATCCTTCGCAAGACCCTTCCTCTATATAAGGAAGTTCATTTCATTTGGAGAGAACACG",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "promoter"
+        ],
+        "note": [
+          "CaMV 35S"
+        ],
+        "source_accession": "AF485783.1",
+        "source_region_1based": "4974..5808 (+)",
+        "source_sha256": "ccb8242996db3191098a8211f2b6388d5aeaffd3c05ea485810584efd937ba5c",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF485783.1",
+        "inference": "similar to DNA sequence:INSDC:AF485783.1"
+      },
+      "notes": "Public INSDC AF485783.1, exact annotated region 4974..5808, strand +1. Reviewed 2026-12-05. Source label: CaMV 35S. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "Beta-glucuronidase (GUS)",
+      "type": "CDS",
+      "sequence": "ATGTTACGTCCTGTAGAAACCCCAACCCGTGAAATCAAAAAACTCGACGGCCTGTGGGCATTCAGTCTGGATCGCGAAAACTGTGGAATTGATCAGCGTTGGTGGGAAAGCGCGTTACAAGAAAGCCGGGCAATTGCTGTGCCAGGCAGTTTTAACGATCAGTTCGCCGATGCAGATATTCGTAATTATGCGGGCAACGTCTGGTATCAGCGCGAAGTCTTTATACCGAAAGGTTGGGCAGGCCAGCGTATCGTGCTGCGTTTCGATGCGGTCACTCATTACGGCAAAGTGTGGGTCAATAATCAGGAAGTGATGGAGCATCAGGGCGGCTATACGCCATTTGAAGCCGATGTCACGCCGTATGTTATTGCCGGGAAAAGTGTACGTATCACCGTTTGTGTGAACAACGAACTGAACTGGCAGACTATCCCGCCGGGAATGGTGATTACCGACGAAAACGGCAAGAAAAAGCAGTCTTACTTCCATGATTTCTTTAACTATGCCGGAATCCATCGCAGCGTAATGCTCTACACCACGCCGAACACCTGGGTGGACGATATCACCGTGGTGACGCATGTCGCGCAAGACTGTAACCACGCGTCTGTTGACTGGCAGGTGGTGGCCAATGGTGATGTCAGCGTTGAACTGCGTGATGCGGATCAACAGGTGGTTGCAACTGGACAAGGCACTAGCGGGACTTTGCAAGTGGTGAATCCGCACCTCTGGCAACCGGGTGAAGGTTATCTCTATGAACTGTGCGTCACAGCCAAAAGCCAGACAGAGTGTGATATCTACCCGCTTCGCGTCGGCATCCGGTCAGTGGCAGTGAAGGGCGAACAGTTCCTGATTAACCACAAACCGTTCTACTTTACTGGCTTTGGTCGTCATGAAGATGCGGACTTGCGTGGCAAAGGATTCGATAACGTGCTGATGGTGCACGACCACGCATTAATGGACTGGATTGGGGCCAACTCCTACCGTACCTCGCATTACCCTTACGCTGAAGAGATGCTCGACTGGGCAGATGAACATGGCATCGTGGTGATTGATGAAACTGCTGCTGTCGGCTTTAACCTCTCTTTAGGCATTGGTTTCGAAGCGGGCAACAAGCCGAAAGAACTGTACAGCGAAGAGGCAGTCAACGGGGAAACTCAGCAAGCGCACTTACAGGCGATTAAAGAGCTGATAGCGCGTGACAAAAACCACCCAAGCGTGGTGATGTGGAGTATTGCCAACGAACCGGATACCCGTCCGCAAGGTGCACGGGAATATTTCGCGCCACTGGCGGAAGCAACGCGTAAACTCGACCCGACGCGTCCGATCACCTGCGTCAATGTAATGTTCTGCGACGCTCACACCGATACCATCAGCGATCTCTTTGATGTGCTGTGCCTGAACCGTTATTACGGATGGTATGTCCAAAGCGGCGATTTGGAAACGGCAGAGAAGGTACTGGAAAAAGAACTTCTGGCCTGGCAGGAGAAACTGCATCAGCCGATTATCATCACCGAATACGGCGTGGATACGTTAGCCGGGCTGCACTCAATGTACACCGACATGTGGAGTGAAGAGTATCAGTGTGCATGGCTGGATATGTATCACCGCGTCTTTGATCGCGTCAGCGCCGTCGTCGGTGAACAGGTATGGAATTTCGCCGATTTTGCGACCTCGCAAGGCATATTGCGCGTTGGCGGTAACAAGAAAGGGATCTTCACTCGCGACCGCAAACCGAAGTCGGCGGCTTTTCTGCTGCAAAAACGCTGGACTGGCATGAACTTCGGTGAAAAACCGCAGCAGGGAGGCAAACAATGA",
+      "color": null,
+      "qualifiers": {
+        "gene": [
+          "gusA"
+        ],
+        "note": [
+          "GUS"
+        ],
+        "codon_start": [
+          "1"
+        ],
+        "product": [
+          "beta-glucuronidase"
+        ],
+        "protein_id": [
+          "AAL92040.1"
+        ],
+        "translation": [
+          "MLRPVETPTREIKKLDGLWAFSLDRENCGIDQRWWESALQESRAIAVPGSFNDQFADADIRNYAGNVWYQREVFIPKGWAGQRIVLRFDAVTHYGKVWVNNQEVMEHQGGYTPFEADVTPYVIAGKSVRITVCVNNELNWQTIPPGMVITDENGKKKQSYFHDFFNYAGIHRSVMLYTTPNTWVDDITVVTHVAQDCNHASVDWQVVANGDVSVELRDADQQVVATGQGTSGTLQVVNPHLWQPGEGYLYELCVTAKSQTECDIYPLRVGIRSVAVKGEQFLINHKPFYFTGFGRHEDADLRGKGFDNVLMVHDHALMDWIGANSYRTSHYPYAEEMLDWADEHGIVVIDETAAVGFNLSLGIGFEAGNKPKELYSEEAVNGETQQAHLQAIKELIARDKNHPSVVMWSIANEPDTRPQGAREYFAPLAEATRKLDPTRPITCVNVMFCDAHTDTISDLFDVLCLNRYYGWYVQSGDLETAEKVLEKELLAWQEKLHQPIIITEYGVDTLAGLHSMYTDMWSEEYQCAWLDMYHRVFDRVSAVVGEQVWNFADFATSQGILRVGGNKKGIFTRDRKPKSAAFLLQKRWTGMNFGEKPQQGGKQ"
+        ],
+        "source_accession": "AF485783.1",
+        "source_region_1based": "5845..7656 (+)",
+        "source_sha256": "ccb8242996db3191098a8211f2b6388d5aeaffd3c05ea485810584efd937ba5c",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF485783.1",
+        "inference": "similar to DNA sequence:INSDC:AF485783.1"
+      },
+      "notes": "Public INSDC AF485783.1, exact annotated region 5845..7656, strand +1. Reviewed 2026-12-05. Source label: GUS. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "NOS terminator",
+      "type": "terminator",
+      "sequence": "GATCGTTCAAACATTTGGCAATAAAGTTTCTTAAGATTGAATCCTGTTGCCGGTCTTGCGATGATTATCATATAATTTCTGTTGAATTACGTTAAGCATGTAATAATTAACATGTAATGCATGACGTTATTTATGAGATGGGTTTTTATGATTAGAGTCCCGCAATTATACATTTAATACGCGATAGAAAACAAAATATAGCGCGCAAACTAGGATAAATTATCGCGCGCGGTGTCATCTATGTTACTAGATC",
+      "color": null,
+      "qualifiers": {
+        "regulatory_class": [
+          "terminator"
+        ],
+        "note": [
+          "NOS"
+        ],
+        "source_accession": "AF485783.1",
+        "source_region_1based": "7727..7979 (+)",
+        "source_sha256": "ccb8242996db3191098a8211f2b6388d5aeaffd3c05ea485810584efd937ba5c",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF485783.1",
+        "inference": "similar to DNA sequence:INSDC:AF485783.1"
+      },
+      "notes": "Public INSDC AF485783.1, exact annotated region 7727..7979, strand +1. Reviewed 2026-12-05. Source label: NOS. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "oriV replication region (pBI121)",
+      "type": "rep_origin",
+      "sequence": "CCGGGCTGGTTGCCCTCGCCGCTGGGCTGGCGGCCGTCTATGGCCCTGCAAACGCGCCAGAAACGCCGTCGAAGCCGTGTGCGAGACACCGCGGCCGCCGGCGTTGTGGATACCTCGCGGAAAACTTGGCCCTCACTGACAGATGAGGGGCGGACGTTGACACTTGAGGGGCCGACTCACCCGGCGCGGCGTTGACAGATGAGGGGCAGGCTCGATTTCGGCCGGCGACGTGGAGCTGGCCAGCCTCGCAAATCGGCGAAAACGCCTGATTTTACGCGAGTTTCCCACAGATGATGTGGACAAGCCTGGGGATAAGTGCCCTGCGGTATTGACACTTGAGGGGCGCGACTACTGACAGATGAGGGGCGCGATCCTTGACACTTGAGGGGCAGAGTGCTGACAGATGAGGGGCGCACCTATTGACATTTGAGGGGCTGTCCACAGGCAGAAAATCCAGCATTTGCAAGGGTTTCCGCCCGTTTTTCGGCCACCGCTAACCTGTCTTTTAACCTGCTTTTAAACCAATATTTATAAACCTTGTTTTTAACCAGGGCTGCGCCCTGTGCGCGTGACCGCGCACGCCGAAGGGGGGTGCCCCCCCTTCTCGAACCCTCCCGG",
+      "color": null,
+      "qualifiers": {
+        "note": [
+          "ori V; similar to sequence in GenBank Accession Number M20134"
+        ],
+        "source_accession": "AF485783.1",
+        "source_region_1based": "14141..14758 (-)",
+        "source_sha256": "ccb8242996db3191098a8211f2b6388d5aeaffd3c05ea485810584efd937ba5c",
+        "citation": "https://www.ncbi.nlm.nih.gov/nuccore/AF485783.1",
+        "inference": "similar to DNA sequence:INSDC:AF485783.1"
+      },
+      "notes": "Public INSDC AF485783.1, exact annotated region 14141..14758, strand -1. Reviewed 2026-12-05. Source label: ori V; similar to sequence in GenBank Accession Number M20134. Sequence identity does not establish activity; review the target context."
+    },
+    {
+      "name": "CMV immediate-early promoter (pEGFP-N1)",
+      "type": "promoter",
+      "sequence": "TAGTTATTAATAGTAATCAATTACGGGGTCATTAGTTCATAGCCCATATATGGAGTTCCGCGTTACATAACTTACGGTAAATGGCCCGCCTGGCTGACCGCCCAACGACCCCCGCCCATTGACGTCAATAATGACGTATGTTCCCATAGTAACGCCAATAGGGACTTTCCATTGACGTCAATGGGTGGAGTATTTACGGTAAACTGCCCACTTGGCAGTACATCAAGTGTATCATATGCCAAGTACGCCCCCTATTGACGTCAATGACGGTAAATGGCCCGCCTGGCATTATGCCCAGTACATGACCTTATGGGACTTTCCTACTTGGCAGTACATCTACGTATTAGTCATCGCTATTACCATGGTGATGCGGTTTTGGCAGTACATCAATGGGCGTGGATAGCGGTTTGACTCACGGGGATTTCCAAGTCTCCACCCCATTGACGTCAATGGGAGTTTGTTTTGGCACCAAAATCAACGGGACTTTCCAAAATGTCGTAACAACTCCGCCCCATTGACGCAAATGGGCGGTAGGCGTGTACGGTGGGAGGTCTATATAAGCAGAGCTGGTTTAGTGAACCGTCAGATC",
+      "color": null,
+      "qualifiers": {
+        "citation": "https://www.synthesisgene.com/vector/pEGFP-N1.pdf",
+        "source_accession": "U55762.1",
+        "source_region_1based": "1..589 (+)",
+        "source_sha256": "bf6a633fce38b828ed369628f45bed5755db623fac938772bcf9efd3f5f2481d",
+        "inference": "similar to DNA sequence:INSDC:U55762.1; interval from CLONTECH pEGFP-N1 Vector Information"
+      },
+      "notes": "Human CMV immediate-early promoter region, pEGFP-N1 vector bases 1–589 (+), as specified by the manufacturer Vector Information sheet (page 2). DNA from versioned public INSDC record U55762.1. This is the full published interval, including upstream regulatory sequence; sequence identity does not establish promoter activity. Reviewed 2026-12-06."
+    }
+  ]
+}

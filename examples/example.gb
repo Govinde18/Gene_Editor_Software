@@ -1,0 +1,54 @@
+LOCUS       Example_DNA           2520 bp    DNA     circular   UNK
+DEFINITION  Synthetic interface demonstration only; not an experimentally validated construct.
+SOURCE      .
+FEATURES             Location/Qualifiers
+     misc_feature    101..600
+                     /label="Example region A"
+     misc_feature    complement(801..1200)
+                     /label="Example region B"
+     misc_feature    1501..1900
+                     /label="Example region C"
+ORIGIN
+        1 acgttgcaag cttaggatcc gatcgatgct agctaggcta acgtcgatcg tacgatcgat
+       61 gcaacgttgc aagcttagga tccgatcgat gctagctagg ctaacgtcga tcgtacgatc
+      121 gatgcaacgt tgcaagctta ggatccgatc gatgctagct aggctaacgt cgatcgtacg
+      181 atcgatgcaa cgttgcaagc ttaggatccg atcgatgcta gctaggctaa cgtcgatcgt
+      241 acgatcgatg caacgttgca agcttaggat ccgatcgatg ctagctaggc taacgtcgat
+      301 cgtacgatcg atgcaacgtt gcaagcttag gatccgatcg atgctagcta ggctaacgtc
+      361 gatcgtacga tcgatgcaac gttgcaagct taggatccga tcgatgctag ctaggctaac
+      421 gtcgatcgta cgatcgatgc aacgttgcaa gcttaggatc cgatcgatgc tagctaggct
+      481 aacgtcgatc gtacgatcga tgcaacgttg caagcttagg atccgatcga tgctagctag
+      541 gctaacgtcg atcgtacgat cgatgcaacg ttgcaagctt aggatccgat cgatgctagc
+      601 taggctaacg tcgatcgtac gatcgatgca acgttgcaag cttaggatcc gatcgatgct
+      661 agctaggcta acgtcgatcg tacgatcgat gcaacgttgc aagcttagga tccgatcgat
+      721 gctagctagg ctaacgtcga tcgtacgatc gatgcaacgt tgcaagctta ggatccgatc
+      781 gatgctagct aggctaacgt cgatcgtacg atcgatgcaa cgttgcaagc ttaggatccg
+      841 atcgatgcta gctaggctaa cgtcgatcgt acgatcgatg caacgttgca agcttaggat
+      901 ccgatcgatg ctagctaggc taacgtcgat cgtacgatcg atgcaacgtt gcaagcttag
+      961 gatccgatcg atgctagcta ggctaacgtc gatcgtacga tcgatgcaac gttgcaagct
+     1021 taggatccga tcgatgctag ctaggctaac gtcgatcgta cgatcgatgc aacgttgcaa
+     1081 gcttaggatc cgatcgatgc tagctaggct aacgtcgatc gtacgatcga tgcaacgttg
+     1141 caagcttagg atccgatcga tgctagctag gctaacgtcg atcgtacgat cgatgcaacg
+     1201 ttgcaagctt aggatccgat cgatgctagc taggctaacg tcgatcgtac gatcgatgca
+     1261 acgttgcaag cttaggatcc gatcgatgct agctaggcta acgtcgatcg tacgatcgat
+     1321 gcaacgttgc aagcttagga tccgatcgat gctagctagg ctaacgtcga tcgtacgatc
+     1381 gatgcaacgt tgcaagctta ggatccgatc gatgctagct aggctaacgt cgatcgtacg
+     1441 atcgatgcaa cgttgcaagc ttaggatccg atcgatgcta gctaggctaa cgtcgatcgt
+     1501 acgatcgatg caacgttgca agcttaggat ccgatcgatg ctagctaggc taacgtcgat
+     1561 cgtacgatcg atgcaacgtt gcaagcttag gatccgatcg atgctagcta ggctaacgtc
+     1621 gatcgtacga tcgatgcaac gttgcaagct taggatccga tcgatgctag ctaggctaac
+     1681 gtcgatcgta cgatcgatgc aacgttgcaa gcttaggatc cgatcgatgc tagctaggct
+     1741 aacgtcgatc gtacgatcga tgcaacgttg caagcttagg atccgatcga tgctagctag
+     1801 gctaacgtcg atcgtacgat cgatgcaacg ttgcaagctt aggatccgat cgatgctagc
+     1861 taggctaacg tcgatcgtac gatcgatgca acgttgcaag cttaggatcc gatcgatgct
+     1921 agctaggcta acgtcgatcg tacgatcgat gcaacgttgc aagcttagga tccgatcgat
+     1981 gctagctagg ctaacgtcga tcgtacgatc gatgcaacgt tgcaagctta ggatccgatc
+     2041 gatgctagct aggctaacgt cgatcgtacg atcgatgcaa cgttgcaagc ttaggatccg
+     2101 atcgatgcta gctaggctaa cgtcgatcgt acgatcgatg caacgttgca agcttaggat
+     2161 ccgatcgatg ctagctaggc taacgtcgat cgtacgatcg atgcaacgtt gcaagcttag
+     2221 gatccgatcg atgctagcta ggctaacgtc gatcgtacga tcgatgcaac gttgcaagct
+     2281 taggatccga tcgatgctag ctaggctaac gtcgatcgta cgatcgatgc aacgttgcaa
+     2341 gcttaggatc cgatcgatgc tagctaggct aacgtcgatc gtacgatcga tgcaacgttg
+     2401 caagcttagg atccgatcga tgctagctag gctaacgtcg atcgtacgat cgatgcaacg
+     2461 ttgcaagctt aggatccgat cgatgctagc taggctaacg tcgatcgtac gatcgatgca
+//

@@ -1,0 +1,14 @@
+[
+  {
+    "name": "muscle",
+    "url": "https://github.com/rcedgar/muscle/releases/download/v5.3/muscle-win64.v5.3.exe",
+    "sha256": "a86637db99deb3efa1cb6762c4e3160ca33644608270eb167e4214f1f9409711",
+    "bytes": 1281536
+  },
+  {
+    "name": "mafft",
+    "url": "https://mafft.ddbj.nig.ac.jp/alignment/software/mafft-7.526-win64-signed.zip",
+    "sha256": "7c3a508c8512af04007d68019c6fbd4ff00d891244b58f87ec9aa0e53fbae8a7",
+    "bytes": 27476513
+  }
+]

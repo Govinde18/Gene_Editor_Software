@@ -1,0 +1,38 @@
+{
+  "format": "govinde-gene-editor",
+  "version": 1,
+  "construct_history": {},
+  "sequence": {
+    "name": "PCR donor",
+    "seq": "CGAACGACTCTGTCATGGACATCCCACTGGTATAGTTAGAAATCAGGCCGGAAACTATCCAAGACAGGCGTACCGAGTATGCAAATATCG",
+    "topology": "linear",
+    "description": "Generated random DNA for software review only; annotation labels are test markers and do not establish gene function or an experimental construct.",
+    "comments": "Generated random DNA for software review only; annotation labels are test markers and do not establish gene function or an experimental construct.",
+    "source": "",
+    "features": [
+      {
+        "name": "PCR region",
+        "type": "misc_feature",
+        "start": 10,
+        "end": 50,
+        "strand": 1,
+        "qualifiers": {},
+        "color": "#95A5A6",
+        "visible": true,
+        "notes": "Generated annotation for coordinate-transfer review.",
+        "parts": []
+      }
+    ],
+    "primers": [],
+    "dna_colors": [],
+    "history_colors": [],
+    "hybridization": {
+      "min_match": 12,
+      "min_tm": 0.0
+    },
+    "chemistry": {},
+    "file_metadata": {},
+    "workspace": {}
+  },
+  "history": []
+}

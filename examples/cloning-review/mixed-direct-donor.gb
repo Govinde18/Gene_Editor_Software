@@ -1,0 +1,23 @@
+LOCUS       Direct_donor             130 bp    DNA     linear   UNK 01-JAN-1980
+DEFINITION  Generated random DNA for software review only; annotation labels are
+            test markers and do not establish gene function or an experimental
+            construct..
+ACCESSION   Direct_donor
+VERSION     Direct_donor
+KEYWORDS    .
+SOURCE      
+  ORGANISM  .
+            .
+COMMENT     Generated random DNA for software review only; annotation labels are
+            test markers and do not establish gene function or an experimental
+            construct.
+FEATURES             Location/Qualifiers
+     misc_feature    16..115
+                     /label="Direct donor body"
+                     /note="Generated annotation for coordinate-transfer
+                     review."
+ORIGIN
+        1 gcgcggtctc agctttctac cgaccattag gcggccgttt ctttacactc caatttacac
+       61 accgggatct catcattata aatgggcaaa gaaaaaaact gaacccggga ctgttcgagt
+      121 gagaccgcgc
+//

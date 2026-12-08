@@ -1,0 +1,16 @@
+Govinde Gene Editor
+
+Project-authored application code is offered under the GNU General Public License,
+version 3 or (at your option) any later version. See LICENSE for the complete text.
+Copyright (c) 2026 Govinde Gene Editor contributors.
+
+Existing third-party copyright notices and licenses remain in effect. No rights
+in third-party programs, scientific datasets, trademarks or user documents are
+claimed or granted by this notice. Dependency notices accompany binary builds.
+
+Govinde Gene Editor is an independent project. It is not affiliated with, endorsed
+by, or an official distribution of SnapGene, Dotmatics or their licensors.
+References to third-party file formats describe compatibility only.
+
+This is research/evaluation software, supplied without warranty. Computational
+checks do not establish experimental success or suitability for clinical use.

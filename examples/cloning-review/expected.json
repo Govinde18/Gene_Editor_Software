@@ -1,0 +1,22 @@
+{
+  "generated": true,
+  "experimental": false,
+  "enzyme": "BsaI",
+  "source_files": [
+    "mixed-vector.gge",
+    "mixed-direct-donor.gge",
+    "mixed-pcr-donor.gge"
+  ],
+  "preparations": [
+    "digest",
+    "digest",
+    "pcr"
+  ],
+  "expected_product": "mixed-expected-product.gge",
+  "bases": 402,
+  "sha256": "ef601f14a625fbca17f4d2926396862963ee5f1fc7aad9b377387516425e49e1",
+  "original_origin": 104,
+  "designed_primers": 2,
+  "history_nodes": 8,
+  "note": "Generated random DNA for software review only; annotation labels are test markers and do not establish gene function or an experimental construct."
+}

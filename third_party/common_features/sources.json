@@ -1,0 +1,150 @@
+[
+  {
+    "accession": "J01749.1",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=J01749.1&rettype=gbwithparts&retmode=text&tool=GovindeGeneEditor",
+    "sha256": "7660b0fe95a91d492b102192dc72924508a69fda762988aa0923b3d5cc2073f6"
+  },
+  {
+    "accession": "L09137.2",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=L09137.2&rettype=gbwithparts&retmode=text&tool=GovindeGeneEditor",
+    "sha256": "9498daed1c3703dd739c684a3a7bcd6770823aa4a500cf9b57cf59bbdc38f72a"
+  },
+  {
+    "accession": "X06403.1",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=X06403.1&rettype=gbwithparts&retmode=text&tool=GovindeGeneEditor",
+    "sha256": "89d6d34478461400ff0d647dd93760b8c4f1af5fd12eba9c9ff15049fb3103bb"
+  },
+  {
+    "accession": "X52327.1",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=nuccore&id=X52327.1&rettype=gbwithparts&retmode=text&tool=GovindeGeneEditor",
+    "sha256": "db7901e4110078a793149730a1bc763467225ff9a0ae4e8b2634be4a89952035"
+  },
+  {
+    "accession": "U55762.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/U55762.1",
+    "sha256": "bf6a633fce38b828ed369628f45bed5755db623fac938772bcf9efd3f5f2481d"
+  },
+  {
+    "accession": "M77789.2",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/M77789.2",
+    "sha256": "14b0b5ba06c7e24e0e2c2205c63f58155c17ea74e3ec5806243aba87e8394c22"
+  },
+  {
+    "accession": "EF442785.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/EF442785.1",
+    "sha256": "20510d0e6536e18781a2b41e211e30ef1fee6411304af7a7363cecd0657617f5"
+  },
+  {
+    "accession": "U13853.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/U13853.1",
+    "sha256": "b6ccebec3672a192f2b9bef9de8f3d6f68df23ea20daf396193ba9e0c198022b"
+  },
+  {
+    "accession": "OQ630424.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/OQ630424.1",
+    "sha256": "644626c865b094dc15b071c64ff835020325c6d0590b8afb8d9eaad70c678b68",
+    "storage": "GenBank parsed and serialized with Biopython; sequence and qualifiers retained"
+  },
+  {
+    "accession": "MW987534.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/MW987534.1",
+    "sha256": "df936f29106c04b88df9ca3a0011f7f4a1f9e51592acb17345fc2f82e750b9e2",
+    "storage": "GenBank parsed and serialized with Biopython; sequence and qualifiers retained"
+  },
+  {
+    "accession": "MW987525.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/MW987525.1",
+    "sha256": "66a0e84e2020669695a2550103ceaeb6efe28cb6eb055ddf18734206d9b9a6a5",
+    "storage": "GenBank parsed and serialized with Biopython; sequence and qualifiers retained"
+  },
+  {
+    "accession": "MW770352.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/MW770352.1",
+    "sha256": "6bedf94cb0c37c858b5721157cf620395f4666b13471bed914062f972af20f0d",
+    "storage": "GenBank parsed and serialized with Biopython; sequence and qualifiers retained"
+  },
+  {
+    "accession": "MK495752.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/MK495752.1",
+    "sha256": "240876611937bdd8e8d0d77f9a0a21d00b5048a369f781c0a48233397d4acf65",
+    "storage": "GenBank parsed and serialized with Biopython; sequence and qualifiers retained"
+  },
+  {
+    "accession": "MK495751.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/MK495751.1",
+    "sha256": "0ee9984c02673425cb3c11ba7928707d8e78ff35d7eacc1c86f250a1e7800ab6",
+    "storage": "GenBank parsed and serialized with Biopython; sequence and qualifiers retained"
+  },
+  {
+    "accession": "KJ541671.2",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/KJ541671.2",
+    "sha256": "0f534b3149833f7773abb5d59e5e9a7fef17c49231a117d38ba0e78ca2d951b0",
+    "storage": "GenBank parsed and serialized with Biopython; sequence and qualifiers retained"
+  },
+  {
+    "accession": "KJ541672.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/KJ541672.1",
+    "sha256": "2f04c09f54d77121f266976b9c7f3948f74d70eef55d563138417d1841c44583",
+    "storage": "GenBank parsed and serialized with Biopython; sequence and qualifiers retained"
+  },
+  {
+    "accession": "U25267.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/U25267.1",
+    "sha256": "b4ed17e812cb5aea525f7002921a38884cfee6e1ead0f73014a8ca371e42edb7",
+    "storage": "GenBank parsed and serialized with Biopython; sequence and qualifiers retained"
+  },
+  {
+    "accession": "Y14837.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/Y14837.1",
+    "sha256": "8b5cb5f8917c0724b463ac78a2e714bde14df768aaa4781b27c25387b7b39b3f",
+    "storage": "GenBank parsed and serialized with Biopython; sequence and qualifiers retained"
+  },
+  {
+    "accession": "X54202.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/X54202.1",
+    "sha256": "74da33724a63a16f529f710c74e1143c95e6ca0c3ed2090654a12fb0536d38f1",
+    "storage": "GenBank parsed and serialized with Biopython; sequence and qualifiers retained"
+  },
+  {
+    "accession": "U47295.2",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/U47295.2",
+    "sha256": "0d4db2f40a68557a00789517cefe0fec3528c9ca2b1da7fcd8eae1ffa6786bf6",
+    "storage": "GenBank parsed and serialized with Biopython; sequence and qualifiers retained"
+  },
+  {
+    "accession": "U55763.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/U55763.1",
+    "sha256": "41d36df80b13f2bb3f310fc427cba1522c3383bf5f66525400bd30fc01040c62",
+    "storage": "GenBank parsed and serialized with Biopython; sequence and qualifiers retained"
+  },
+  {
+    "accession": "U78872.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/U78872.1",
+    "sha256": "52c4d06dde97043121794ce852fd5e6fdb3a6bcea6e2b58436b609a4560aeaf5",
+    "storage": "GenBank parsed and serialized with Biopython; sequence and qualifiers retained"
+  },
+  {
+    "accession": "LC760188.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/LC760188.1",
+    "sha256": "7a25c24f7f12d54d1a37649c97782e652b069dc92ab962c1521e326defe2f0c8",
+    "storage": "GenBank parsed and serialized with Biopython; sequence and qualifiers retained"
+  },
+  {
+    "accession": "AF234296.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/AF234296.1",
+    "sha256": "4635c4ec36e3cc18902e5121ddbae102cc0b79ba0340d0284470818022c14958",
+    "storage": "GenBank parsed and serialized with Biopython; sequence and qualifiers retained"
+  },
+  {
+    "accession": "AF234297.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/AF234297.1",
+    "sha256": "eb903cb49c34271d8432f165e1843767c2e1eae14009ca9080a34d7a274d6f42",
+    "storage": "GenBank parsed and serialized with Biopython; sequence and qualifiers retained"
+  },
+  {
+    "accession": "AF485783.1",
+    "url": "https://www.ncbi.nlm.nih.gov/nuccore/AF485783.1",
+    "sha256": "ccb8242996db3191098a8211f2b6388d5aeaffd3c05ea485810584efd937ba5c",
+    "storage": "GenBank parsed and serialized with Biopython; sequence and qualifiers retained"
+  }
+]

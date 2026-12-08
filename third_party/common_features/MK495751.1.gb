@@ -1,0 +1,88 @@
+LOCUS       MK495751                2458 bp    DNA     circular SYN 29-JUL-2019
+DEFINITION  Cloning vector pUC57 LI, complete sequence.
+ACCESSION   MK495751
+VERSION     MK495751.1
+KEYWORDS    .
+SOURCE      Cloning vector pUC57 LI
+  ORGANISM  Cloning vector pUC57 LI
+            other sequences; artificial sequences; vectors.
+REFERENCE   1  (bases 1 to 2458)
+  AUTHORS   Chiasson,D., Gimenez-Oya,V., Bircheneder,M., Bachmaier,S.,
+            Studtrucker,T., Ryan,J., Sollweck,K., Leonhardt,H., Boshart,M.,
+            Dietrich,P. and Parniske,M.
+  TITLE     A unified multi-kingdom Golden Gate cloning platform
+  JOURNAL   Sci Rep 9 (1), 10131 (2019)
+   PUBMED   31300661
+REFERENCE   2  (bases 1 to 2458)
+  AUTHORS   Chiasson,D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (06-FEB-2019) Biology, LMU Munich, Grosshaderner Str. 2-4,
+            Martinsried 82152, Germany
+FEATURES             Location/Qualifiers
+     source          1..2458
+                     /organism="Cloning vector pUC57 LI"
+                     /mol_type="other DNA"
+                     /db_xref="taxon:2597306"
+     rep_origin      12..631
+                     /note="pUC Ori"
+     CDS             947..1480
+                     /codon_start=1
+                     /transl_table=11
+                     /product="gentamicin-3-acetyltransferase"
+                     /protein_id="QDQ17364.1"
+                     /translation="MLRSSNDVTQQGSRPKTKLGGSSMGIIRTCRLGPDQVKSMRAALD
+                     LFGREFGDVATYSQHQPDSDYLGNLLRSKTFIALAAFDQEAVVGALAAYVLPRFEQPRS
+                     EIYIYDLAVSGEHRRQGIATALINLLKHEANALGAYVIYVQADYGDDPAVALYTKLGIR
+                     EEVMHFDIDPSTAT"
+     CDS             complement(1740..2087)
+                     /note="lacZ"
+                     /codon_start=1
+                     /transl_table=11
+                     /product="beta-galactosidase"
+                     /protein_id="QDQ17365.1"
+                     /translation="MTMITPSLHAGLCSRRARDPISRCIREVPSSNSLAVVLQRRDWEN
+                     PGVTQLNRLAAHPPFASWRNSEEARTDRPSQQLRSLNGEWRLMRYFLLTHLCGISHRIW
+                     CTLSTICSDAA"
+ORIGIN
+        1 cgtaaaaagg ccgcgttgct ggcgtttttc cataggctcc gcccccctga cgagcatcac
+       61 aaaaatcgac gctcaagtca gaggtggcga aacccgacag gactataaag ataccaggcg
+      121 tttccccctg gaagctccct cgtgcgctct cctgttccga ccctgccgct taccggatac
+      181 ctgtccgcct ttctcccttc gggaagcgtg gcgctttctc atagctcacg ctgtaggtat
+      241 ctcagttcgg tgtaggtcgt tcgctccaag ctgggctgtg tgcacgaacc ccccgttcag
+      301 cccgaccgct gcgccttatc cggtaactat cgtcttgagt ccaacccggt aagacacgac
+      361 ttatcgccac tggcagcagc cactggtaac aggattagca gagcgaggta tgtaggcggt
+      421 gctacagagt tcttgaagtg gtggcctaac tacggctaca ctagaagaac agtatttggt
+      481 atctgcgctc tgctgaagcc agttaccttc ggaaaaagag ttggtagctc ttgatccggc
+      541 aaacaaacca ccgctggtag cggtggtttt tttgtttgca agcagcagat tacgcgcaga
+      601 aaaaaaggat ctcaagaaga tcctttgatc ttttctacgg ggtctgacgc tcagtggaac
+      661 gaaaactcac gttaagggat tttggtcatg aggcgcacac cgtggaaacg gatgaaggca
+      721 cgaacccagt tgacataagc ctgttcggtt cgtaaactgt aatgcaagta gcgtatgcgc
+      781 tcacgcaact ggtccagaac cttgaccgaa cgcagcggtg gtaacggcgc agtggcggtt
+      841 ttcatggctt gttatgactg tttttttgta cagtctatgc ctcgggcatc caagcagcaa
+      901 gcgcgttacg ccgtgggtcg atgtttgatg ttatggagca gcaacgatgt tacgcagcag
+      961 caacgatgtt acgcagcagg gcagtcgccc taaaacaaag ttaggtggct caagtatggg
+     1021 catcattcgc acatgtaggc tcggccctga ccaagtcaaa tccatgcggg ctgctcttga
+     1081 tcttttcggt cgtgagttcg gcgacgtagc cacctactcc caacatcagc cggactccga
+     1141 ttacctcggg aacttgctcc gtagtaagac attcatcgcg cttgctgcct tcgaccaaga
+     1201 agcggttgtt ggcgctctcg cggcttacgt tctgcccagg tttgagcagc cgcgtagtga
+     1261 gatctatatc tatgatctcg cagtctccgg cgagcaccgg aggcagggca ttgccaccgc
+     1321 gctcatcaat ctcctcaagc atgaggccaa cgcgcttggt gcttatgtga tctacgtgca
+     1381 agcagattac ggtgacgatc ccgcagtggc tctctataca aagttgggca tacgggaaga
+     1441 agtgatgcac tttgatatcg acccaagtac cgccacctaa caattcgttc aagccgagat
+     1501 cggcttcccg gccgcggagt tgttcggtaa attgtcacaa cgccgctcat gacattaacc
+     1561 tataaaaata ggcgtatcac gaggcccttt tgtctcgcgc gtttcggtga tgacggtgaa
+     1621 aacctctgac acatgcagct cccggagaag gtcacagctt gtctgtaagc ggatgccggg
+     1681 agcagacaag cccgtcaggg cgcgtcagcg ggtgttggcg ggtgtcgggg ctggcttaac
+     1741 tatgcggcat cagagcagat tgtactgaga gtgcaccata tgcggtgtga aataccgcac
+     1801 agatgcgtaa ggagaaaata ccgcatcagg cgccattcgc cattcaggct gcgcaactgt
+     1861 tgggaagggc gatcggtgcg ggcctcttcg ctattacgcc agctggcgaa agggggatgt
+     1921 gctgcaaggc gattaagttg ggtaacgcca gggttttccc agtcacgacg ttgtaaaacg
+     1981 acggccagtg aattcgagct cggtacctcg cgaatgcatc tagatatcgg atcccgggcc
+     2041 cgtcgactgc agaggcctgc atgcaagctt ggcgtaatca tggtcatagc tgtttcctgt
+     2101 gtgaaattgt tatccgctca caattccaca caacatacga gccggaagca taaagtgtaa
+     2161 agcctggggt gcctaatgag tgagctaact cacattaatt gcgttgcgct cactgcccgc
+     2221 tttccagtcg ggaaacctgt cgtgccagct gcattaatga atcggccaac gcgcggggag
+     2281 aggcggtttg cgtattgggc gctcttccgc ttcctcgctc actgactcgc tgcgctcggt
+     2341 cgttcggctg cggcgagcgg tatcagctca ctcaaaggcg gtaatacggt tatccacaga
+     2401 atcaggggat aacgcaggaa agaacatgtg agcaaaaggc cagcaaaagg ccaggaac
+//

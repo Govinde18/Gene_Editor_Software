@@ -1,0 +1,26 @@
+LOCUS       Generated_Golden         322 bp    DNA     circular UNK 01-JAN-1980
+DEFINITION  Generated random DNA for software review only; annotation labels are
+            test markers and do not establish gene function or an experimental
+            construct..
+ACCESSION   Generated_Golden_Gate_vector
+VERSION     Generated_Golden_Gate_vector
+KEYWORDS    .
+SOURCE      
+  ORGANISM  .
+            .
+COMMENT     Generated random DNA for software review only; annotation labels are
+            test markers and do not establish gene function or an experimental
+            construct.
+FEATURES             Location/Qualifiers
+     misc_feature    11..70
+                     /label="Retained marker"
+                     /note="Generated annotation for coordinate-transfer
+                     review."
+ORIGIN
+        1 gattcgaacg ataaatcccg caccatggtc cccgacgcag agaaaaaggc gcctctggaa
+       61 actttagttt aatgtctatt caggcactat caattcagta gctttgagac ctcggaagac
+      121 ttaaataaaa gacggctgta cgtgcccatt tggccaccat atgacttgtg cggctcgaca
+      181 gtgggacggc ccggcgtgtc tactagttgc cggtctcaaa tgagaggcgg agggtgcaat
+      241 ggcgagaggg aacgggccta aggcgcgttg ctcgtgcggt ggtgcttaat tccgtacgac
+      301 acaacaaacc gcaacgactt ct
+//

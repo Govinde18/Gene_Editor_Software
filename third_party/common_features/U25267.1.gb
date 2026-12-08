@@ -1,0 +1,135 @@
+LOCUS       CVKSLIC                 2979 bp    DNA     circular SYN 16-MAY-1995
+DEFINITION  Ligation-independent cloning vector pBluescript II KS(+)/LIC,
+            complete sequence.
+ACCESSION   U25267
+VERSION     U25267.1
+KEYWORDS    beta-lactamase; ligation-independent cloning region; NarI
+            restriction site; lacZ gene initiation codon.
+SOURCE      Cloning vector pBluescript II KS<+>/LIC
+  ORGANISM  Cloning vector pBluescript II KS<+>/LIC
+            other sequences; artificial sequences; vectors.
+REFERENCE   1  (bases 1 to 2979)
+  AUTHORS   Haun,R.S., Serventi,I.M. and Moss,J.
+  TITLE     Rapid, reliable ligation-independent cloning of PCR products using
+            modified plasmid vectors
+  JOURNAL   BioTechniques 13 (4), 515-518 (1992)
+   PUBMED   1362067
+REFERENCE   2  (bases 1 to 2979)
+  AUTHORS   Haun,R.S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-APR-1995) Randy S. Haun, NIH, NHLBI, Laboratory of
+            Cellular Metabolism, Bldg. 10, Room 5N307, Bethesda, MD 20892-1434,
+            USA
+COMMENT     Ligation-independent cloning vector. Preparation of the vector for
+            cloning includes linearization with NarI, gel purification of the
+            linearized vector, and treatment with T4 DNA polymerase in the
+            presence of dATP. The target sequence can be amplified using
+            sequence specific primers modified at the 5' end to contain an
+            additional 13 nucleotides complementary to the vector. The forward
+            primer should contain 5'-CTGGTTCCGGCGA-3' followed by 12-15
+            nucleotide target-specific sequence. The reverse primer should
+            contain 5'-CTCGCTCCGGCGA-3' followed by 12-15 nucleotide
+            target-specific sequence. The amplified sequence should be gel
+            purified and treated with T4 DNA polymerase in the presence of
+            dTTP. Annealing of the vector and the amplification product forms a
+            duplex that can be used directly for transformation. Sequences
+            amplified using these primers are also compatible with the
+            pGEM-7Zf(+)/LIC-F vector (ATCC 87048) and pGEM-7Zf(+)/LIC-R vector
+            (ATCC 87049). This vector has been deposited in the ATCC repository
+            (ATCC 87047).
+FEATURES             Location/Qualifiers
+     source          1..2979
+                     /organism="Cloning vector pBluescript II KS<+>/LIC"
+                     /mol_type="genomic DNA"
+                     /db_xref="taxon:39793"
+                     /note="pBluescript II KS(+)/LIC; ATCC 87047"
+     rep_origin      3..459
+                     /standard_name="f1 origin"
+     regulatory      626..645
+                     /regulatory_class="promoter"
+                     /note="bacteriophage T7 promoter"
+     misc_feature    708..738
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+                     /note="ligation-independent cloning region"
+     misc_feature    722..727
+                     /product="NarI restriction site"
+                     /experiment="experimental evidence, no additional details
+                     recorded"
+     regulatory      complement(790..809)
+                     /regulatory_class="promoter"
+                     /note="bacteriophage T3 promoter"
+     CDS             complement(<832..834)
+                     /note="lacZ gene initiation codon"
+                     /codon_start=1
+                     /transl_table=11
+                     /protein_id="AAA66379.1"
+                     /translation="M"
+     gene            complement(835..956)
+                     /gene="lacZ"
+     regulatory      complement(835..956)
+                     /regulatory_class="promoter"
+                     /gene="lacZ"
+     CDS             complement(1991..2851)
+                     /codon_start=1
+                     /transl_table=11
+                     /product="beta-lactamase"
+                     /protein_id="AAA66380.1"
+                     /translation="MSIQHFRVALIPFFAAFCLPVFAHPETLVKVKDAEDQLGARVGYI
+                     ELDLNSGKILESFRPEERFPMMSTFKVLLCGAVLSRIDAGQEQLGRRIHYSQNDLVEYS
+                     PVTEKHLTDGMTVRELCSAAITMSDNTAANLLLTTIGGPKELTAFLHNMGDHVTRLDRW
+                     EPELNEAIPNDERDTTMPVAMATTLRKLLTGELLTLASRQQLIDWMEADKVAGPLLRSA
+                     LPAGWFIADKSGAGERGSRGIIAALGPDGKPSRIVVIYTTGSQATMDERNRQIAEIGAS
+                     LIKHW"
+ORIGIN
+        1 ctaaattgta agcgttaata ttttgttaaa attcgcgtta aatttttgtt aaatcagctc
+       61 attttttaac caataggccg aaatcggcaa aatcccttat aaatcaaaag aatagaccga
+      121 gatagggttg agtgttgttc cagtttggaa caagagtcca ctattaaaga acgtggactc
+      181 caacgtcaaa gggcgaaaaa ccgtctatca gggcgatggc ccactacgtg aaccatcacc
+      241 ctaatcaagt tttttggggt cgaggtgccg taaagcacta aatcggaacc ctaaagggag
+      301 cccccgattt agagcttgac ggggaaagcc ggcgaacgtg gcgagaaagg aagggaagaa
+      361 agcgaaagga gcgggcgcta gggcgctggc aagtgtagcg gtcacgctgc gcgtaaccac
+      421 cacacccgcc gcgcttaatg cgccgctaca gggcgcgtcc cattcgccat tcaggctgcg
+      481 caactgttgg gaagggcgat cggtgcgggc ctcttcgcta ttacgccagc tggcgaaagg
+      541 gggatgtgct gcaaggcgat taagttgggt aacgccaggg ttttcccagt cacgacgttg
+      601 taaaacgacg gccagtgagc gcgcgtaata cgactcacta tagggcgaat tggagctcca
+      661 ccgcggtggc ggccgctcta gaactagtgg atcccccggg ctgcaggaat tcactcgctc
+      721 cggcgccgga accagtaagc ttatcgatac cgtcgacctc gagggggggc ccggtaccca
+      781 gcttttgttc cctttagtga gggttaattg cgcgcttggc gtaatcatgg tcatagctgt
+      841 ttcctgtgtg aaattgttat ccgctcacaa ttccacacaa catacgagcc ggaagcataa
+      901 agtgtaaagc ctggggtgcc taatgagtga gctaactcac attaattgcg ttgcgctcac
+      961 tgcccgcttt ccagtcggga aacctgtcgt gccagctgca ttaatgaatc ggccaacgcg
+     1021 cggggagagg cggtttgcgt attgggcgct cttccgcttc ctcgctcact gactcgctgc
+     1081 gctcggtcgt tcggctgcgg cgagcggtat cagctcactc aaaggcggta atacggttat
+     1141 ccacagaatc aggggataac gcaggaaaga acatgtgagc aaaaggccag caaaaggcca
+     1201 ggaaccgtaa aaaggccgcg ttgctggcgt ttttccatag gctccgcccc cctgacgagc
+     1261 atcacaaaaa tcgacgctca agtcagaggt ggcgaaaccc gacaggacta taaagatacc
+     1321 aggcgtttcc ccctggaagc tccctcgtgc gctctcctgt tccgaccctg ccgcttaccg
+     1381 gatacctgtc cgcctttctc ccttcgggaa gcgtggcgct ttctcatagc tcacgctgta
+     1441 ggtatctcag ttcggtgtag gtcgttcgct ccaagctggg ctgtgtgcac gaaccccccg
+     1501 ttcagcccga ccgctgcgcc ttatccggta actatcgtct tgagtccaac ccggtaagac
+     1561 acgacttatc gccactggca gcagccactg gtaacaggat tagcagagcg aggtatgtag
+     1621 gcggtgctac agagttcttg aagtggtggc ctaactacgg ctacactaga aggacagtat
+     1681 ttggtatctg cgctctgctg aagccagtta ccttcggaaa aagagttggt agctcttgat
+     1741 ccggcaaaca aaccaccgct ggtagcggtg gtttttttgt ttgcaagcag cagattacgc
+     1801 gcagaaaaaa aggatctcaa gaagatcctt tgatcttttc tacggggtct gacgctcagt
+     1861 ggaacgaaaa ctcacgttaa gggattttgg tcatgagatt atcaaaaagg atcttcacct
+     1921 agatcctttt aaattaaaaa tgaagtttta aatcaatcta aagtatatat gagtaaactt
+     1981 ggtctgacag ttaccaatgc ttaatcagtg aggcacctat ctcagcgatc tgtctatttc
+     2041 gttcatccat agttgcctga ctccccgtcg tgtagataac tacgatacgg gagggcttac
+     2101 catctggccc cagtgctgca atgataccgc gagacccacg ctcaccggct ccagatttat
+     2161 cagcaataaa ccagccagcc ggaagggccg agcgcagaag tggtcctgca actttatccg
+     2221 cctccatcca gtctattaat tgttgccggg aagctagagt aagtagttcg ccagttaata
+     2281 gtttgcgcaa cgttgttgcc attgctacag gcatcgtggt gtcacgctcg tcgtttggta
+     2341 tggcttcatt cagctccggt tcccaacgat caaggcgagt tacatgatcc cccatgttgt
+     2401 gcaaaaaagc ggttagctcc ttcggtcctc cgatcgttgt cagaagtaag ttggccgcag
+     2461 tgttatcact catggttatg gcagcactgc ataattctct tactgtcatg ccatccgtaa
+     2521 gatgcttttc tgtgactggt gagtactcaa ccaagtcatt ctgagaatag tgtatgcggc
+     2581 gaccgagttg ctcttgcccg gcgtcaatac gggataatac cgcgccacat agcagaactt
+     2641 taaaagtgct catcattgga aaacgttctt cggggcgaaa actctcaagg atcttaccgc
+     2701 tgttgagatc cagttcgatg taacccactc gtgcacccaa ctgatcttca gcatctttta
+     2761 ctttcaccag cgtttctggg tgagcaaaaa caggaaggca aaatgccgca aaaaagggaa
+     2821 taagggcgac acggaaatgt tgaatactca tactcttcct ttttcaatat tattgaagca
+     2881 tttatcaggg ttattgtctc atgagcggat acatatttga atgtatttag aaaaataaac
+     2941 aaataggggt tccgcgcaca tttccccgaa aagtgccac
+//

@@ -1,0 +1,95 @@
+LOCUS       X54202                  2831 bp    DNA     linear   SYN 15-MAR-1993
+DEFINITION  Cloning vector pRSET5a (pBluescript KS plus derivative).
+ACCESSION   X54202
+VERSION     X54202.1
+KEYWORDS    ampicillin resistance; cloning vector; promoter.
+SOURCE      synthetic construct
+  ORGANISM  synthetic construct
+            other sequences; artificial sequences.
+REFERENCE   1
+  AUTHORS   Schoepfer,R.
+  TITLE     The pRSET family of T7 promoter expression vectors for Escherichia
+            coli
+  JOURNAL   Gene 124 (1), 83-85 (1993)
+   PUBMED   8440483
+REFERENCE   2  (bases 1 to 2831)
+  AUTHORS   Schoepfer,R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (08-AUG-1990) R. Schoepfer, The Salk Institute, P.O.Box
+            85800, San Diego, CA 92138, USA
+COMMENT     This bacterial expression cloning vector contains a T7 promoter,
+            transcription terminator, translation start site, pUC and phage f1
+            origins of replication and a polylinker. The plasmid confers
+            resistance to ampicillin.
+            See related entries X54202-X54209.
+FEATURES             Location/Qualifiers
+     source          1..2831
+                     /organism="synthetic construct"
+                     /mol_type="other DNA"
+                     /db_xref="taxon:32630"
+                     /plasmid="pRSET"
+     misc_feature    1..318
+                     /note="contains expression specific sequences"
+     regulatory      20..36
+                     /regulatory_class="promoter"
+                     /note="T7 promoter"
+     misc_feature    37
+                     /note="transcription start"
+     misc_feature    100..102
+                     /note="translation start"
+     misc_feature    136..182
+                     /note="polylinker"
+     misc_feature    293
+                     /note="transcription stop"
+     misc_feature    319..2831
+                     /note="plasmid backbone"
+ORIGIN
+        1 gatctcgatc ccgcgaaatt aatacgactc actataggga gaccacaacg gtttccctct
+       61 agaaataatt ttgtttaact ttaagaagga gatatacata tggctagcat gactggtgga
+      121 cagcaaatgg gtcgcggatc cgagctcgag atctgcagct ggtaccatgg aattcgaagc
+      181 ttgatccggc tgctaacaaa gcccgaaagg aagctgagtt ggctgctgcc accgctgagc
+      241 aataactagc ataacccctt ggggcctcta aacgggtctt gaggggtttt ttgctgaaag
+      301 gaggaactat atccggatct ggcgtaatag cgaagaggcc cgcaccgatc gcccttccca
+      361 acagttgcgc agcctgaatg gcgaatggga cgcgccctgt agcggcgcat taagcgcggc
+      421 gggtgtggtg gttacgcgca gcgtgaccgc tacacttgcc agcgccctag cgcccgctcc
+      481 tttcgctttc ttcccttcct ttctcgccac gttcgccggc tttccccgtc aagctctaaa
+      541 tcgggggctc cctttagggt tccgatttag tgctttacgg cacctcgacc ccaaaaaact
+      601 tgattagggt gatggttcac gtagtgggcc atcgccctga tagacggttt ttcgcccttt
+      661 gacgttggag tccacgttct ttaatagtgg actcttgttc caaactggaa caacactcaa
+      721 ccctatctcg gtctattctt ttgatttata agggattttg ccgatttcgg cctattggtt
+      781 aaaaaatgag ctgatttaac aaaaatttaa cgcgaatttt aacaaaatat taacgcttac
+      841 aatttaggtg gcacttttcg gggaaatgtg cgcggaaccc ctatttgttt atttttctaa
+      901 atacattcaa atatgtatcc gctcatgaga caataaccct gataaatgct tcaataatat
+      961 tgaaaaagga agagtatgag tattcaacat ttccgtgtcg cccttattcc cttttttgcg
+     1021 gcattttgcc ttcctgtttt tgctcaccca gaaacgctgg tgaaagtaaa agatgctgaa
+     1081 gatcagttgg gtgcacgagt gggttacatc gaactggatc tcaacagcgg taagatcctt
+     1141 gagagttttc gccccgaaga acgttttcca atgatgagca cttttaaagt tctgctatgt
+     1201 ggcgcggtat tatcccgtat tgacgccggg caagagcaac tcggtcgccg catacactat
+     1261 tctcagaatg acttggttga gtactcacca gtcacagaaa agcatcttac ggatggcatg
+     1321 acagtaagag aattatgcag tgctgccata accatgagtg ataacactgc ggccaactta
+     1381 cttctgacaa cgatcggagg accgaaggag ctaaccgctt ttttgcacaa catgggggat
+     1441 catgtaactc gccttgatcg ttgggaaccg gagctgaatg aagccatacc aaacgacgag
+     1501 cgtgacacca cgatgcctgt agcaatggca acaacgttgc gcaaactatt aactggcgaa
+     1561 ctacttactc tagcttcccg gcaacaatta atagactgga tggaggcgga taaagttgca
+     1621 ggaccacttc tgcgctcggc ccttccggct ggctggttta ttgctgataa atctggagcc
+     1681 ggtgagcgtg ggtctcgcgg tatcattgca gcactggggc cagatggtaa gccctcccgt
+     1741 atcgtagtta tctacacgac ggggagtcag gcaactatgg atgaacgaaa tagacagatc
+     1801 gctgagatag gtgcctcact gattaagcat tggtaactgt cagaccaagt ttactcatat
+     1861 atactttaga ttgatttaaa acttcatttt taatttaaaa ggatctaggt gaagatcctt
+     1921 tttgataatc tcatgaccaa aatcccttaa cgtgagtttt cgttccactg agcgtcagac
+     1981 cccgtagaaa agatcaaagg atcttcttga gatccttttt ttctgcgcgt aatctgctgc
+     2041 ttgcaaacaa aaaaaccacc gctaccagcg gtggtttgtt tgccggatca agagctacca
+     2101 actctttttc cgaaggtaac tggcttcagc agagcgcaga taccaaatac tgtccttcta
+     2161 gtgtagccgt agttaggcca ccacttcaag aactctgtag caccgcctac atacctcgct
+     2221 ctgctaatcc tgttaccagt ggctgctgcc agtggcgata agtcgtgtct taccgggttg
+     2281 gactcaagac gatagttacc ggataaggcg cagcggtcgg gctgaacggg gggttcgtgc
+     2341 acacagccca gcttggagcg aacgacctac accgaactga gatacctaca gcgtgagcta
+     2401 tgagaaagcg ccacgcttcc cgaagggaga aaggcggaca ggtatccggt aagcggcagg
+     2461 gtcggaacag gagagcgcac gagggagctt ccagggggaa acgcctggta tctttatagt
+     2521 cctgtcgggt ttcgccacct ctgacttgag cgtcgatttt tgtgatgctc gtcagggggg
+     2581 cggagcctat ggaaaaacgc cagcaacgcg gcctttttac ggttcctggc cttttgctgg
+     2641 ccttttgctc acatgttctt tcctgcgtta tcccctgatt ctgtggataa ccgtattacc
+     2701 gcctttgagt gagctgatac cgctcgccgc agccgaacga ccgagcgcag cgagtcagtg
+     2761 agcgaggaag cggaagagcg cccaatacgc aaaccgcctc tccccgcgcg ttggccgatt
+     2821 cattaatgca g
+//

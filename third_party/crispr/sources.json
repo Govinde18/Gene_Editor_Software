@@ -1,0 +1,37 @@
+[
+  {
+    "file": "getCRISPRscanScores.R",
+    "url": "https://raw.githubusercontent.com/crisprVerse/crisprScore/devel/R/getCRISPRscanScores.R",
+    "sha256": "00593ef2351a36d688d80c47ec71484e74c676238c7ca0b07f870bc5f24c58f1"
+  },
+  {
+    "file": "getMITScores.R",
+    "url": "https://raw.githubusercontent.com/crisprVerse/crisprScore/devel/R/getMITScores.R",
+    "sha256": "3bec3b681f8b20a0bea0e55041c9388a9f24337d80bfdde192704fb8d87019f0"
+  },
+  {
+    "file": "crisprscan_coefficients.csv",
+    "url": "https://raw.githubusercontent.com/crisprVerse/crisprScore/devel/inst/crisprscan/crisprscan_coefficients.csv",
+    "sha256": "6e3f1bbfd58e5426651a15cfd0db6ac2094e0a93158dc51639b5929fc9ced5a4"
+  },
+  {
+    "file": "readme.txt",
+    "url": "https://raw.githubusercontent.com/crisprVerse/crisprScore/devel/inst/crisprscan/readme.txt",
+    "sha256": "bfb83987698efad0084faa5e987ec9457962e8f9572140380a689abcf100faf5"
+  },
+  {
+    "file": "mit.weights.txt",
+    "url": "https://raw.githubusercontent.com/crisprVerse/crisprScore/devel/inst/mit/mit.weights.txt",
+    "sha256": "467d6e821a03b2b2b6caa97bc913b2c35302640e37ec93c85375b3a2ebf80dcb"
+  },
+  {
+    "file": "test-crisprscan.R",
+    "url": "https://raw.githubusercontent.com/crisprVerse/crisprScore/devel/tests/testthat/test-crisprscan.R",
+    "sha256": "43c2adb6a049b4bbbbdb6b2f7bdf27aedf8de327893d12723d9ce7f005737435"
+  },
+  {
+    "file": "DESCRIPTION",
+    "url": "https://raw.githubusercontent.com/crisprVerse/crisprScore/devel/DESCRIPTION",
+    "sha256": "986cba2b56cda7080e2d9759fb9a942f2379916ccc2c0d02ac2a5dced5d6a222"
+  }
+]

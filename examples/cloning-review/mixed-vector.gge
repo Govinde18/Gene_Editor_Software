@@ -1,0 +1,60 @@
+{
+  "format": "govinde-gene-editor",
+  "version": 1,
+  "construct_history": {},
+  "sequence": {
+    "name": "Generated Golden Gate vector",
+    "seq": "GATTCGAACGATAAATCCCGCACCATGGTCCCCGACGCAGAGAAAAAGGCGCCTCTGGAAACTTTAGTTTAATGTCTATTCAGGCACTATCAATTCAGTAGCTTTGAGACCTCGGAAGACTTAAATAAAAGACGGCTGTACGTGCCCATTTGGCCACCATATGACTTGTGCGGCTCGACAGTGGGACGGCCCGGCGTGTCTACTAGTTGCCGGTCTCAAATGAGAGGCGGAGGGTGCAATGGCGAGAGGGAACGGGCCTAAGGCGCGTTGCTCGTGCGGTGGTGCTTAATTCCGTACGACACAACAAACCGCAACGACTTCT",
+    "topology": "circular",
+    "description": "Generated random DNA for software review only; annotation labels are test markers and do not establish gene function or an experimental construct.",
+    "comments": "Generated random DNA for software review only; annotation labels are test markers and do not establish gene function or an experimental construct.",
+    "source": "",
+    "features": [
+      {
+        "name": "Retained marker",
+        "type": "misc_feature",
+        "start": 10,
+        "end": 70,
+        "strand": 1,
+        "qualifiers": {},
+        "color": "#E87722",
+        "visible": true,
+        "notes": "Generated annotation for coordinate-transfer review.",
+        "parts": []
+      }
+    ],
+    "primers": [
+      {
+        "name": "Saved vector oligo",
+        "sequence": "CACCATGGTCCCCGACGCAG",
+        "start": 20,
+        "end": 40,
+        "strand": 1,
+        "description": "",
+        "tm": 0.0,
+        "visible": true,
+        "color": null
+      }
+    ],
+    "dna_colors": [],
+    "history_colors": [],
+    "hybridization": {
+      "min_match": 12,
+      "min_tm": 0.0
+    },
+    "chemistry": {
+      "dam": "yes",
+      "dcm": "no",
+      "cpg": "no",
+      "left_phosphate": "unknown",
+      "right_phosphate": "unknown",
+      "left_type": "unknown",
+      "right_type": "unknown",
+      "left_overhang": "",
+      "right_overhang": ""
+    },
+    "file_metadata": {},
+    "workspace": {}
+  },
+  "history": []
+}

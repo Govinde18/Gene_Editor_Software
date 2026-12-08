@@ -1,0 +1,13 @@
+# Homology cloning workflow: implemented behavior and bounds
+
+Reference: SnapGene's illustrated [In-Fusion workflow](https://support.snapgene.com/hc/en-us/articles/10384110922132-Simulate-In-Fusion-Cloning-with-One-Insert) and [NEBuilder HiFi workflow](https://support.snapgene.com/hc/en-us/articles/10384109674260-Simulate-NEBuilder-HiFi-DNA-Assembly-with-One-Insert). The installed Viewer locks the simulation dialogs; exact hidden-control equivalence is not verified.
+
+Gibson, In-Fusion and NEBuilder now share copied vector sources/orientation, position/region/enzyme opening, explicit repeated-cut selection, partial-site retention/regeneration/removal, donor source/region/orientation, fragment count/order and PCR/direct-DNA preparation. Product review includes source primer overlays, complete ordered oligos, editable names, actual prepared-DNA inspection, a clickable diagram and sequence-backed fusion review. Method names are retained in reports, native manifests and restorable source/preparation/PCR/assembly history.
+
+In-Fusion offers single/multiple insertion, length-defined overlaps and a Clone action. NEBuilder additionally offers vector-free circular/linear assembly and a separate minimum overlap-Tm target. These are bounded sequence models sharing a verified reconstruction engine; they do not reproduce kit chemistry, proprietary thermodynamics, reaction efficiency or experimental yield.
+
+Optional additions at a donor's 5′/3′ end are stored per fragment. They are normalized and reconstructed in the PCR tails/product without being treated as annealed template DNA. Adding bases requires PCR preparation. Native source DNA/annotations remain unchanged. Insert history colors include declared additions, and hidden-vector stages are skipped by construct-navigation shortcuts.
+
+Ordinary PCR snapshots record unmethylated, blunt, unphosphorylated preparation declarations. Direct inputs retain supported declarations; whole-product methylation is known unmethylated only where every contributing component supports that conclusion. Position-specific/hemi-methylation and detailed end-resection/repair chemistry are not inferred.
+
+Limits remain 200,000 selected input bases, a vector plus at most ten inserts, unambiguous DNA and double-stranded templates at least 40 bp. Overlap search is 15–60 bp. Tm uses application reaction defaults; unsupported restriction geometry requires an explicitly prepared backbone. Repetitive/ambiguous assemblies, complete supplier reaction models and unrestricted architecture are not implemented. NEBuilder additionally supports one directly used 31–200 nt single-stranded oligo and an explicitly prepared vector; see [single-strand behavior and bounds](SINGLE_STRAND_WORKFLOW_AUDIT.md).

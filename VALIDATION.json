@@ -1,0 +1,17 @@
+{
+  "version": "0.9.0-preview.81",
+  "validated_on": "2026-12-08",
+  "executable_sha256": "7bf26e6ce5a09662d5ce8207135d9c2dd09cd89ea3ec6bede3051076a477bebd",
+  "source_tests": 385,
+  "final_regression_tests": 29,
+  "native_checks": 6,
+  "packaged_checks": 325,
+  "verified_modules": 272,
+  "verified_resources": 194,
+  "public_profile": true,
+  "windows_publication_ready": false,
+  "limits": [
+    "Complete corresponding-source package for bundled GPL/LGPL engines and MSYS utilities",
+    "Confirm runtime redistribution permissions and asset/data provenance"
+  ]
+}
